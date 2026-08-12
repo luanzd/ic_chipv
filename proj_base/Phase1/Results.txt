@@ -1,0 +1,98 @@
+4.48. Printing statistics.
+
+=== radiona_ulx3s ===
+
+   Number of wires:               6235
+   Number of wire bits:          30371
+   Number of public wires:        6235
+   Number of public wire bits:   30371
+   Number of ports:                 25
+   Number of port bits:             54
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               8828
+     $scopeinfo                      3
+     CCU2C                         285
+     DP16KD                         30
+     EHXPLLL                         1
+     L6MUX21                        37
+     LUT4                         4912
+     MULT18X18D                      4
+     ODDRX1F                         1
+     PFUMX                         672
+     TRELLIS_DPR16X4               220
+     TRELLIS_FF                   2647
+     TRELLIS_IO                     16
+
+4.49. Executing CHECK pass (checking for obvious problems).
+Checking module radiona_ulx3s...
+Found and reported 0 problems.
+
+5. Executing JSON backend.
+
+End of script. Logfile hash: ae77692a8f, CPU: user 13.92s system 0.16s, MEM: 257.22 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 16% 34x opt_clean (2 sec), 14% 1x abc9_exe (2 sec), ...
+(litex_venv) EndryVi%    
+
+Resultado do yosys radiona_ulx3s.ys
+
+____________________________________________________________________________________________________
+           __   _ __      _  __
+       / /  (_) /____ | |/_/
+      / /__/ / __/ -_)>  <
+     /____/_/\__/\__/_/|_|
+   Build your hardware, easily!
+
+ (c) Copyright 2012-2026 Enjoy-Digital
+ (c) Copyright 2007-2015 M-Labs
+
+ BIOS built on Jul 23 2026 22:11:24
+ BIOS CRC passed (b0e9215f)
+
+ LiteX git sha1: 43733f255
+
+--================ SoC =================--
+CPU:		VexRiscv @ 1MHz
+BUS:		wishbone 32-bit data/32-bit addr
+CSR:		32-bit data big ordering
+ROM:		128.0KiB
+SRAM:		8.0KiB
+L2:		8.0KiB
+SDRAM:		64.0MiB 32-bit @ 1MT/s (CL-2 CWL-2)
+MAIN RAM:	64.0MiB
+
+--=========== Initialization ===========--
+Initializing SDRAM @0x40000000...
+Switching SDRAM to software control.
+Switching SDRAM to hardware control.
+--================ Boot ================--
+Booting from serial...
+Press Q or ESC to abort boot completely.
+sL5DdSMmkekro
+Timeout
+Executing booted program at 0x40000000
+
+--============== Liftoff! ==============--
+OK
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 13888287
+Total time (secs): 13.888287
+Iterations/Sec   : 2.160094
+Iterations       : 30
+Compiler version : GCC14.2.0
+Compiler flags   : -O2 -march=rv32im_zicsr -mabi=ilp32 -ffunction-sections -fdata-sections -DEE_TICKS_PER_SEC=1000000 -ffreestanding -I/usr/lib/picolibc/riscv64-unknown-elf/include -DPERFORMANCE_RUN=1  -lc -lgcc
+Memory location  : STACK
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0xf8b3
+Correct operation validated. See README.md for run and reporting rules.
+CoreMark 1.0 : 2.160094 / GCC14.2.0 -O2 -march=rv32im_zicsr -mabi=ilp32 -ffunction-sections -fdata-sections -DEE_TICKS_PER_SEC=1000000 -ffreestanding -I/usr/lib/picolibc/riscv64-unknown-elf/include -DPERFORMANCE_RUN=1  -lc -lgcc / STACK
+
+[sim] sys_clk=1.000MHz, simulated=425.954s, elapsed=3001.133s, performance=0.142x realtime, stop=SIGINT
+
+EndryVi%

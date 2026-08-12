@@ -1,0 +1,48 @@
+﻿Otimização de Memória e Interfaces em Processadores RISC-V utilizando Litex/Migen/Amaranth
+Introdução e Justificativa
+A computação na borda ou edge computing é um tipo de arquitetura de TI onde os dados do cliente são processados no limite da rede, ou o mais próximo possível da fonte de dados [1]. Atualmente, os estudos avançam na integração com Edge AI (Inteligência Artificial na borda) [2], Internet of Things (IoT) [3], TinyML (Machine Learning em microcontroladores) [4], sistemas operacionais embarcados e protocolos de comunicação sem fio. Todas essas aplicações exigem plataformas que não apenas garantam baixo consumo energético, mas também forneçam alto desempenho para processar cargas de trabalho complexas e sistemas heterogêneos [5].
+Dado isso, a arquitetura RISC-V estabelece um conjunto ISA modular, aberto e amplamente adotado, facilitando a experimentação arquitetural e o ensino de projeto de processadores [6, 7]. Aliado a isso, o ecossistema LiteX [8], historicamente utilizado em conjunto com o Migen [9], tem evoluído e trazido à tona novas linguagens de descrição de hardware (HDL) mais modernas e robustas, como o Amaranth HDL [10].
+Nesse contexto, este projeto propõe a evolução do desenvolvimento de microarquiteturas RISC-V, focando na transição de ferramentas legado para abstrações modernas e na otimização sistêmica. Visa-se desenvolver as interfaces de comunicação padronizadas [11, 12] e o subsistema de memória para que o processador consiga orquestrar e tracionar cargas pesadas de forma eficiente em aplicações de borda.
+Objetivos
+    • Projetar e otimizar o subsistema de memória do processador, incorporando mecanismos como Acesso Direto à Memória (DMA) e controladores de cache para mitigar gargalos de latência no tráfego de dados [5].
+    • Desenvolver e integrar interfaces de comunicação padronizadas [11, 12] que permitam o acoplamento rápido e eficiente de aceleradores de hardware externos (como módulos de Edge AI ou visão computacional [2]), consolidando o núcleo RISC-V como orquestrador em um SoC heterogêneo.
+    • Sintetizar o sistema em plataforma FPGA alvo e realizar testes de conformidade ISA (riscv-compliance), garantindo a corretude da integração do hardware de acordo com as especificações [6].
+    • Analisar e comparar os trade-offs de desempenho, utilização de recursos lógicos (área) e consumo energético entre as implementações baseadas em Migen [9] e Amaranth [10], utilizando benchmarks aplicados à computação na borda.
+    • Produzir documentação técnica, material didático atualizado e redigir artigo científico detalhando os impactos das otimizações arquiteturais e da mudança de linguagem HDL para submissão em eventos da área.
+
+Metodologia
+Pesquisa Bibliográfica e Preparação do Ambiente de Desenvolvimento
+Estudo aprofundado dos protocolos de comunicação de sistema
+Migração e Especificação Arquitetural
+Verificação Funcional e Simulação
+Desenvolvimento de testbenches nativos
+Integração SoC e Síntese em FPGA
+Embutir o núcleo desenvolvido e o subsistema de memória em um SoC LiteX
+Benchmarking e Análise de Resultados
+Coleta de métricas de desempenho utilizando benchmarks consolidados
+Análise de uso de recursos lógicos na FPGA (LUTs, FFs, BRAMs, DSPs) e medição do consumo energético estimado/real do sistema.
+
+Habilidades Adquiridas
+Projeto de sistemas embarcados reconfiguráveis: domínio de ferramentas e metodologias para execução de experimentos controlados e análise comparativa de resultados.
+Validação e benchmarking: competência em utilização de ferramentas de síntese, testes práticos e avaliação de desempenho em termos de recursos, latência e consumo energético.
+Integração de hardware e software: experiência no desenvolvimento de firmware embarcado,configuração de controladores e uso de protocolos de comunicação.
+Documentação técnica e produção científica: elaboração de materiais didáticos, relatórios técnicos e artigos acadêmicos.
+Formação interdisciplinar: integração de conceitos de arquitetura de computadores, processamento de sinais, visão computacional, inteligência artificial.
+
+Referências
+[1] SHI, W. et al. Edge Computing: Vision and Challenges. IEEE Internet of Things Journal, v. 3, n. 5, p. 637-646, 2016.
+ [2] HADI, M.; GLESNER, M. FPGA-based real-time image processing systems: a survey. IEEE Transactions on Industrial Informatics, 2020. 
+[3] CAPOTONDI, A. et al. PULP: A Ultra-Low Power Parallel Architecture for IoT. VLSI Design, 2015. 
+[4] RAY, P. P. A review on TinyML: State-of-the-art and prospects. Journal of King Saud University - Computer and Information Sciences, v. 34, n. 4, p. 1595-1623, 2022. 
+[5] HENNESSY, J. L.; PATTERSON, D. A. Computer Architecture: A Quantitative Approach. 6. ed. San Francisco: Morgan Kaufmann, 2019. 
+[6] WATERMAN, A.; ASANOVIĆ, K. The RISC-V Instruction Set Manual, Volume I: Unprivileged ISA. Document Version 20191213. RISC-V International, 2019. 
+[7] HARRIS, D.; HARRIS, S. Digital Design and Computer Architecture: RISC-V Edition. Morgan Kaufmann, 2021. 
+[8] KERMARREC, F. et al. LiteX: an open-source SoC builder and library based on Migen. arXiv, 2020. Disponível em: https://arxiv.org/abs/2005.02506. 
+[9] M-LABS. Migen Documentation. Disponível em: https://m-labs.hk/migen/. Acesso em: 26 maio 2026.
+ [10] AMARANTH HDL. The Amaranth Hardware Description Language. Documentação oficial. Disponível em: https://amaranth-lang.org/. Acesso em: 26 maio 2026. 
+[11] OPENCORES. Wishbone System-on-Chip (SoC) Interconnection Architecture for Portable IP Cores. Revision B.4. Especificação técnica, 2010. 
+[12] ARM. AMBA AXI and ACE Protocol Specification. ARM IHI 0022E. Especificação técnica. ARM Ltd., 2011.
+
+
+
+

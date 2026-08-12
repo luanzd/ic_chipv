@@ -1,0 +1,47 @@
+Fase 1: Retomada e Baseline Rápido (14/06 a 20/06 - 1 semana)
+O objetivo é reaquecer os motores e garantir os dados de comparação.
+
+14/06 a 16/06: Confirmar que o ambiente LiteX/Migen instalado em maio está a funcionar perfeitamente.
+
+17/06 a 20/06: Gerar o SoC com o VexRiscv (o baseline), compilar os testes de benchmark (CoreMark, Dhrystone) na simulação (Verilator) e anotar os resultados. Começar a redigir a introdução do relatório/artigo.
+
+Fase 2: O Núcleo RV32I Básico em Migen (21/06 a 07/07 - 2.5 semanas)
+Construir o alicerce da tua CPU.
+
+21/06 a 27/06: Implementação do Datapath e da Control Unit para as instruções básicas RV32I. Sem pipeline por agora, apenas ciclo único para garantir o funcionamento.
+
+28/06 a 02/07: Acoplar aos testes oficiais (riscv-tests) e garantir 100% de sucesso nas instruções inteiras.
+
+03/07 a 07/07: Introduzir um pipeline simples (ex: 3 estágios). Usar stalls (bolhas) para resolver conflitos de dados em vez de forwarding complexo, poupando tempo.
+
+Fase 3: Extensões M, C e Customizada (08/07 a 25/07 - 2.5 semanas)
+Aqui entra o grande diferencial do teu projeto.
+
+08/07 a 14/07: Extensão M (multiplicação combinacional simples) e Extensão C (usando o truque do pré-descodificador no estágio de Fetch).
+
+15/07 a 20/07: Desenhar a instrução customizada (Dot-Product). Criar o datapath MAC (Multiply-Accumulate) e mapeá-lo para um opcode não utilizado.
+
+21/07 a 25/07: Validação das novas instruções no pipeline.
+
+Fase 4: Subsistema de Memória e LiteX (26/07 a 11/08 - 2.5 semanas)
+A parte mais crítica e suscetível a bugs.
+
+26/07 a 02/08: Implementar a Instruction Cache e Data Cache (estritamente mapeamento direto / direct-mapped).
+
+03/08 a 08/08: Criar a interface Wishbone no Migen para conectar a CPU ao LiteX. Mapear os CSRs básicos (mstatus, mepc, etc.).
+
+09/08 a 11/08: Fazer o boot da BIOS do LiteX a correr no teu próprio núcleo simulado.
+
+Fase 5: FPGA e Benchmarks Reais (12/08 a 22/08 - 1.5 semanas)
+Ir para o hardware físico.
+
+12/08 a 17/08: Síntese para a placa FPGA. Resolver problemas de timing e verificar ocupação de área (LUTs/FFs).
+
+18/08 a 22/08: Correr os benchmarks novamente, agora no teu hardware e extrair as métricas de área, desempenho e energia para comparação com o VexRiscv.
+
+Fase 6: Escrita e Fecho (23/08 a 31/08 - 1 semana)
+Consolidação académica.
+
+Foco total na escrita. Os gráficos de resultados (O teu núcleo vs. VexRiscv) serão o ponto forte do artigo.
+
+Limpeza do código e criação do material didático / documentação final.
