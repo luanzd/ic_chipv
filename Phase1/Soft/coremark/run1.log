@@ -1,0 +1,1 @@
+Run via litex_sim ./coremark.elf 0x0 0x0 0x66 30 7 1 2000

@@ -1,0 +1,8 @@
+{
+  "venvPath": "/home/luanzd/Research/ChipV",
+  "venv": "litex_venv",
+  "extraPaths": [
+    "/home/luanzd/Research/ChipV/proj_base/Phase2/RV32I"
+  ],
+  "reportMissingTypeStubs": false
+}
