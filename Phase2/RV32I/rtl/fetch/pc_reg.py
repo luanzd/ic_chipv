@@ -1,5 +1,3 @@
-# meu_rv32i/rtl/fetch/pc_reg.py
-
 from migen import *
 from rtl.isa_config import *
 
