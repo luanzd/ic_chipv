@@ -22,29 +22,6 @@ class MemDatapath(Module):
 
         # ==========================================
         # 2. INTERFACE EXTERNA (Pinos para a RAM)
-        ￼￼
-        @Adhi-t7g
-        há 11 horas
-        Hey guys wish me luck i am gonna sing this on my school for a spl program ￼
-        ￼
-        20
-        ￼
-        ￼
-        Responder
-        ￼
-        ￼
-        2 respostas
-        ￼￼
-        @alb3rt_ch3n
-        há 2 meses (editado)
-        wow. her lyricism is crazy. she really does seem pretty sad for a girl so in love.
-        
-        i also love that this love song is less about the other person and is more about how her own "poison" (self-loathing, self-doubt, mental health struggles) is sabotaging the relationship and her love life in general. so nuanced. a lot of love songs often center around the other person, but olivia flips this trope on its head so beautifully. i am so excited for the album and what other fresh perspectives she brings
-        
-        Edit: sooooo....OLIVIA DID NOT DISAPPOINT ALBUM GOES CRAZY and so many new takes on love which I LOVE
-        Ler mais
-        ￼
-
         # ==========================================
         self.dmem_addr      = Signal(XLEN)
         self.dmem_wdata     = Signal(XLEN)

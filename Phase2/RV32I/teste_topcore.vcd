@@ -1,0 +1,5542 @@
+$scope module TopCore $end
+$var wire 32 ! topcore0 $end
+$var wire 32 " topcore1 $end
+$var wire 1 # topcore_fetchdatapath0 $end
+$var wire 1 $ topcore_fetchdatapath1 $end
+$var wire 32 % topcore_fetchdatapath2 $end
+$var wire 32 & topcore_fetchdatapath3 $end
+$var wire 32 ' topcore_fetchdatapath4 $end
+$var wire 32 ( topcore_fetchdatapath5 $end
+$var wire 32 ) topcore_fetchdatapath6 $end
+$var wire 32 * topcore_fetchdatapath_pcreg0 $end
+$var wire 1 + topcore_fetchdatapath_pcreg1 $end
+$var wire 32 , topcore_fetchdatapath_pcreg2 $end
+$var wire 32 - topcore_fetchdatapath_addpc40 $end
+$var wire 32 . topcore_fetchdatapath_addpc41 $end
+$var wire 1 / topcore_fetchdatapath_muxpc0 $end
+$var wire 32 0 topcore_fetchdatapath_muxpc1 $end
+$var wire 32 1 topcore_fetchdatapath_muxpc2 $end
+$var wire 32 2 topcore_fetchdatapath_muxpc3 $end
+$var wire 32 3 topcore_regifid0 $end
+$var wire 32 4 topcore_regifid1 $end
+$var wire 32 5 topcore_regifid2 $end
+$var wire 1 6 topcore_regifid3 $end
+$var wire 1 7 topcore_regifid4 $end
+$var wire 32 8 topcore_regifid5 $end
+$var wire 32 9 topcore_regifid6 $end
+$var wire 32 : topcore_regifid7 $end
+$var wire 32 ; topcore_decodedatapath0 $end
+$var wire 32 < topcore_decodedatapath1 $end
+$var wire 32 = topcore_decodedatapath2 $end
+$var wire 1 > topcore_decodedatapath3 $end
+$var wire 5 ? topcore_decodedatapath4 $end
+$var wire 32 @ topcore_decodedatapath5 $end
+$var wire 1 A topcore_decodedatapath6 $end
+$var wire 5 B topcore_decodedatapath7 $end
+$var wire 32 C topcore_decodedatapath8 $end
+$var wire 32 D topcore_decodedatapath9 $end
+$var wire 32 E topcore_decodedatapath10 $end
+$var wire 5 F topcore_decodedatapath11 $end
+$var wire 5 G topcore_decodedatapath12 $end
+$var wire 5 H topcore_decodedatapath13 $end
+$var wire 4 I topcore_decodedatapath14 $end
+$var wire 1 J topcore_decodedatapath15 $end
+$var wire 2 K topcore_decodedatapath16 $end
+$var wire 1 L topcore_decodedatapath17 $end
+$var wire 1 M topcore_decodedatapath18 $end
+$var wire 1 N topcore_decodedatapath19 $end
+$var wire 2 O topcore_decodedatapath20 $end
+$var wire 1 P topcore_decodedatapath21 $end
+$var wire 1 Q topcore_decodedatapath22 $end
+$var wire 32 R topcore_decodedatapath23 $end
+$var wire 32 S topcore_decodedatapath_decoder0 $end
+$var wire 7 T topcore_decodedatapath_decoder1 $end
+$var wire 5 U topcore_decodedatapath_decoder2 $end
+$var wire 5 V topcore_decodedatapath_decoder3 $end
+$var wire 5 W topcore_decodedatapath_decoder4 $end
+$var wire 5 X topcore_decodedatapath_regfile0 $end
+$var wire 5 Y topcore_decodedatapath_regfile1 $end
+$var wire 1 Z topcore_decodedatapath_regfile2 $end
+$var wire 5 [ topcore_decodedatapath_regfile3 $end
+$var wire 32 \ topcore_decodedatapath_regfile4 $end
+$var wire 32 ] topcore_decodedatapath_regfile5 $end
+$var wire 32 ^ topcore_decodedatapath_regfile6 $end
+$var wire 32 _ topcore_decodedatapath_regfile7 $end
+$var wire 32 ` topcore_decodedatapath_regfile8 $end
+$var wire 32 a topcore_decodedatapath_regfile9 $end
+$var wire 32 b topcore_decodedatapath_regfile10 $end
+$var wire 32 c topcore_decodedatapath_regfile11 $end
+$var wire 32 d topcore_decodedatapath_regfile12 $end
+$var wire 32 e topcore_decodedatapath_regfile13 $end
+$var wire 32 f topcore_decodedatapath_regfile14 $end
+$var wire 32 g topcore_decodedatapath_regfile15 $end
+$var wire 32 h topcore_decodedatapath_regfile16 $end
+$var wire 32 i topcore_decodedatapath_regfile17 $end
+$var wire 32 j topcore_decodedatapath_regfile18 $end
+$var wire 32 k topcore_decodedatapath_regfile19 $end
+$var wire 32 l topcore_decodedatapath_regfile20 $end
+$var wire 32 m topcore_decodedatapath_regfile21 $end
+$var wire 32 n topcore_decodedatapath_regfile22 $end
+$var wire 32 o topcore_decodedatapath_regfile23 $end
+$var wire 32 p topcore_decodedatapath_regfile24 $end
+$var wire 32 q topcore_decodedatapath_regfile25 $end
+$var wire 32 r topcore_decodedatapath_regfile26 $end
+$var wire 32 s topcore_decodedatapath_regfile27 $end
+$var wire 32 t topcore_decodedatapath_regfile28 $end
+$var wire 32 u topcore_decodedatapath_regfile29 $end
+$var wire 32 v topcore_decodedatapath_regfile30 $end
+$var wire 32 w topcore_decodedatapath_regfile31 $end
+$var wire 32 x topcore_decodedatapath_regfile32 $end
+$var wire 32 y topcore_decodedatapath_regfile33 $end
+$var wire 32 z topcore_decodedatapath_regfile34 $end
+$var wire 32 { topcore_decodedatapath_regfile35 $end
+$var wire 32 | topcore_decodedatapath_regfile36 $end
+$var wire 32 } topcore_decodedatapath_regfile37 $end
+$var wire 32 ~ topcore_decodedatapath_regfile38 $end
+$var wire 32 "! topcore_decodedatapath_immgen0 $end
+$var wire 7 "" topcore_decodedatapath_immgen1 $end
+$var wire 32 "# topcore_decodedatapath_immgen2 $end
+$var wire 32 "$ topcore_decodedatapath_immgen_imm_i $end
+$var wire 32 "% topcore_decodedatapath_immgen_imm_s $end
+$var wire 32 "& topcore_decodedatapath_immgen_imm_b $end
+$var wire 32 "' topcore_decodedatapath_immgen_imm_u $end
+$var wire 32 "( topcore_decodedatapath_immgen_imm_j $end
+$var wire 7 ") topcore_decodedatapath_control0 $end
+$var wire 1 "* topcore_decodedatapath_control1 $end
+$var wire 2 "+ topcore_decodedatapath_control2 $end
+$var wire 1 ", topcore_decodedatapath_control3 $end
+$var wire 1 "- topcore_decodedatapath_control4 $end
+$var wire 1 ". topcore_decodedatapath_control5 $end
+$var wire 2 "/ topcore_decodedatapath_control6 $end
+$var wire 1 "0 topcore_decodedatapath_hazardbranchunit0 $end
+$var wire 5 "1 topcore_decodedatapath_hazardbranchunit1 $end
+$var wire 5 "2 topcore_decodedatapath_hazardbranchunit2 $end
+$var wire 5 "3 topcore_decodedatapath_hazardbranchunit3 $end
+$var wire 7 "4 topcore_decodedatapath_hazardbranchunit4 $end
+$var wire 3 "5 topcore_decodedatapath_hazardbranchunit5 $end
+$var wire 32 "6 topcore_decodedatapath_hazardbranchunit6 $end
+$var wire 32 "7 topcore_decodedatapath_hazardbranchunit7 $end
+$var wire 1 "8 topcore_decodedatapath_hazardbranchunit8 $end
+$var wire 1 "9 topcore_decodedatapath_hazardbranchunit9 $end
+$var wire 32 ": topcore_decodedatapath_hazardbranchunit_rs1_s $end
+$var wire 32 "; topcore_decodedatapath_hazardbranchunit_rs2_s $end
+$var wire 32 "< topcore_regidex0 $end
+$var wire 32 "= topcore_regidex1 $end
+$var wire 32 "> topcore_regidex2 $end
+$var wire 32 "? topcore_regidex3 $end
+$var wire 32 "@ topcore_regidex4 $end
+$var wire 5 "A topcore_regidex5 $end
+$var wire 4 "B topcore_regidex6 $end
+$var wire 5 "C topcore_regidex7 $end
+$var wire 5 "D topcore_regidex8 $end
+$var wire 1 "E topcore_regidex9 $end
+$var wire 2 "F topcore_regidex10 $end
+$var wire 1 "G topcore_regidex11 $end
+$var wire 1 "H topcore_regidex12 $end
+$var wire 1 "I topcore_regidex13 $end
+$var wire 2 "J topcore_regidex14 $end
+$var wire 1 "K topcore_regidex15 $end
+$var wire 32 "L topcore_regidex16 $end
+$var wire 32 "M topcore_regidex17 $end
+$var wire 32 "N topcore_regidex18 $end
+$var wire 32 "O topcore_regidex19 $end
+$var wire 32 "P topcore_regidex20 $end
+$var wire 5 "Q topcore_regidex21 $end
+$var wire 4 "R topcore_regidex22 $end
+$var wire 5 "S topcore_regidex23 $end
+$var wire 5 "T topcore_regidex24 $end
+$var wire 1 "U topcore_regidex25 $end
+$var wire 2 "V topcore_regidex26 $end
+$var wire 1 "W topcore_regidex27 $end
+$var wire 1 "X topcore_regidex28 $end
+$var wire 1 "Y topcore_regidex29 $end
+$var wire 2 "Z topcore_regidex30 $end
+$var wire 32 "[ topcore_exedatapath0 $end
+$var wire 32 "\ topcore_exedatapath1 $end
+$var wire 32 "] topcore_exedatapath2 $end
+$var wire 32 "^ topcore_exedatapath3 $end
+$var wire 32 "_ topcore_exedatapath4 $end
+$var wire 5 "` topcore_exedatapath5 $end
+$var wire 5 "a topcore_exedatapath6 $end
+$var wire 5 "b topcore_exedatapath7 $end
+$var wire 4 "c topcore_exedatapath8 $end
+$var wire 1 "d topcore_exedatapath9 $end
+$var wire 2 "e topcore_exedatapath10 $end
+$var wire 1 "f topcore_exedatapath11 $end
+$var wire 1 "g topcore_exedatapath12 $end
+$var wire 1 "h topcore_exedatapath13 $end
+$var wire 1 "i topcore_exedatapath14 $end
+$var wire 32 "j topcore_exedatapath15 $end
+$var wire 32 "k topcore_exedatapath16 $end
+$var wire 5 "l topcore_exedatapath17 $end
+$var wire 1 "m topcore_exedatapath18 $end
+$var wire 5 "n topcore_exedatapath19 $end
+$var wire 1 "o topcore_exedatapath20 $end
+$var wire 32 "p topcore_exedatapath21 $end
+$var wire 32 "q topcore_exedatapath22 $end
+$var wire 5 "r topcore_exedatapath23 $end
+$var wire 32 "s topcore_exedatapath24 $end
+$var wire 1 "t topcore_exedatapath25 $end
+$var wire 1 "u topcore_exedatapath26 $end
+$var wire 1 "v topcore_exedatapath27 $end
+$var wire 1 "w topcore_exedatapath28 $end
+$var wire 4 "x topcore_exedatapath_ula0 $end
+$var wire 32 "y topcore_exedatapath_ula1 $end
+$var wire 32 "z topcore_exedatapath_ula2 $end
+$var wire 32 "{ topcore_exedatapath_ula3 $end
+$var wire 1 "| topcore_exedatapath_ula4 $end
+$var wire 32 "} topcore_exedatapath_ula_a_signed $end
+$var wire 32 "~ topcore_exedatapath_ula_b_signed $end
+$var wire 5 #! topcore_exedatapath_ula_shamt $end
+$var wire 2 #" topcore_exedatapath_alucontrol0 $end
+$var wire 4 ## topcore_exedatapath_alucontrol1 $end
+$var wire 4 #$ topcore_exedatapath_alucontrol2 $end
+$var wire 3 #% topcore_exedatapath_alucontrol_funct3 $end
+$var wire 1 #& topcore_exedatapath_alucontrol_bit30 $end
+$var wire 1 #' topcore_exedatapath_muxalu0 $end
+$var wire 32 #( topcore_exedatapath_muxalu1 $end
+$var wire 32 #) topcore_exedatapath_muxalu2 $end
+$var wire 32 #* topcore_exedatapath_muxalu3 $end
+$var wire 5 #+ topcore_exedatapath_forwardingunit0 $end
+$var wire 5 #, topcore_exedatapath_forwardingunit1 $end
+$var wire 32 #- topcore_exedatapath_forwardingunit2 $end
+$var wire 32 #. topcore_exedatapath_forwardingunit3 $end
+$var wire 1 #/ topcore_exedatapath_forwardingunit4 $end
+$var wire 5 #0 topcore_exedatapath_forwardingunit5 $end
+$var wire 32 #1 topcore_exedatapath_forwardingunit6 $end
+$var wire 1 #2 topcore_exedatapath_forwardingunit7 $end
+$var wire 5 #3 topcore_exedatapath_forwardingunit8 $end
+$var wire 32 #4 topcore_exedatapath_forwardingunit9 $end
+$var wire 32 #5 topcore_exedatapath_forwardingunit10 $end
+$var wire 32 #6 topcore_exedatapath_forwardingunit11 $end
+$var wire 32 #7 topcore_exedatapath_bypass_a_out $end
+$var wire 32 #8 topcore_exedatapath_bypass_b_out $end
+$var wire 32 #9 topcore_regexmem0 $end
+$var wire 32 #: topcore_regexmem1 $end
+$var wire 5 #; topcore_regexmem2 $end
+$var wire 32 #< topcore_regexmem3 $end
+$var wire 1 #= topcore_regexmem4 $end
+$var wire 1 #> topcore_regexmem5 $end
+$var wire 1 #? topcore_regexmem6 $end
+$var wire 2 #@ topcore_regexmem7 $end
+$var wire 1 #A topcore_regexmem8 $end
+$var wire 32 #B topcore_regexmem9 $end
+$var wire 32 #C topcore_regexmem10 $end
+$var wire 5 #D topcore_regexmem11 $end
+$var wire 32 #E topcore_regexmem12 $end
+$var wire 1 #F topcore_regexmem13 $end
+$var wire 1 #G topcore_regexmem14 $end
+$var wire 1 #H topcore_regexmem15 $end
+$var wire 2 #I topcore_regexmem16 $end
+$var wire 32 #J topcore_memdatapath0 $end
+$var wire 32 #K topcore_memdatapath1 $end
+$var wire 5 #L topcore_memdatapath2 $end
+$var wire 32 #M topcore_memdatapath3 $end
+$var wire 1 #N topcore_memdatapath4 $end
+$var wire 1 #O topcore_memdatapath5 $end
+$var wire 1 #P topcore_memdatapath6 $end
+$var wire 2 #Q topcore_memdatapath7 $end
+$var wire 32 #R topcore_memdatapath8 $end
+$var wire 32 #S topcore_memdatapath9 $end
+$var wire 1 #T topcore_memdatapath10 $end
+$var wire 32 #U topcore_memdatapath11 $end
+$var wire 32 #V topcore_memdatapath12 $end
+$var wire 32 #W topcore_memdatapath13 $end
+$var wire 5 #X topcore_memdatapath14 $end
+$var wire 32 #Y topcore_memdatapath15 $end
+$var wire 1 #Z topcore_memdatapath16 $end
+$var wire 2 #[ topcore_memdatapath17 $end
+$var wire 32 #\ topcore_regmemwb0 $end
+$var wire 32 #] topcore_regmemwb1 $end
+$var wire 5 #^ topcore_regmemwb2 $end
+$var wire 32 #_ topcore_regmemwb3 $end
+$var wire 1 #` topcore_regmemwb4 $end
+$var wire 1 #a topcore_regmemwb5 $end
+$var wire 32 #b topcore_regmemwb6 $end
+$var wire 32 #c topcore_regmemwb7 $end
+$var wire 5 #d topcore_regmemwb8 $end
+$var wire 32 #e topcore_regmemwb9 $end
+$var wire 1 #f topcore_regmemwb10 $end
+$var wire 1 #g topcore_regmemwb11 $end
+$var wire 32 #h topcore_wbdatapath0 $end
+$var wire 32 #i topcore_wbdatapath1 $end
+$var wire 32 #j topcore_wbdatapath2 $end
+$var wire 5 #k topcore_wbdatapath3 $end
+$var wire 1 #l topcore_wbdatapath4 $end
+$var wire 2 #m topcore_wbdatapath5 $end
+$var wire 5 #n topcore_wbdatapath6 $end
+$var wire 32 #o topcore_wbdatapath7 $end
+$var wire 1 #p topcore_wbdatapath8 $end
+$var wire 32 #q topcore_datamemory0 $end
+$var wire 32 #r topcore_datamemory1 $end
+$var wire 1 #s topcore_datamemory2 $end
+$var wire 32 #t topcore_datamemory3 $end
+$var wire 10 #u topcore_datamemory_rdport_adr $end
+$var wire 32 #v topcore_datamemory_rdport_dat_r $end
+$var wire 10 #w topcore_datamemory_wrport_adr $end
+$var wire 32 #x topcore_datamemory_wrport_dat_r $end
+$var wire 1 #y topcore_datamemory_wrport_we $end
+$var wire 32 #z topcore_datamemory_wrport_dat_w $end
+$var wire 32 #{ mem_data_0 $end
+$var wire 32 #| mem_data_1 $end
+$var wire 32 #} mem_data_2 $end
+$var wire 32 #~ mem_data_3 $end
+$var wire 32 $! mem_data_4 $end
+$var wire 32 $" mem_data_5 $end
+$var wire 32 $# mem_data_6 $end
+$var wire 32 $$ mem_data_7 $end
+$var wire 32 $% mem_data_8 $end
+$var wire 32 $& mem_data_9 $end
+$var wire 32 $' mem_data_10 $end
+$var wire 32 $( mem_data_11 $end
+$var wire 32 $) mem_data_12 $end
+$var wire 32 $* mem_data_13 $end
+$var wire 32 $+ mem_data_14 $end
+$var wire 32 $, mem_data_15 $end
+$var wire 32 $- mem_data_16 $end
+$var wire 32 $. mem_data_17 $end
+$var wire 32 $/ mem_data_18 $end
+$var wire 32 $0 mem_data_19 $end
+$var wire 32 $1 mem_data_20 $end
+$var wire 32 $2 mem_data_21 $end
+$var wire 32 $3 mem_data_22 $end
+$var wire 32 $4 mem_data_23 $end
+$var wire 32 $5 mem_data_24 $end
+$var wire 32 $6 mem_data_25 $end
+$var wire 32 $7 mem_data_26 $end
+$var wire 32 $8 mem_data_27 $end
+$var wire 32 $9 mem_data_28 $end
+$var wire 32 $: mem_data_29 $end
+$var wire 32 $; mem_data_30 $end
+$var wire 32 $< mem_data_31 $end
+$var wire 32 $= mem_data_32 $end
+$var wire 32 $> mem_data_33 $end
+$var wire 32 $? mem_data_34 $end
+$var wire 32 $@ mem_data_35 $end
+$var wire 32 $A mem_data_36 $end
+$var wire 32 $B mem_data_37 $end
+$var wire 32 $C mem_data_38 $end
+$var wire 32 $D mem_data_39 $end
+$var wire 32 $E mem_data_40 $end
+$var wire 32 $F mem_data_41 $end
+$var wire 32 $G mem_data_42 $end
+$var wire 32 $H mem_data_43 $end
+$var wire 32 $I mem_data_44 $end
+$var wire 32 $J mem_data_45 $end
+$var wire 32 $K mem_data_46 $end
+$var wire 32 $L mem_data_47 $end
+$var wire 32 $M mem_data_48 $end
+$var wire 32 $N mem_data_49 $end
+$var wire 32 $O mem_data_50 $end
+$var wire 32 $P mem_data_51 $end
+$var wire 32 $Q mem_data_52 $end
+$var wire 32 $R mem_data_53 $end
+$var wire 32 $S mem_data_54 $end
+$var wire 32 $T mem_data_55 $end
+$var wire 32 $U mem_data_56 $end
+$var wire 32 $V mem_data_57 $end
+$var wire 32 $W mem_data_58 $end
+$var wire 32 $X mem_data_59 $end
+$var wire 32 $Y mem_data_60 $end
+$var wire 32 $Z mem_data_61 $end
+$var wire 32 $[ mem_data_62 $end
+$var wire 32 $\ mem_data_63 $end
+$var wire 32 $] mem_data_64 $end
+$var wire 32 $^ mem_data_65 $end
+$var wire 32 $_ mem_data_66 $end
+$var wire 32 $` mem_data_67 $end
+$var wire 32 $a mem_data_68 $end
+$var wire 32 $b mem_data_69 $end
+$var wire 32 $c mem_data_70 $end
+$var wire 32 $d mem_data_71 $end
+$var wire 32 $e mem_data_72 $end
+$var wire 32 $f mem_data_73 $end
+$var wire 32 $g mem_data_74 $end
+$var wire 32 $h mem_data_75 $end
+$var wire 32 $i mem_data_76 $end
+$var wire 32 $j mem_data_77 $end
+$var wire 32 $k mem_data_78 $end
+$var wire 32 $l mem_data_79 $end
+$var wire 32 $m mem_data_80 $end
+$var wire 32 $n mem_data_81 $end
+$var wire 32 $o mem_data_82 $end
+$var wire 32 $p mem_data_83 $end
+$var wire 32 $q mem_data_84 $end
+$var wire 32 $r mem_data_85 $end
+$var wire 32 $s mem_data_86 $end
+$var wire 32 $t mem_data_87 $end
+$var wire 32 $u mem_data_88 $end
+$var wire 32 $v mem_data_89 $end
+$var wire 32 $w mem_data_90 $end
+$var wire 32 $x mem_data_91 $end
+$var wire 32 $y mem_data_92 $end
+$var wire 32 $z mem_data_93 $end
+$var wire 32 ${ mem_data_94 $end
+$var wire 32 $| mem_data_95 $end
+$var wire 32 $} mem_data_96 $end
+$var wire 32 $~ mem_data_97 $end
+$var wire 32 %! mem_data_98 $end
+$var wire 32 %" mem_data_99 $end
+$var wire 32 %# mem_data_100 $end
+$var wire 32 %$ mem_data_101 $end
+$var wire 32 %% mem_data_102 $end
+$var wire 32 %& mem_data_103 $end
+$var wire 32 %' mem_data_104 $end
+$var wire 32 %( mem_data_105 $end
+$var wire 32 %) mem_data_106 $end
+$var wire 32 %* mem_data_107 $end
+$var wire 32 %+ mem_data_108 $end
+$var wire 32 %, mem_data_109 $end
+$var wire 32 %- mem_data_110 $end
+$var wire 32 %. mem_data_111 $end
+$var wire 32 %/ mem_data_112 $end
+$var wire 32 %0 mem_data_113 $end
+$var wire 32 %1 mem_data_114 $end
+$var wire 32 %2 mem_data_115 $end
+$var wire 32 %3 mem_data_116 $end
+$var wire 32 %4 mem_data_117 $end
+$var wire 32 %5 mem_data_118 $end
+$var wire 32 %6 mem_data_119 $end
+$var wire 32 %7 mem_data_120 $end
+$var wire 32 %8 mem_data_121 $end
+$var wire 32 %9 mem_data_122 $end
+$var wire 32 %: mem_data_123 $end
+$var wire 32 %; mem_data_124 $end
+$var wire 32 %< mem_data_125 $end
+$var wire 32 %= mem_data_126 $end
+$var wire 32 %> mem_data_127 $end
+$var wire 32 %? mem_data_128 $end
+$var wire 32 %@ mem_data_129 $end
+$var wire 32 %A mem_data_130 $end
+$var wire 32 %B mem_data_131 $end
+$var wire 32 %C mem_data_132 $end
+$var wire 32 %D mem_data_133 $end
+$var wire 32 %E mem_data_134 $end
+$var wire 32 %F mem_data_135 $end
+$var wire 32 %G mem_data_136 $end
+$var wire 32 %H mem_data_137 $end
+$var wire 32 %I mem_data_138 $end
+$var wire 32 %J mem_data_139 $end
+$var wire 32 %K mem_data_140 $end
+$var wire 32 %L mem_data_141 $end
+$var wire 32 %M mem_data_142 $end
+$var wire 32 %N mem_data_143 $end
+$var wire 32 %O mem_data_144 $end
+$var wire 32 %P mem_data_145 $end
+$var wire 32 %Q mem_data_146 $end
+$var wire 32 %R mem_data_147 $end
+$var wire 32 %S mem_data_148 $end
+$var wire 32 %T mem_data_149 $end
+$var wire 32 %U mem_data_150 $end
+$var wire 32 %V mem_data_151 $end
+$var wire 32 %W mem_data_152 $end
+$var wire 32 %X mem_data_153 $end
+$var wire 32 %Y mem_data_154 $end
+$var wire 32 %Z mem_data_155 $end
+$var wire 32 %[ mem_data_156 $end
+$var wire 32 %\ mem_data_157 $end
+$var wire 32 %] mem_data_158 $end
+$var wire 32 %^ mem_data_159 $end
+$var wire 32 %_ mem_data_160 $end
+$var wire 32 %` mem_data_161 $end
+$var wire 32 %a mem_data_162 $end
+$var wire 32 %b mem_data_163 $end
+$var wire 32 %c mem_data_164 $end
+$var wire 32 %d mem_data_165 $end
+$var wire 32 %e mem_data_166 $end
+$var wire 32 %f mem_data_167 $end
+$var wire 32 %g mem_data_168 $end
+$var wire 32 %h mem_data_169 $end
+$var wire 32 %i mem_data_170 $end
+$var wire 32 %j mem_data_171 $end
+$var wire 32 %k mem_data_172 $end
+$var wire 32 %l mem_data_173 $end
+$var wire 32 %m mem_data_174 $end
+$var wire 32 %n mem_data_175 $end
+$var wire 32 %o mem_data_176 $end
+$var wire 32 %p mem_data_177 $end
+$var wire 32 %q mem_data_178 $end
+$var wire 32 %r mem_data_179 $end
+$var wire 32 %s mem_data_180 $end
+$var wire 32 %t mem_data_181 $end
+$var wire 32 %u mem_data_182 $end
+$var wire 32 %v mem_data_183 $end
+$var wire 32 %w mem_data_184 $end
+$var wire 32 %x mem_data_185 $end
+$var wire 32 %y mem_data_186 $end
+$var wire 32 %z mem_data_187 $end
+$var wire 32 %{ mem_data_188 $end
+$var wire 32 %| mem_data_189 $end
+$var wire 32 %} mem_data_190 $end
+$var wire 32 %~ mem_data_191 $end
+$var wire 32 &! mem_data_192 $end
+$var wire 32 &" mem_data_193 $end
+$var wire 32 &# mem_data_194 $end
+$var wire 32 &$ mem_data_195 $end
+$var wire 32 &% mem_data_196 $end
+$var wire 32 && mem_data_197 $end
+$var wire 32 &' mem_data_198 $end
+$var wire 32 &( mem_data_199 $end
+$var wire 32 &) mem_data_200 $end
+$var wire 32 &* mem_data_201 $end
+$var wire 32 &+ mem_data_202 $end
+$var wire 32 &, mem_data_203 $end
+$var wire 32 &- mem_data_204 $end
+$var wire 32 &. mem_data_205 $end
+$var wire 32 &/ mem_data_206 $end
+$var wire 32 &0 mem_data_207 $end
+$var wire 32 &1 mem_data_208 $end
+$var wire 32 &2 mem_data_209 $end
+$var wire 32 &3 mem_data_210 $end
+$var wire 32 &4 mem_data_211 $end
+$var wire 32 &5 mem_data_212 $end
+$var wire 32 &6 mem_data_213 $end
+$var wire 32 &7 mem_data_214 $end
+$var wire 32 &8 mem_data_215 $end
+$var wire 32 &9 mem_data_216 $end
+$var wire 32 &: mem_data_217 $end
+$var wire 32 &; mem_data_218 $end
+$var wire 32 &< mem_data_219 $end
+$var wire 32 &= mem_data_220 $end
+$var wire 32 &> mem_data_221 $end
+$var wire 32 &? mem_data_222 $end
+$var wire 32 &@ mem_data_223 $end
+$var wire 32 &A mem_data_224 $end
+$var wire 32 &B mem_data_225 $end
+$var wire 32 &C mem_data_226 $end
+$var wire 32 &D mem_data_227 $end
+$var wire 32 &E mem_data_228 $end
+$var wire 32 &F mem_data_229 $end
+$var wire 32 &G mem_data_230 $end
+$var wire 32 &H mem_data_231 $end
+$var wire 32 &I mem_data_232 $end
+$var wire 32 &J mem_data_233 $end
+$var wire 32 &K mem_data_234 $end
+$var wire 32 &L mem_data_235 $end
+$var wire 32 &M mem_data_236 $end
+$var wire 32 &N mem_data_237 $end
+$var wire 32 &O mem_data_238 $end
+$var wire 32 &P mem_data_239 $end
+$var wire 32 &Q mem_data_240 $end
+$var wire 32 &R mem_data_241 $end
+$var wire 32 &S mem_data_242 $end
+$var wire 32 &T mem_data_243 $end
+$var wire 32 &U mem_data_244 $end
+$var wire 32 &V mem_data_245 $end
+$var wire 32 &W mem_data_246 $end
+$var wire 32 &X mem_data_247 $end
+$var wire 32 &Y mem_data_248 $end
+$var wire 32 &Z mem_data_249 $end
+$var wire 32 &[ mem_data_250 $end
+$var wire 32 &\ mem_data_251 $end
+$var wire 32 &] mem_data_252 $end
+$var wire 32 &^ mem_data_253 $end
+$var wire 32 &_ mem_data_254 $end
+$var wire 32 &` mem_data_255 $end
+$var wire 32 &a mem_data_256 $end
+$var wire 32 &b mem_data_257 $end
+$var wire 32 &c mem_data_258 $end
+$var wire 32 &d mem_data_259 $end
+$var wire 32 &e mem_data_260 $end
+$var wire 32 &f mem_data_261 $end
+$var wire 32 &g mem_data_262 $end
+$var wire 32 &h mem_data_263 $end
+$var wire 32 &i mem_data_264 $end
+$var wire 32 &j mem_data_265 $end
+$var wire 32 &k mem_data_266 $end
+$var wire 32 &l mem_data_267 $end
+$var wire 32 &m mem_data_268 $end
+$var wire 32 &n mem_data_269 $end
+$var wire 32 &o mem_data_270 $end
+$var wire 32 &p mem_data_271 $end
+$var wire 32 &q mem_data_272 $end
+$var wire 32 &r mem_data_273 $end
+$var wire 32 &s mem_data_274 $end
+$var wire 32 &t mem_data_275 $end
+$var wire 32 &u mem_data_276 $end
+$var wire 32 &v mem_data_277 $end
+$var wire 32 &w mem_data_278 $end
+$var wire 32 &x mem_data_279 $end
+$var wire 32 &y mem_data_280 $end
+$var wire 32 &z mem_data_281 $end
+$var wire 32 &{ mem_data_282 $end
+$var wire 32 &| mem_data_283 $end
+$var wire 32 &} mem_data_284 $end
+$var wire 32 &~ mem_data_285 $end
+$var wire 32 '! mem_data_286 $end
+$var wire 32 '" mem_data_287 $end
+$var wire 32 '# mem_data_288 $end
+$var wire 32 '$ mem_data_289 $end
+$var wire 32 '% mem_data_290 $end
+$var wire 32 '& mem_data_291 $end
+$var wire 32 '' mem_data_292 $end
+$var wire 32 '( mem_data_293 $end
+$var wire 32 ') mem_data_294 $end
+$var wire 32 '* mem_data_295 $end
+$var wire 32 '+ mem_data_296 $end
+$var wire 32 ', mem_data_297 $end
+$var wire 32 '- mem_data_298 $end
+$var wire 32 '. mem_data_299 $end
+$var wire 32 '/ mem_data_300 $end
+$var wire 32 '0 mem_data_301 $end
+$var wire 32 '1 mem_data_302 $end
+$var wire 32 '2 mem_data_303 $end
+$var wire 32 '3 mem_data_304 $end
+$var wire 32 '4 mem_data_305 $end
+$var wire 32 '5 mem_data_306 $end
+$var wire 32 '6 mem_data_307 $end
+$var wire 32 '7 mem_data_308 $end
+$var wire 32 '8 mem_data_309 $end
+$var wire 32 '9 mem_data_310 $end
+$var wire 32 ': mem_data_311 $end
+$var wire 32 '; mem_data_312 $end
+$var wire 32 '< mem_data_313 $end
+$var wire 32 '= mem_data_314 $end
+$var wire 32 '> mem_data_315 $end
+$var wire 32 '? mem_data_316 $end
+$var wire 32 '@ mem_data_317 $end
+$var wire 32 'A mem_data_318 $end
+$var wire 32 'B mem_data_319 $end
+$var wire 32 'C mem_data_320 $end
+$var wire 32 'D mem_data_321 $end
+$var wire 32 'E mem_data_322 $end
+$var wire 32 'F mem_data_323 $end
+$var wire 32 'G mem_data_324 $end
+$var wire 32 'H mem_data_325 $end
+$var wire 32 'I mem_data_326 $end
+$var wire 32 'J mem_data_327 $end
+$var wire 32 'K mem_data_328 $end
+$var wire 32 'L mem_data_329 $end
+$var wire 32 'M mem_data_330 $end
+$var wire 32 'N mem_data_331 $end
+$var wire 32 'O mem_data_332 $end
+$var wire 32 'P mem_data_333 $end
+$var wire 32 'Q mem_data_334 $end
+$var wire 32 'R mem_data_335 $end
+$var wire 32 'S mem_data_336 $end
+$var wire 32 'T mem_data_337 $end
+$var wire 32 'U mem_data_338 $end
+$var wire 32 'V mem_data_339 $end
+$var wire 32 'W mem_data_340 $end
+$var wire 32 'X mem_data_341 $end
+$var wire 32 'Y mem_data_342 $end
+$var wire 32 'Z mem_data_343 $end
+$var wire 32 '[ mem_data_344 $end
+$var wire 32 '\ mem_data_345 $end
+$var wire 32 '] mem_data_346 $end
+$var wire 32 '^ mem_data_347 $end
+$var wire 32 '_ mem_data_348 $end
+$var wire 32 '` mem_data_349 $end
+$var wire 32 'a mem_data_350 $end
+$var wire 32 'b mem_data_351 $end
+$var wire 32 'c mem_data_352 $end
+$var wire 32 'd mem_data_353 $end
+$var wire 32 'e mem_data_354 $end
+$var wire 32 'f mem_data_355 $end
+$var wire 32 'g mem_data_356 $end
+$var wire 32 'h mem_data_357 $end
+$var wire 32 'i mem_data_358 $end
+$var wire 32 'j mem_data_359 $end
+$var wire 32 'k mem_data_360 $end
+$var wire 32 'l mem_data_361 $end
+$var wire 32 'm mem_data_362 $end
+$var wire 32 'n mem_data_363 $end
+$var wire 32 'o mem_data_364 $end
+$var wire 32 'p mem_data_365 $end
+$var wire 32 'q mem_data_366 $end
+$var wire 32 'r mem_data_367 $end
+$var wire 32 's mem_data_368 $end
+$var wire 32 't mem_data_369 $end
+$var wire 32 'u mem_data_370 $end
+$var wire 32 'v mem_data_371 $end
+$var wire 32 'w mem_data_372 $end
+$var wire 32 'x mem_data_373 $end
+$var wire 32 'y mem_data_374 $end
+$var wire 32 'z mem_data_375 $end
+$var wire 32 '{ mem_data_376 $end
+$var wire 32 '| mem_data_377 $end
+$var wire 32 '} mem_data_378 $end
+$var wire 32 '~ mem_data_379 $end
+$var wire 32 (! mem_data_380 $end
+$var wire 32 (" mem_data_381 $end
+$var wire 32 (# mem_data_382 $end
+$var wire 32 ($ mem_data_383 $end
+$var wire 32 (% mem_data_384 $end
+$var wire 32 (& mem_data_385 $end
+$var wire 32 (' mem_data_386 $end
+$var wire 32 (( mem_data_387 $end
+$var wire 32 () mem_data_388 $end
+$var wire 32 (* mem_data_389 $end
+$var wire 32 (+ mem_data_390 $end
+$var wire 32 (, mem_data_391 $end
+$var wire 32 (- mem_data_392 $end
+$var wire 32 (. mem_data_393 $end
+$var wire 32 (/ mem_data_394 $end
+$var wire 32 (0 mem_data_395 $end
+$var wire 32 (1 mem_data_396 $end
+$var wire 32 (2 mem_data_397 $end
+$var wire 32 (3 mem_data_398 $end
+$var wire 32 (4 mem_data_399 $end
+$var wire 32 (5 mem_data_400 $end
+$var wire 32 (6 mem_data_401 $end
+$var wire 32 (7 mem_data_402 $end
+$var wire 32 (8 mem_data_403 $end
+$var wire 32 (9 mem_data_404 $end
+$var wire 32 (: mem_data_405 $end
+$var wire 32 (; mem_data_406 $end
+$var wire 32 (< mem_data_407 $end
+$var wire 32 (= mem_data_408 $end
+$var wire 32 (> mem_data_409 $end
+$var wire 32 (? mem_data_410 $end
+$var wire 32 (@ mem_data_411 $end
+$var wire 32 (A mem_data_412 $end
+$var wire 32 (B mem_data_413 $end
+$var wire 32 (C mem_data_414 $end
+$var wire 32 (D mem_data_415 $end
+$var wire 32 (E mem_data_416 $end
+$var wire 32 (F mem_data_417 $end
+$var wire 32 (G mem_data_418 $end
+$var wire 32 (H mem_data_419 $end
+$var wire 32 (I mem_data_420 $end
+$var wire 32 (J mem_data_421 $end
+$var wire 32 (K mem_data_422 $end
+$var wire 32 (L mem_data_423 $end
+$var wire 32 (M mem_data_424 $end
+$var wire 32 (N mem_data_425 $end
+$var wire 32 (O mem_data_426 $end
+$var wire 32 (P mem_data_427 $end
+$var wire 32 (Q mem_data_428 $end
+$var wire 32 (R mem_data_429 $end
+$var wire 32 (S mem_data_430 $end
+$var wire 32 (T mem_data_431 $end
+$var wire 32 (U mem_data_432 $end
+$var wire 32 (V mem_data_433 $end
+$var wire 32 (W mem_data_434 $end
+$var wire 32 (X mem_data_435 $end
+$var wire 32 (Y mem_data_436 $end
+$var wire 32 (Z mem_data_437 $end
+$var wire 32 ([ mem_data_438 $end
+$var wire 32 (\ mem_data_439 $end
+$var wire 32 (] mem_data_440 $end
+$var wire 32 (^ mem_data_441 $end
+$var wire 32 (_ mem_data_442 $end
+$var wire 32 (` mem_data_443 $end
+$var wire 32 (a mem_data_444 $end
+$var wire 32 (b mem_data_445 $end
+$var wire 32 (c mem_data_446 $end
+$var wire 32 (d mem_data_447 $end
+$var wire 32 (e mem_data_448 $end
+$var wire 32 (f mem_data_449 $end
+$var wire 32 (g mem_data_450 $end
+$var wire 32 (h mem_data_451 $end
+$var wire 32 (i mem_data_452 $end
+$var wire 32 (j mem_data_453 $end
+$var wire 32 (k mem_data_454 $end
+$var wire 32 (l mem_data_455 $end
+$var wire 32 (m mem_data_456 $end
+$var wire 32 (n mem_data_457 $end
+$var wire 32 (o mem_data_458 $end
+$var wire 32 (p mem_data_459 $end
+$var wire 32 (q mem_data_460 $end
+$var wire 32 (r mem_data_461 $end
+$var wire 32 (s mem_data_462 $end
+$var wire 32 (t mem_data_463 $end
+$var wire 32 (u mem_data_464 $end
+$var wire 32 (v mem_data_465 $end
+$var wire 32 (w mem_data_466 $end
+$var wire 32 (x mem_data_467 $end
+$var wire 32 (y mem_data_468 $end
+$var wire 32 (z mem_data_469 $end
+$var wire 32 ({ mem_data_470 $end
+$var wire 32 (| mem_data_471 $end
+$var wire 32 (} mem_data_472 $end
+$var wire 32 (~ mem_data_473 $end
+$var wire 32 )! mem_data_474 $end
+$var wire 32 )" mem_data_475 $end
+$var wire 32 )# mem_data_476 $end
+$var wire 32 )$ mem_data_477 $end
+$var wire 32 )% mem_data_478 $end
+$var wire 32 )& mem_data_479 $end
+$var wire 32 )' mem_data_480 $end
+$var wire 32 )( mem_data_481 $end
+$var wire 32 )) mem_data_482 $end
+$var wire 32 )* mem_data_483 $end
+$var wire 32 )+ mem_data_484 $end
+$var wire 32 ), mem_data_485 $end
+$var wire 32 )- mem_data_486 $end
+$var wire 32 ). mem_data_487 $end
+$var wire 32 )/ mem_data_488 $end
+$var wire 32 )0 mem_data_489 $end
+$var wire 32 )1 mem_data_490 $end
+$var wire 32 )2 mem_data_491 $end
+$var wire 32 )3 mem_data_492 $end
+$var wire 32 )4 mem_data_493 $end
+$var wire 32 )5 mem_data_494 $end
+$var wire 32 )6 mem_data_495 $end
+$var wire 32 )7 mem_data_496 $end
+$var wire 32 )8 mem_data_497 $end
+$var wire 32 )9 mem_data_498 $end
+$var wire 32 ): mem_data_499 $end
+$var wire 32 ); mem_data_500 $end
+$var wire 32 )< mem_data_501 $end
+$var wire 32 )= mem_data_502 $end
+$var wire 32 )> mem_data_503 $end
+$var wire 32 )? mem_data_504 $end
+$var wire 32 )@ mem_data_505 $end
+$var wire 32 )A mem_data_506 $end
+$var wire 32 )B mem_data_507 $end
+$var wire 32 )C mem_data_508 $end
+$var wire 32 )D mem_data_509 $end
+$var wire 32 )E mem_data_510 $end
+$var wire 32 )F mem_data_511 $end
+$var wire 32 )G mem_data_512 $end
+$var wire 32 )H mem_data_513 $end
+$var wire 32 )I mem_data_514 $end
+$var wire 32 )J mem_data_515 $end
+$var wire 32 )K mem_data_516 $end
+$var wire 32 )L mem_data_517 $end
+$var wire 32 )M mem_data_518 $end
+$var wire 32 )N mem_data_519 $end
+$var wire 32 )O mem_data_520 $end
+$var wire 32 )P mem_data_521 $end
+$var wire 32 )Q mem_data_522 $end
+$var wire 32 )R mem_data_523 $end
+$var wire 32 )S mem_data_524 $end
+$var wire 32 )T mem_data_525 $end
+$var wire 32 )U mem_data_526 $end
+$var wire 32 )V mem_data_527 $end
+$var wire 32 )W mem_data_528 $end
+$var wire 32 )X mem_data_529 $end
+$var wire 32 )Y mem_data_530 $end
+$var wire 32 )Z mem_data_531 $end
+$var wire 32 )[ mem_data_532 $end
+$var wire 32 )\ mem_data_533 $end
+$var wire 32 )] mem_data_534 $end
+$var wire 32 )^ mem_data_535 $end
+$var wire 32 )_ mem_data_536 $end
+$var wire 32 )` mem_data_537 $end
+$var wire 32 )a mem_data_538 $end
+$var wire 32 )b mem_data_539 $end
+$var wire 32 )c mem_data_540 $end
+$var wire 32 )d mem_data_541 $end
+$var wire 32 )e mem_data_542 $end
+$var wire 32 )f mem_data_543 $end
+$var wire 32 )g mem_data_544 $end
+$var wire 32 )h mem_data_545 $end
+$var wire 32 )i mem_data_546 $end
+$var wire 32 )j mem_data_547 $end
+$var wire 32 )k mem_data_548 $end
+$var wire 32 )l mem_data_549 $end
+$var wire 32 )m mem_data_550 $end
+$var wire 32 )n mem_data_551 $end
+$var wire 32 )o mem_data_552 $end
+$var wire 32 )p mem_data_553 $end
+$var wire 32 )q mem_data_554 $end
+$var wire 32 )r mem_data_555 $end
+$var wire 32 )s mem_data_556 $end
+$var wire 32 )t mem_data_557 $end
+$var wire 32 )u mem_data_558 $end
+$var wire 32 )v mem_data_559 $end
+$var wire 32 )w mem_data_560 $end
+$var wire 32 )x mem_data_561 $end
+$var wire 32 )y mem_data_562 $end
+$var wire 32 )z mem_data_563 $end
+$var wire 32 ){ mem_data_564 $end
+$var wire 32 )| mem_data_565 $end
+$var wire 32 )} mem_data_566 $end
+$var wire 32 )~ mem_data_567 $end
+$var wire 32 *! mem_data_568 $end
+$var wire 32 *" mem_data_569 $end
+$var wire 32 *# mem_data_570 $end
+$var wire 32 *$ mem_data_571 $end
+$var wire 32 *% mem_data_572 $end
+$var wire 32 *& mem_data_573 $end
+$var wire 32 *' mem_data_574 $end
+$var wire 32 *( mem_data_575 $end
+$var wire 32 *) mem_data_576 $end
+$var wire 32 ** mem_data_577 $end
+$var wire 32 *+ mem_data_578 $end
+$var wire 32 *, mem_data_579 $end
+$var wire 32 *- mem_data_580 $end
+$var wire 32 *. mem_data_581 $end
+$var wire 32 */ mem_data_582 $end
+$var wire 32 *0 mem_data_583 $end
+$var wire 32 *1 mem_data_584 $end
+$var wire 32 *2 mem_data_585 $end
+$var wire 32 *3 mem_data_586 $end
+$var wire 32 *4 mem_data_587 $end
+$var wire 32 *5 mem_data_588 $end
+$var wire 32 *6 mem_data_589 $end
+$var wire 32 *7 mem_data_590 $end
+$var wire 32 *8 mem_data_591 $end
+$var wire 32 *9 mem_data_592 $end
+$var wire 32 *: mem_data_593 $end
+$var wire 32 *; mem_data_594 $end
+$var wire 32 *< mem_data_595 $end
+$var wire 32 *= mem_data_596 $end
+$var wire 32 *> mem_data_597 $end
+$var wire 32 *? mem_data_598 $end
+$var wire 32 *@ mem_data_599 $end
+$var wire 32 *A mem_data_600 $end
+$var wire 32 *B mem_data_601 $end
+$var wire 32 *C mem_data_602 $end
+$var wire 32 *D mem_data_603 $end
+$var wire 32 *E mem_data_604 $end
+$var wire 32 *F mem_data_605 $end
+$var wire 32 *G mem_data_606 $end
+$var wire 32 *H mem_data_607 $end
+$var wire 32 *I mem_data_608 $end
+$var wire 32 *J mem_data_609 $end
+$var wire 32 *K mem_data_610 $end
+$var wire 32 *L mem_data_611 $end
+$var wire 32 *M mem_data_612 $end
+$var wire 32 *N mem_data_613 $end
+$var wire 32 *O mem_data_614 $end
+$var wire 32 *P mem_data_615 $end
+$var wire 32 *Q mem_data_616 $end
+$var wire 32 *R mem_data_617 $end
+$var wire 32 *S mem_data_618 $end
+$var wire 32 *T mem_data_619 $end
+$var wire 32 *U mem_data_620 $end
+$var wire 32 *V mem_data_621 $end
+$var wire 32 *W mem_data_622 $end
+$var wire 32 *X mem_data_623 $end
+$var wire 32 *Y mem_data_624 $end
+$var wire 32 *Z mem_data_625 $end
+$var wire 32 *[ mem_data_626 $end
+$var wire 32 *\ mem_data_627 $end
+$var wire 32 *] mem_data_628 $end
+$var wire 32 *^ mem_data_629 $end
+$var wire 32 *_ mem_data_630 $end
+$var wire 32 *` mem_data_631 $end
+$var wire 32 *a mem_data_632 $end
+$var wire 32 *b mem_data_633 $end
+$var wire 32 *c mem_data_634 $end
+$var wire 32 *d mem_data_635 $end
+$var wire 32 *e mem_data_636 $end
+$var wire 32 *f mem_data_637 $end
+$var wire 32 *g mem_data_638 $end
+$var wire 32 *h mem_data_639 $end
+$var wire 32 *i mem_data_640 $end
+$var wire 32 *j mem_data_641 $end
+$var wire 32 *k mem_data_642 $end
+$var wire 32 *l mem_data_643 $end
+$var wire 32 *m mem_data_644 $end
+$var wire 32 *n mem_data_645 $end
+$var wire 32 *o mem_data_646 $end
+$var wire 32 *p mem_data_647 $end
+$var wire 32 *q mem_data_648 $end
+$var wire 32 *r mem_data_649 $end
+$var wire 32 *s mem_data_650 $end
+$var wire 32 *t mem_data_651 $end
+$var wire 32 *u mem_data_652 $end
+$var wire 32 *v mem_data_653 $end
+$var wire 32 *w mem_data_654 $end
+$var wire 32 *x mem_data_655 $end
+$var wire 32 *y mem_data_656 $end
+$var wire 32 *z mem_data_657 $end
+$var wire 32 *{ mem_data_658 $end
+$var wire 32 *| mem_data_659 $end
+$var wire 32 *} mem_data_660 $end
+$var wire 32 *~ mem_data_661 $end
+$var wire 32 +! mem_data_662 $end
+$var wire 32 +" mem_data_663 $end
+$var wire 32 +# mem_data_664 $end
+$var wire 32 +$ mem_data_665 $end
+$var wire 32 +% mem_data_666 $end
+$var wire 32 +& mem_data_667 $end
+$var wire 32 +' mem_data_668 $end
+$var wire 32 +( mem_data_669 $end
+$var wire 32 +) mem_data_670 $end
+$var wire 32 +* mem_data_671 $end
+$var wire 32 ++ mem_data_672 $end
+$var wire 32 +, mem_data_673 $end
+$var wire 32 +- mem_data_674 $end
+$var wire 32 +. mem_data_675 $end
+$var wire 32 +/ mem_data_676 $end
+$var wire 32 +0 mem_data_677 $end
+$var wire 32 +1 mem_data_678 $end
+$var wire 32 +2 mem_data_679 $end
+$var wire 32 +3 mem_data_680 $end
+$var wire 32 +4 mem_data_681 $end
+$var wire 32 +5 mem_data_682 $end
+$var wire 32 +6 mem_data_683 $end
+$var wire 32 +7 mem_data_684 $end
+$var wire 32 +8 mem_data_685 $end
+$var wire 32 +9 mem_data_686 $end
+$var wire 32 +: mem_data_687 $end
+$var wire 32 +; mem_data_688 $end
+$var wire 32 +< mem_data_689 $end
+$var wire 32 += mem_data_690 $end
+$var wire 32 +> mem_data_691 $end
+$var wire 32 +? mem_data_692 $end
+$var wire 32 +@ mem_data_693 $end
+$var wire 32 +A mem_data_694 $end
+$var wire 32 +B mem_data_695 $end
+$var wire 32 +C mem_data_696 $end
+$var wire 32 +D mem_data_697 $end
+$var wire 32 +E mem_data_698 $end
+$var wire 32 +F mem_data_699 $end
+$var wire 32 +G mem_data_700 $end
+$var wire 32 +H mem_data_701 $end
+$var wire 32 +I mem_data_702 $end
+$var wire 32 +J mem_data_703 $end
+$var wire 32 +K mem_data_704 $end
+$var wire 32 +L mem_data_705 $end
+$var wire 32 +M mem_data_706 $end
+$var wire 32 +N mem_data_707 $end
+$var wire 32 +O mem_data_708 $end
+$var wire 32 +P mem_data_709 $end
+$var wire 32 +Q mem_data_710 $end
+$var wire 32 +R mem_data_711 $end
+$var wire 32 +S mem_data_712 $end
+$var wire 32 +T mem_data_713 $end
+$var wire 32 +U mem_data_714 $end
+$var wire 32 +V mem_data_715 $end
+$var wire 32 +W mem_data_716 $end
+$var wire 32 +X mem_data_717 $end
+$var wire 32 +Y mem_data_718 $end
+$var wire 32 +Z mem_data_719 $end
+$var wire 32 +[ mem_data_720 $end
+$var wire 32 +\ mem_data_721 $end
+$var wire 32 +] mem_data_722 $end
+$var wire 32 +^ mem_data_723 $end
+$var wire 32 +_ mem_data_724 $end
+$var wire 32 +` mem_data_725 $end
+$var wire 32 +a mem_data_726 $end
+$var wire 32 +b mem_data_727 $end
+$var wire 32 +c mem_data_728 $end
+$var wire 32 +d mem_data_729 $end
+$var wire 32 +e mem_data_730 $end
+$var wire 32 +f mem_data_731 $end
+$var wire 32 +g mem_data_732 $end
+$var wire 32 +h mem_data_733 $end
+$var wire 32 +i mem_data_734 $end
+$var wire 32 +j mem_data_735 $end
+$var wire 32 +k mem_data_736 $end
+$var wire 32 +l mem_data_737 $end
+$var wire 32 +m mem_data_738 $end
+$var wire 32 +n mem_data_739 $end
+$var wire 32 +o mem_data_740 $end
+$var wire 32 +p mem_data_741 $end
+$var wire 32 +q mem_data_742 $end
+$var wire 32 +r mem_data_743 $end
+$var wire 32 +s mem_data_744 $end
+$var wire 32 +t mem_data_745 $end
+$var wire 32 +u mem_data_746 $end
+$var wire 32 +v mem_data_747 $end
+$var wire 32 +w mem_data_748 $end
+$var wire 32 +x mem_data_749 $end
+$var wire 32 +y mem_data_750 $end
+$var wire 32 +z mem_data_751 $end
+$var wire 32 +{ mem_data_752 $end
+$var wire 32 +| mem_data_753 $end
+$var wire 32 +} mem_data_754 $end
+$var wire 32 +~ mem_data_755 $end
+$var wire 32 ,! mem_data_756 $end
+$var wire 32 ," mem_data_757 $end
+$var wire 32 ,# mem_data_758 $end
+$var wire 32 ,$ mem_data_759 $end
+$var wire 32 ,% mem_data_760 $end
+$var wire 32 ,& mem_data_761 $end
+$var wire 32 ,' mem_data_762 $end
+$var wire 32 ,( mem_data_763 $end
+$var wire 32 ,) mem_data_764 $end
+$var wire 32 ,* mem_data_765 $end
+$var wire 32 ,+ mem_data_766 $end
+$var wire 32 ,, mem_data_767 $end
+$var wire 32 ,- mem_data_768 $end
+$var wire 32 ,. mem_data_769 $end
+$var wire 32 ,/ mem_data_770 $end
+$var wire 32 ,0 mem_data_771 $end
+$var wire 32 ,1 mem_data_772 $end
+$var wire 32 ,2 mem_data_773 $end
+$var wire 32 ,3 mem_data_774 $end
+$var wire 32 ,4 mem_data_775 $end
+$var wire 32 ,5 mem_data_776 $end
+$var wire 32 ,6 mem_data_777 $end
+$var wire 32 ,7 mem_data_778 $end
+$var wire 32 ,8 mem_data_779 $end
+$var wire 32 ,9 mem_data_780 $end
+$var wire 32 ,: mem_data_781 $end
+$var wire 32 ,; mem_data_782 $end
+$var wire 32 ,< mem_data_783 $end
+$var wire 32 ,= mem_data_784 $end
+$var wire 32 ,> mem_data_785 $end
+$var wire 32 ,? mem_data_786 $end
+$var wire 32 ,@ mem_data_787 $end
+$var wire 32 ,A mem_data_788 $end
+$var wire 32 ,B mem_data_789 $end
+$var wire 32 ,C mem_data_790 $end
+$var wire 32 ,D mem_data_791 $end
+$var wire 32 ,E mem_data_792 $end
+$var wire 32 ,F mem_data_793 $end
+$var wire 32 ,G mem_data_794 $end
+$var wire 32 ,H mem_data_795 $end
+$var wire 32 ,I mem_data_796 $end
+$var wire 32 ,J mem_data_797 $end
+$var wire 32 ,K mem_data_798 $end
+$var wire 32 ,L mem_data_799 $end
+$var wire 32 ,M mem_data_800 $end
+$var wire 32 ,N mem_data_801 $end
+$var wire 32 ,O mem_data_802 $end
+$var wire 32 ,P mem_data_803 $end
+$var wire 32 ,Q mem_data_804 $end
+$var wire 32 ,R mem_data_805 $end
+$var wire 32 ,S mem_data_806 $end
+$var wire 32 ,T mem_data_807 $end
+$var wire 32 ,U mem_data_808 $end
+$var wire 32 ,V mem_data_809 $end
+$var wire 32 ,W mem_data_810 $end
+$var wire 32 ,X mem_data_811 $end
+$var wire 32 ,Y mem_data_812 $end
+$var wire 32 ,Z mem_data_813 $end
+$var wire 32 ,[ mem_data_814 $end
+$var wire 32 ,\ mem_data_815 $end
+$var wire 32 ,] mem_data_816 $end
+$var wire 32 ,^ mem_data_817 $end
+$var wire 32 ,_ mem_data_818 $end
+$var wire 32 ,` mem_data_819 $end
+$var wire 32 ,a mem_data_820 $end
+$var wire 32 ,b mem_data_821 $end
+$var wire 32 ,c mem_data_822 $end
+$var wire 32 ,d mem_data_823 $end
+$var wire 32 ,e mem_data_824 $end
+$var wire 32 ,f mem_data_825 $end
+$var wire 32 ,g mem_data_826 $end
+$var wire 32 ,h mem_data_827 $end
+$var wire 32 ,i mem_data_828 $end
+$var wire 32 ,j mem_data_829 $end
+$var wire 32 ,k mem_data_830 $end
+$var wire 32 ,l mem_data_831 $end
+$var wire 32 ,m mem_data_832 $end
+$var wire 32 ,n mem_data_833 $end
+$var wire 32 ,o mem_data_834 $end
+$var wire 32 ,p mem_data_835 $end
+$var wire 32 ,q mem_data_836 $end
+$var wire 32 ,r mem_data_837 $end
+$var wire 32 ,s mem_data_838 $end
+$var wire 32 ,t mem_data_839 $end
+$var wire 32 ,u mem_data_840 $end
+$var wire 32 ,v mem_data_841 $end
+$var wire 32 ,w mem_data_842 $end
+$var wire 32 ,x mem_data_843 $end
+$var wire 32 ,y mem_data_844 $end
+$var wire 32 ,z mem_data_845 $end
+$var wire 32 ,{ mem_data_846 $end
+$var wire 32 ,| mem_data_847 $end
+$var wire 32 ,} mem_data_848 $end
+$var wire 32 ,~ mem_data_849 $end
+$var wire 32 -! mem_data_850 $end
+$var wire 32 -" mem_data_851 $end
+$var wire 32 -# mem_data_852 $end
+$var wire 32 -$ mem_data_853 $end
+$var wire 32 -% mem_data_854 $end
+$var wire 32 -& mem_data_855 $end
+$var wire 32 -' mem_data_856 $end
+$var wire 32 -( mem_data_857 $end
+$var wire 32 -) mem_data_858 $end
+$var wire 32 -* mem_data_859 $end
+$var wire 32 -+ mem_data_860 $end
+$var wire 32 -, mem_data_861 $end
+$var wire 32 -- mem_data_862 $end
+$var wire 32 -. mem_data_863 $end
+$var wire 32 -/ mem_data_864 $end
+$var wire 32 -0 mem_data_865 $end
+$var wire 32 -1 mem_data_866 $end
+$var wire 32 -2 mem_data_867 $end
+$var wire 32 -3 mem_data_868 $end
+$var wire 32 -4 mem_data_869 $end
+$var wire 32 -5 mem_data_870 $end
+$var wire 32 -6 mem_data_871 $end
+$var wire 32 -7 mem_data_872 $end
+$var wire 32 -8 mem_data_873 $end
+$var wire 32 -9 mem_data_874 $end
+$var wire 32 -: mem_data_875 $end
+$var wire 32 -; mem_data_876 $end
+$var wire 32 -< mem_data_877 $end
+$var wire 32 -= mem_data_878 $end
+$var wire 32 -> mem_data_879 $end
+$var wire 32 -? mem_data_880 $end
+$var wire 32 -@ mem_data_881 $end
+$var wire 32 -A mem_data_882 $end
+$var wire 32 -B mem_data_883 $end
+$var wire 32 -C mem_data_884 $end
+$var wire 32 -D mem_data_885 $end
+$var wire 32 -E mem_data_886 $end
+$var wire 32 -F mem_data_887 $end
+$var wire 32 -G mem_data_888 $end
+$var wire 32 -H mem_data_889 $end
+$var wire 32 -I mem_data_890 $end
+$var wire 32 -J mem_data_891 $end
+$var wire 32 -K mem_data_892 $end
+$var wire 32 -L mem_data_893 $end
+$var wire 32 -M mem_data_894 $end
+$var wire 32 -N mem_data_895 $end
+$var wire 32 -O mem_data_896 $end
+$var wire 32 -P mem_data_897 $end
+$var wire 32 -Q mem_data_898 $end
+$var wire 32 -R mem_data_899 $end
+$var wire 32 -S mem_data_900 $end
+$var wire 32 -T mem_data_901 $end
+$var wire 32 -U mem_data_902 $end
+$var wire 32 -V mem_data_903 $end
+$var wire 32 -W mem_data_904 $end
+$var wire 32 -X mem_data_905 $end
+$var wire 32 -Y mem_data_906 $end
+$var wire 32 -Z mem_data_907 $end
+$var wire 32 -[ mem_data_908 $end
+$var wire 32 -\ mem_data_909 $end
+$var wire 32 -] mem_data_910 $end
+$var wire 32 -^ mem_data_911 $end
+$var wire 32 -_ mem_data_912 $end
+$var wire 32 -` mem_data_913 $end
+$var wire 32 -a mem_data_914 $end
+$var wire 32 -b mem_data_915 $end
+$var wire 32 -c mem_data_916 $end
+$var wire 32 -d mem_data_917 $end
+$var wire 32 -e mem_data_918 $end
+$var wire 32 -f mem_data_919 $end
+$var wire 32 -g mem_data_920 $end
+$var wire 32 -h mem_data_921 $end
+$var wire 32 -i mem_data_922 $end
+$var wire 32 -j mem_data_923 $end
+$var wire 32 -k mem_data_924 $end
+$var wire 32 -l mem_data_925 $end
+$var wire 32 -m mem_data_926 $end
+$var wire 32 -n mem_data_927 $end
+$var wire 32 -o mem_data_928 $end
+$var wire 32 -p mem_data_929 $end
+$var wire 32 -q mem_data_930 $end
+$var wire 32 -r mem_data_931 $end
+$var wire 32 -s mem_data_932 $end
+$var wire 32 -t mem_data_933 $end
+$var wire 32 -u mem_data_934 $end
+$var wire 32 -v mem_data_935 $end
+$var wire 32 -w mem_data_936 $end
+$var wire 32 -x mem_data_937 $end
+$var wire 32 -y mem_data_938 $end
+$var wire 32 -z mem_data_939 $end
+$var wire 32 -{ mem_data_940 $end
+$var wire 32 -| mem_data_941 $end
+$var wire 32 -} mem_data_942 $end
+$var wire 32 -~ mem_data_943 $end
+$var wire 32 .! mem_data_944 $end
+$var wire 32 ." mem_data_945 $end
+$var wire 32 .# mem_data_946 $end
+$var wire 32 .$ mem_data_947 $end
+$var wire 32 .% mem_data_948 $end
+$var wire 32 .& mem_data_949 $end
+$var wire 32 .' mem_data_950 $end
+$var wire 32 .( mem_data_951 $end
+$var wire 32 .) mem_data_952 $end
+$var wire 32 .* mem_data_953 $end
+$var wire 32 .+ mem_data_954 $end
+$var wire 32 ., mem_data_955 $end
+$var wire 32 .- mem_data_956 $end
+$var wire 32 .. mem_data_957 $end
+$var wire 32 ./ mem_data_958 $end
+$var wire 32 .0 mem_data_959 $end
+$var wire 32 .1 mem_data_960 $end
+$var wire 32 .2 mem_data_961 $end
+$var wire 32 .3 mem_data_962 $end
+$var wire 32 .4 mem_data_963 $end
+$var wire 32 .5 mem_data_964 $end
+$var wire 32 .6 mem_data_965 $end
+$var wire 32 .7 mem_data_966 $end
+$var wire 32 .8 mem_data_967 $end
+$var wire 32 .9 mem_data_968 $end
+$var wire 32 .: mem_data_969 $end
+$var wire 32 .; mem_data_970 $end
+$var wire 32 .< mem_data_971 $end
+$var wire 32 .= mem_data_972 $end
+$var wire 32 .> mem_data_973 $end
+$var wire 32 .? mem_data_974 $end
+$var wire 32 .@ mem_data_975 $end
+$var wire 32 .A mem_data_976 $end
+$var wire 32 .B mem_data_977 $end
+$var wire 32 .C mem_data_978 $end
+$var wire 32 .D mem_data_979 $end
+$var wire 32 .E mem_data_980 $end
+$var wire 32 .F mem_data_981 $end
+$var wire 32 .G mem_data_982 $end
+$var wire 32 .H mem_data_983 $end
+$var wire 32 .I mem_data_984 $end
+$var wire 32 .J mem_data_985 $end
+$var wire 32 .K mem_data_986 $end
+$var wire 32 .L mem_data_987 $end
+$var wire 32 .M mem_data_988 $end
+$var wire 32 .N mem_data_989 $end
+$var wire 32 .O mem_data_990 $end
+$var wire 32 .P mem_data_991 $end
+$var wire 32 .Q mem_data_992 $end
+$var wire 32 .R mem_data_993 $end
+$var wire 32 .S mem_data_994 $end
+$var wire 32 .T mem_data_995 $end
+$var wire 32 .U mem_data_996 $end
+$var wire 32 .V mem_data_997 $end
+$var wire 32 .W mem_data_998 $end
+$var wire 32 .X mem_data_999 $end
+$var wire 32 .Y mem_data_1000 $end
+$var wire 32 .Z mem_data_1001 $end
+$var wire 32 .[ mem_data_1002 $end
+$var wire 32 .\ mem_data_1003 $end
+$var wire 32 .] mem_data_1004 $end
+$var wire 32 .^ mem_data_1005 $end
+$var wire 32 ._ mem_data_1006 $end
+$var wire 32 .` mem_data_1007 $end
+$var wire 32 .a mem_data_1008 $end
+$var wire 32 .b mem_data_1009 $end
+$var wire 32 .c mem_data_1010 $end
+$var wire 32 .d mem_data_1011 $end
+$var wire 32 .e mem_data_1012 $end
+$var wire 32 .f mem_data_1013 $end
+$var wire 32 .g mem_data_1014 $end
+$var wire 32 .h mem_data_1015 $end
+$var wire 32 .i mem_data_1016 $end
+$var wire 32 .j mem_data_1017 $end
+$var wire 32 .k mem_data_1018 $end
+$var wire 32 .l mem_data_1019 $end
+$var wire 32 .m mem_data_1020 $end
+$var wire 32 .n mem_data_1021 $end
+$var wire 32 .o mem_data_1022 $end
+$var wire 32 .p mem_data_1023 $end
+$var wire 10 .q adr_reg $end
+$var wire 1 .r sys_clk $end
+$enddefinitions $end
+$dumpvars
+$end
+#0
+b00000000000000000000000000000000 !
+b00000000000000000000000000000000 "
+0#
+0$
+b00000000000000000000000000000000 %
+b00000000000000000000000000000000 &
+b00000000000000000000000000000000 '
+b00000000000000000000000000000000 (
+b00000000000000000000000000000000 )
+b00000000000000000000000000000000 *
+0+
+b00000000000000000000000000000000 ,
+b00000000000000000000000000000000 -
+b00000000000000000000000000000000 .
+0/
+b00000000000000000000000000000000 0
+b00000000000000000000000000000000 1
+b00000000000000000000000000000000 2
+b00000000000000000000000000000000 3
+b00000000000000000000000000000000 4
+b00000000000000000000000000000000 5
+06
+07
+b00000000000000000000000000000000 8
+b00000000000000000000000000000000 9
+b00000000000000000000000000010011 :
+b00000000000000000000000000000000 ;
+b00000000000000000000000000000000 <
+b00000000000000000000000000000000 =
+0>
+b00000 ?
+b00000000000000000000000000000000 @
+0A
+b00000 B
+b00000000000000000000000000000000 C
+b00000000000000000000000000000000 D
+b00000000000000000000000000000000 E
+b00000 F
+b00000 G
+b00000 H
+b0000 I
+0J
+b00 K
+0L
+0M
+0N
+b00 O
+0P
+0Q
+b00000000000000000000000000000000 R
+b00000000000000000000000000000000 S
+b0000000 T
+b00000 U
+b00000 V
+b00000 W
+b00000 X
+b00000 Y
+0Z
+b00000 [
+b00000000000000000000000000000000 \
+b00000000000000000000000000000000 ]
+b00000000000000000000000000000000 ^
+b00000000000000000000000000000000 _
+b00000000000000000000000000000000 `
+b00000000000000000000000000000000 a
+b00000000000000000000000000000000 b
+b00000000000000000000000000000000 c
+b00000000000000000000000000000000 d
+b00000000000000000000000000000000 e
+b00000000000000000000000000000000 f
+b00000000000000000000000000000000 g
+b00000000000000000000000000000000 h
+b00000000000000000000000000000000 i
+b00000000000000000000000000000000 j
+b00000000000000000000000000000000 k
+b00000000000000000000000000000000 l
+b00000000000000000000000000000000 m
+b00000000000000000000000000000000 n
+b00000000000000000000000000000000 o
+b00000000000000000000000000000000 p
+b00000000000000000000000000000000 q
+b00000000000000000000000000000000 r
+b00000000000000000000000000000000 s
+b00000000000000000000000000000000 t
+b00000000000000000000000000000000 u
+b00000000000000000000000000000000 v
+b00000000000000000000000000000000 w
+b00000000000000000000000000000000 x
+b00000000000000000000000000000000 y
+b00000000000000000000000000000000 z
+b00000000000000000000000000000000 {
+b00000000000000000000000000000000 |
+b00000000000000000000000000000000 }
+b00000000000000000000000000000000 ~
+b00000000000000000000000000000000 "!
+b0000000 ""
+b00000000000000000000000000000000 "#
+b00000000000000000000000000000000 "$
+b00000000000000000000000000000000 "%
+b00000000000000000000000000000000 "&
+b00000000000000000000000000000000 "'
+b00000000000000000000000000000000 "(
+b0000000 ")
+0"*
+b00 "+
+0",
+0"-
+0".
+b00 "/
+0"0
+b00000 "1
+b00000 "2
+b00000 "3
+b0000000 "4
+b000 "5
+b00000000000000000000000000000000 "6
+b00000000000000000000000000000000 "7
+0"8
+0"9
+b00000000000000000000000000000000 ":
+b00000000000000000000000000000000 ";
+b00000000000000000000000000000000 "<
+b00000000000000000000000000000000 "=
+b00000000000000000000000000000000 ">
+b00000000000000000000000000000000 "?
+b00000000000000000000000000000000 "@
+b00000 "A
+b0000 "B
+b00000 "C
+b00000 "D
+0"E
+b00 "F
+0"G
+0"H
+0"I
+b00 "J
+0"K
+b00000000000000000000000000000000 "L
+b00000000000000000000000000000000 "M
+b00000000000000000000000000000000 "N
+b00000000000000000000000000000000 "O
+b00000000000000000000000000000000 "P
+b00000 "Q
+b0000 "R
+b00000 "S
+b00000 "T
+0"U
+b00 "V
+0"W
+0"X
+0"Y
+b00 "Z
+b00000000000000000000000000000000 "[
+b00000000000000000000000000000000 "\
+b00000000000000000000000000000000 "]
+b00000000000000000000000000000000 "^
+b00000000000000000000000000000000 "_
+b00000 "`
+b00000 "a
+b00000 "b
+b0000 "c
+0"d
+b00 "e
+0"f
+0"g
+0"h
+0"i
+b00000000000000000000000000000000 "j
+b00000000000000000000000000000000 "k
+b00000 "l
+0"m
+b00000 "n
+0"o
+b00000000000000000000000000000000 "p
+b00000000000000000000000000000000 "q
+b00000 "r
+b00000000000000000000000000000000 "s
+0"t
+0"u
+0"v
+0"w
+b0000 "x
+b00000000000000000000000000000000 "y
+b00000000000000000000000000000000 "z
+b00000000000000000000000000000000 "{
+0"|
+b00000000000000000000000000000000 "}
+b00000000000000000000000000000000 "~
+b00000 #!
+b00 #"
+b0000 ##
+b0000 #$
+b000 #%
+0#&
+0#'
+b00000000000000000000000000000000 #(
+b00000000000000000000000000000000 #)
+b00000000000000000000000000000000 #*
+b00000 #+
+b00000 #,
+b00000000000000000000000000000000 #-
+b00000000000000000000000000000000 #.
+0#/
+b00000 #0
+b00000000000000000000000000000000 #1
+0#2
+b00000 #3
+b00000000000000000000000000000000 #4
+b00000000000000000000000000000000 #5
+b00000000000000000000000000000000 #6
+b00000000000000000000000000000000 #7
+b00000000000000000000000000000000 #8
+b00000000000000000000000000000000 #9
+b00000000000000000000000000000000 #:
+b00000 #;
+b00000000000000000000000000000000 #<
+0#=
+0#>
+0#?
+b00 #@
+0#A
+b00000000000000000000000000000000 #B
+b00000000000000000000000000000000 #C
+b00000 #D
+b00000000000000000000000000000000 #E
+0#F
+0#G
+0#H
+b00 #I
+b00000000000000000000000000000000 #J
+b00000000000000000000000000000000 #K
+b00000 #L
+b00000000000000000000000000000000 #M
+0#N
+0#O
+0#P
+b00 #Q
+b00000000000000000000000000000000 #R
+b00000000000000000000000000000000 #S
+0#T
+b00000000000000000000000000000000 #U
+b00000000000000000000000000000000 #V
+b00000000000000000000000000000000 #W
+b00000 #X
+b00000000000000000000000000000000 #Y
+0#Z
+b00 #[
+b00000000000000000000000000000000 #\
+b00000000000000000000000000000000 #]
+b00000 #^
+b00000000000000000000000000000000 #_
+0#`
+0#a
+b00000000000000000000000000000000 #b
+b00000000000000000000000000000000 #c
+b00000 #d
+b00000000000000000000000000000000 #e
+0#f
+0#g
+b00000000000000000000000000000000 #h
+b00000000000000000000000000000000 #i
+b00000000000000000000000000000000 #j
+b00000 #k
+0#l
+b00 #m
+b00000 #n
+b00000000000000000000000000000000 #o
+0#p
+b00000000000000000000000000000000 #q
+b00000000000000000000000000000000 #r
+0#s
+b00000000000000000000000000000000 #t
+b0000000000 #u
+b00000000000000000000000000000000 #v
+b0000000000 #w
+b00000000000000000000000000000000 #x
+0#y
+b00000000000000000000000000000000 #z
+b00000000000000000000000000000000 #{
+b00000000000000000000000000000000 #|
+b00000000000000000000000000000000 #}
+b00000000000000000000000000000000 #~
+b00000000000000000000000000000000 $!
+b00000000000000000000000000000000 $"
+b00000000000000000000000000000000 $#
+b00000000000000000000000000000000 $$
+b00000000000000000000000000000000 $%
+b00000000000000000000000000000000 $&
+b00000000000000000000000000000000 $'
+b00000000000000000000000000000000 $(
+b00000000000000000000000000000000 $)
+b00000000000000000000000000000000 $*
+b00000000000000000000000000000000 $+
+b00000000000000000000000000000000 $,
+b00000000000000000000000000000000 $-
+b00000000000000000000000000000000 $.
+b00000000000000000000000000000000 $/
+b00000000000000000000000000000000 $0
+b00000000000000000000000000000000 $1
+b00000000000000000000000000000000 $2
+b00000000000000000000000000000000 $3
+b00000000000000000000000000000000 $4
+b00000000000000000000000000000000 $5
+b00000000000000000000000000000000 $6
+b00000000000000000000000000000000 $7
+b00000000000000000000000000000000 $8
+b00000000000000000000000000000000 $9
+b00000000000000000000000000000000 $:
+b00000000000000000000000000000000 $;
+b00000000000000000000000000000000 $<
+b00000000000000000000000000000000 $=
+b00000000000000000000000000000000 $>
+b00000000000000000000000000000000 $?
+b00000000000000000000000000000000 $@
+b00000000000000000000000000000000 $A
+b00000000000000000000000000000000 $B
+b00000000000000000000000000000000 $C
+b00000000000000000000000000000000 $D
+b00000000000000000000000000000000 $E
+b00000000000000000000000000000000 $F
+b00000000000000000000000000000000 $G
+b00000000000000000000000000000000 $H
+b00000000000000000000000000000000 $I
+b00000000000000000000000000000000 $J
+b00000000000000000000000000000000 $K
+b00000000000000000000000000000000 $L
+b00000000000000000000000000000000 $M
+b00000000000000000000000000000000 $N
+b00000000000000000000000000000000 $O
+b00000000000000000000000000000000 $P
+b00000000000000000000000000000000 $Q
+b00000000000000000000000000000000 $R
+b00000000000000000000000000000000 $S
+b00000000000000000000000000000000 $T
+b00000000000000000000000000000000 $U
+b00000000000000000000000000000000 $V
+b00000000000000000000000000000000 $W
+b00000000000000000000000000000000 $X
+b00000000000000000000000000000000 $Y
+b00000000000000000000000000000000 $Z
+b00000000000000000000000000000000 $[
+b00000000000000000000000000000000 $\
+b00000000000000000000000000000000 $]
+b00000000000000000000000000000000 $^
+b00000000000000000000000000000000 $_
+b00000000000000000000000000000000 $`
+b00000000000000000000000000000000 $a
+b00000000000000000000000000000000 $b
+b00000000000000000000000000000000 $c
+b00000000000000000000000000000000 $d
+b00000000000000000000000000000000 $e
+b00000000000000000000000000000000 $f
+b00000000000000000000000000000000 $g
+b00000000000000000000000000000000 $h
+b00000000000000000000000000000000 $i
+b00000000000000000000000000000000 $j
+b00000000000000000000000000000000 $k
+b00000000000000000000000000000000 $l
+b00000000000000000000000000000000 $m
+b00000000000000000000000000000000 $n
+b00000000000000000000000000000000 $o
+b00000000000000000000000000000000 $p
+b00000000000000000000000000000000 $q
+b00000000000000000000000000000000 $r
+b00000000000000000000000000000000 $s
+b00000000000000000000000000000000 $t
+b00000000000000000000000000000000 $u
+b00000000000000000000000000000000 $v
+b00000000000000000000000000000000 $w
+b00000000000000000000000000000000 $x
+b00000000000000000000000000000000 $y
+b00000000000000000000000000000000 $z
+b00000000000000000000000000000000 ${
+b00000000000000000000000000000000 $|
+b00000000000000000000000000000000 $}
+b00000000000000000000000000000000 $~
+b00000000000000000000000000000000 %!
+b00000000000000000000000000000000 %"
+b00000000000000000000000000000000 %#
+b00000000000000000000000000000000 %$
+b00000000000000000000000000000000 %%
+b00000000000000000000000000000000 %&
+b00000000000000000000000000000000 %'
+b00000000000000000000000000000000 %(
+b00000000000000000000000000000000 %)
+b00000000000000000000000000000000 %*
+b00000000000000000000000000000000 %+
+b00000000000000000000000000000000 %,
+b00000000000000000000000000000000 %-
+b00000000000000000000000000000000 %.
+b00000000000000000000000000000000 %/
+b00000000000000000000000000000000 %0
+b00000000000000000000000000000000 %1
+b00000000000000000000000000000000 %2
+b00000000000000000000000000000000 %3
+b00000000000000000000000000000000 %4
+b00000000000000000000000000000000 %5
+b00000000000000000000000000000000 %6
+b00000000000000000000000000000000 %7
+b00000000000000000000000000000000 %8
+b00000000000000000000000000000000 %9
+b00000000000000000000000000000000 %:
+b00000000000000000000000000000000 %;
+b00000000000000000000000000000000 %<
+b00000000000000000000000000000000 %=
+b00000000000000000000000000000000 %>
+b00000000000000000000000000000000 %?
+b00000000000000000000000000000000 %@
+b00000000000000000000000000000000 %A
+b00000000000000000000000000000000 %B
+b00000000000000000000000000000000 %C
+b00000000000000000000000000000000 %D
+b00000000000000000000000000000000 %E
+b00000000000000000000000000000000 %F
+b00000000000000000000000000000000 %G
+b00000000000000000000000000000000 %H
+b00000000000000000000000000000000 %I
+b00000000000000000000000000000000 %J
+b00000000000000000000000000000000 %K
+b00000000000000000000000000000000 %L
+b00000000000000000000000000000000 %M
+b00000000000000000000000000000000 %N
+b00000000000000000000000000000000 %O
+b00000000000000000000000000000000 %P
+b00000000000000000000000000000000 %Q
+b00000000000000000000000000000000 %R
+b00000000000000000000000000000000 %S
+b00000000000000000000000000000000 %T
+b00000000000000000000000000000000 %U
+b00000000000000000000000000000000 %V
+b00000000000000000000000000000000 %W
+b00000000000000000000000000000000 %X
+b00000000000000000000000000000000 %Y
+b00000000000000000000000000000000 %Z
+b00000000000000000000000000000000 %[
+b00000000000000000000000000000000 %\
+b00000000000000000000000000000000 %]
+b00000000000000000000000000000000 %^
+b00000000000000000000000000000000 %_
+b00000000000000000000000000000000 %`
+b00000000000000000000000000000000 %a
+b00000000000000000000000000000000 %b
+b00000000000000000000000000000000 %c
+b00000000000000000000000000000000 %d
+b00000000000000000000000000000000 %e
+b00000000000000000000000000000000 %f
+b00000000000000000000000000000000 %g
+b00000000000000000000000000000000 %h
+b00000000000000000000000000000000 %i
+b00000000000000000000000000000000 %j
+b00000000000000000000000000000000 %k
+b00000000000000000000000000000000 %l
+b00000000000000000000000000000000 %m
+b00000000000000000000000000000000 %n
+b00000000000000000000000000000000 %o
+b00000000000000000000000000000000 %p
+b00000000000000000000000000000000 %q
+b00000000000000000000000000000000 %r
+b00000000000000000000000000000000 %s
+b00000000000000000000000000000000 %t
+b00000000000000000000000000000000 %u
+b00000000000000000000000000000000 %v
+b00000000000000000000000000000000 %w
+b00000000000000000000000000000000 %x
+b00000000000000000000000000000000 %y
+b00000000000000000000000000000000 %z
+b00000000000000000000000000000000 %{
+b00000000000000000000000000000000 %|
+b00000000000000000000000000000000 %}
+b00000000000000000000000000000000 %~
+b00000000000000000000000000000000 &!
+b00000000000000000000000000000000 &"
+b00000000000000000000000000000000 &#
+b00000000000000000000000000000000 &$
+b00000000000000000000000000000000 &%
+b00000000000000000000000000000000 &&
+b00000000000000000000000000000000 &'
+b00000000000000000000000000000000 &(
+b00000000000000000000000000000000 &)
+b00000000000000000000000000000000 &*
+b00000000000000000000000000000000 &+
+b00000000000000000000000000000000 &,
+b00000000000000000000000000000000 &-
+b00000000000000000000000000000000 &.
+b00000000000000000000000000000000 &/
+b00000000000000000000000000000000 &0
+b00000000000000000000000000000000 &1
+b00000000000000000000000000000000 &2
+b00000000000000000000000000000000 &3
+b00000000000000000000000000000000 &4
+b00000000000000000000000000000000 &5
+b00000000000000000000000000000000 &6
+b00000000000000000000000000000000 &7
+b00000000000000000000000000000000 &8
+b00000000000000000000000000000000 &9
+b00000000000000000000000000000000 &:
+b00000000000000000000000000000000 &;
+b00000000000000000000000000000000 &<
+b00000000000000000000000000000000 &=
+b00000000000000000000000000000000 &>
+b00000000000000000000000000000000 &?
+b00000000000000000000000000000000 &@
+b00000000000000000000000000000000 &A
+b00000000000000000000000000000000 &B
+b00000000000000000000000000000000 &C
+b00000000000000000000000000000000 &D
+b00000000000000000000000000000000 &E
+b00000000000000000000000000000000 &F
+b00000000000000000000000000000000 &G
+b00000000000000000000000000000000 &H
+b00000000000000000000000000000000 &I
+b00000000000000000000000000000000 &J
+b00000000000000000000000000000000 &K
+b00000000000000000000000000000000 &L
+b00000000000000000000000000000000 &M
+b00000000000000000000000000000000 &N
+b00000000000000000000000000000000 &O
+b00000000000000000000000000000000 &P
+b00000000000000000000000000000000 &Q
+b00000000000000000000000000000000 &R
+b00000000000000000000000000000000 &S
+b00000000000000000000000000000000 &T
+b00000000000000000000000000000000 &U
+b00000000000000000000000000000000 &V
+b00000000000000000000000000000000 &W
+b00000000000000000000000000000000 &X
+b00000000000000000000000000000000 &Y
+b00000000000000000000000000000000 &Z
+b00000000000000000000000000000000 &[
+b00000000000000000000000000000000 &\
+b00000000000000000000000000000000 &]
+b00000000000000000000000000000000 &^
+b00000000000000000000000000000000 &_
+b00000000000000000000000000000000 &`
+b00000000000000000000000000000000 &a
+b00000000000000000000000000000000 &b
+b00000000000000000000000000000000 &c
+b00000000000000000000000000000000 &d
+b00000000000000000000000000000000 &e
+b00000000000000000000000000000000 &f
+b00000000000000000000000000000000 &g
+b00000000000000000000000000000000 &h
+b00000000000000000000000000000000 &i
+b00000000000000000000000000000000 &j
+b00000000000000000000000000000000 &k
+b00000000000000000000000000000000 &l
+b00000000000000000000000000000000 &m
+b00000000000000000000000000000000 &n
+b00000000000000000000000000000000 &o
+b00000000000000000000000000000000 &p
+b00000000000000000000000000000000 &q
+b00000000000000000000000000000000 &r
+b00000000000000000000000000000000 &s
+b00000000000000000000000000000000 &t
+b00000000000000000000000000000000 &u
+b00000000000000000000000000000000 &v
+b00000000000000000000000000000000 &w
+b00000000000000000000000000000000 &x
+b00000000000000000000000000000000 &y
+b00000000000000000000000000000000 &z
+b00000000000000000000000000000000 &{
+b00000000000000000000000000000000 &|
+b00000000000000000000000000000000 &}
+b00000000000000000000000000000000 &~
+b00000000000000000000000000000000 '!
+b00000000000000000000000000000000 '"
+b00000000000000000000000000000000 '#
+b00000000000000000000000000000000 '$
+b00000000000000000000000000000000 '%
+b00000000000000000000000000000000 '&
+b00000000000000000000000000000000 ''
+b00000000000000000000000000000000 '(
+b00000000000000000000000000000000 ')
+b00000000000000000000000000000000 '*
+b00000000000000000000000000000000 '+
+b00000000000000000000000000000000 ',
+b00000000000000000000000000000000 '-
+b00000000000000000000000000000000 '.
+b00000000000000000000000000000000 '/
+b00000000000000000000000000000000 '0
+b00000000000000000000000000000000 '1
+b00000000000000000000000000000000 '2
+b00000000000000000000000000000000 '3
+b00000000000000000000000000000000 '4
+b00000000000000000000000000000000 '5
+b00000000000000000000000000000000 '6
+b00000000000000000000000000000000 '7
+b00000000000000000000000000000000 '8
+b00000000000000000000000000000000 '9
+b00000000000000000000000000000000 ':
+b00000000000000000000000000000000 ';
+b00000000000000000000000000000000 '<
+b00000000000000000000000000000000 '=
+b00000000000000000000000000000000 '>
+b00000000000000000000000000000000 '?
+b00000000000000000000000000000000 '@
+b00000000000000000000000000000000 'A
+b00000000000000000000000000000000 'B
+b00000000000000000000000000000000 'C
+b00000000000000000000000000000000 'D
+b00000000000000000000000000000000 'E
+b00000000000000000000000000000000 'F
+b00000000000000000000000000000000 'G
+b00000000000000000000000000000000 'H
+b00000000000000000000000000000000 'I
+b00000000000000000000000000000000 'J
+b00000000000000000000000000000000 'K
+b00000000000000000000000000000000 'L
+b00000000000000000000000000000000 'M
+b00000000000000000000000000000000 'N
+b00000000000000000000000000000000 'O
+b00000000000000000000000000000000 'P
+b00000000000000000000000000000000 'Q
+b00000000000000000000000000000000 'R
+b00000000000000000000000000000000 'S
+b00000000000000000000000000000000 'T
+b00000000000000000000000000000000 'U
+b00000000000000000000000000000000 'V
+b00000000000000000000000000000000 'W
+b00000000000000000000000000000000 'X
+b00000000000000000000000000000000 'Y
+b00000000000000000000000000000000 'Z
+b00000000000000000000000000000000 '[
+b00000000000000000000000000000000 '\
+b00000000000000000000000000000000 ']
+b00000000000000000000000000000000 '^
+b00000000000000000000000000000000 '_
+b00000000000000000000000000000000 '`
+b00000000000000000000000000000000 'a
+b00000000000000000000000000000000 'b
+b00000000000000000000000000000000 'c
+b00000000000000000000000000000000 'd
+b00000000000000000000000000000000 'e
+b00000000000000000000000000000000 'f
+b00000000000000000000000000000000 'g
+b00000000000000000000000000000000 'h
+b00000000000000000000000000000000 'i
+b00000000000000000000000000000000 'j
+b00000000000000000000000000000000 'k
+b00000000000000000000000000000000 'l
+b00000000000000000000000000000000 'm
+b00000000000000000000000000000000 'n
+b00000000000000000000000000000000 'o
+b00000000000000000000000000000000 'p
+b00000000000000000000000000000000 'q
+b00000000000000000000000000000000 'r
+b00000000000000000000000000000000 's
+b00000000000000000000000000000000 't
+b00000000000000000000000000000000 'u
+b00000000000000000000000000000000 'v
+b00000000000000000000000000000000 'w
+b00000000000000000000000000000000 'x
+b00000000000000000000000000000000 'y
+b00000000000000000000000000000000 'z
+b00000000000000000000000000000000 '{
+b00000000000000000000000000000000 '|
+b00000000000000000000000000000000 '}
+b00000000000000000000000000000000 '~
+b00000000000000000000000000000000 (!
+b00000000000000000000000000000000 ("
+b00000000000000000000000000000000 (#
+b00000000000000000000000000000000 ($
+b00000000000000000000000000000000 (%
+b00000000000000000000000000000000 (&
+b00000000000000000000000000000000 ('
+b00000000000000000000000000000000 ((
+b00000000000000000000000000000000 ()
+b00000000000000000000000000000000 (*
+b00000000000000000000000000000000 (+
+b00000000000000000000000000000000 (,
+b00000000000000000000000000000000 (-
+b00000000000000000000000000000000 (.
+b00000000000000000000000000000000 (/
+b00000000000000000000000000000000 (0
+b00000000000000000000000000000000 (1
+b00000000000000000000000000000000 (2
+b00000000000000000000000000000000 (3
+b00000000000000000000000000000000 (4
+b00000000000000000000000000000000 (5
+b00000000000000000000000000000000 (6
+b00000000000000000000000000000000 (7
+b00000000000000000000000000000000 (8
+b00000000000000000000000000000000 (9
+b00000000000000000000000000000000 (:
+b00000000000000000000000000000000 (;
+b00000000000000000000000000000000 (<
+b00000000000000000000000000000000 (=
+b00000000000000000000000000000000 (>
+b00000000000000000000000000000000 (?
+b00000000000000000000000000000000 (@
+b00000000000000000000000000000000 (A
+b00000000000000000000000000000000 (B
+b00000000000000000000000000000000 (C
+b00000000000000000000000000000000 (D
+b00000000000000000000000000000000 (E
+b00000000000000000000000000000000 (F
+b00000000000000000000000000000000 (G
+b00000000000000000000000000000000 (H
+b00000000000000000000000000000000 (I
+b00000000000000000000000000000000 (J
+b00000000000000000000000000000000 (K
+b00000000000000000000000000000000 (L
+b00000000000000000000000000000000 (M
+b00000000000000000000000000000000 (N
+b00000000000000000000000000000000 (O
+b00000000000000000000000000000000 (P
+b00000000000000000000000000000000 (Q
+b00000000000000000000000000000000 (R
+b00000000000000000000000000000000 (S
+b00000000000000000000000000000000 (T
+b00000000000000000000000000000000 (U
+b00000000000000000000000000000000 (V
+b00000000000000000000000000000000 (W
+b00000000000000000000000000000000 (X
+b00000000000000000000000000000000 (Y
+b00000000000000000000000000000000 (Z
+b00000000000000000000000000000000 ([
+b00000000000000000000000000000000 (\
+b00000000000000000000000000000000 (]
+b00000000000000000000000000000000 (^
+b00000000000000000000000000000000 (_
+b00000000000000000000000000000000 (`
+b00000000000000000000000000000000 (a
+b00000000000000000000000000000000 (b
+b00000000000000000000000000000000 (c
+b00000000000000000000000000000000 (d
+b00000000000000000000000000000000 (e
+b00000000000000000000000000000000 (f
+b00000000000000000000000000000000 (g
+b00000000000000000000000000000000 (h
+b00000000000000000000000000000000 (i
+b00000000000000000000000000000000 (j
+b00000000000000000000000000000000 (k
+b00000000000000000000000000000000 (l
+b00000000000000000000000000000000 (m
+b00000000000000000000000000000000 (n
+b00000000000000000000000000000000 (o
+b00000000000000000000000000000000 (p
+b00000000000000000000000000000000 (q
+b00000000000000000000000000000000 (r
+b00000000000000000000000000000000 (s
+b00000000000000000000000000000000 (t
+b00000000000000000000000000000000 (u
+b00000000000000000000000000000000 (v
+b00000000000000000000000000000000 (w
+b00000000000000000000000000000000 (x
+b00000000000000000000000000000000 (y
+b00000000000000000000000000000000 (z
+b00000000000000000000000000000000 ({
+b00000000000000000000000000000000 (|
+b00000000000000000000000000000000 (}
+b00000000000000000000000000000000 (~
+b00000000000000000000000000000000 )!
+b00000000000000000000000000000000 )"
+b00000000000000000000000000000000 )#
+b00000000000000000000000000000000 )$
+b00000000000000000000000000000000 )%
+b00000000000000000000000000000000 )&
+b00000000000000000000000000000000 )'
+b00000000000000000000000000000000 )(
+b00000000000000000000000000000000 ))
+b00000000000000000000000000000000 )*
+b00000000000000000000000000000000 )+
+b00000000000000000000000000000000 ),
+b00000000000000000000000000000000 )-
+b00000000000000000000000000000000 ).
+b00000000000000000000000000000000 )/
+b00000000000000000000000000000000 )0
+b00000000000000000000000000000000 )1
+b00000000000000000000000000000000 )2
+b00000000000000000000000000000000 )3
+b00000000000000000000000000000000 )4
+b00000000000000000000000000000000 )5
+b00000000000000000000000000000000 )6
+b00000000000000000000000000000000 )7
+b00000000000000000000000000000000 )8
+b00000000000000000000000000000000 )9
+b00000000000000000000000000000000 ):
+b00000000000000000000000000000000 );
+b00000000000000000000000000000000 )<
+b00000000000000000000000000000000 )=
+b00000000000000000000000000000000 )>
+b00000000000000000000000000000000 )?
+b00000000000000000000000000000000 )@
+b00000000000000000000000000000000 )A
+b00000000000000000000000000000000 )B
+b00000000000000000000000000000000 )C
+b00000000000000000000000000000000 )D
+b00000000000000000000000000000000 )E
+b00000000000000000000000000000000 )F
+b00000000000000000000000000000000 )G
+b00000000000000000000000000000000 )H
+b00000000000000000000000000000000 )I
+b00000000000000000000000000000000 )J
+b00000000000000000000000000000000 )K
+b00000000000000000000000000000000 )L
+b00000000000000000000000000000000 )M
+b00000000000000000000000000000000 )N
+b00000000000000000000000000000000 )O
+b00000000000000000000000000000000 )P
+b00000000000000000000000000000000 )Q
+b00000000000000000000000000000000 )R
+b00000000000000000000000000000000 )S
+b00000000000000000000000000000000 )T
+b00000000000000000000000000000000 )U
+b00000000000000000000000000000000 )V
+b00000000000000000000000000000000 )W
+b00000000000000000000000000000000 )X
+b00000000000000000000000000000000 )Y
+b00000000000000000000000000000000 )Z
+b00000000000000000000000000000000 )[
+b00000000000000000000000000000000 )\
+b00000000000000000000000000000000 )]
+b00000000000000000000000000000000 )^
+b00000000000000000000000000000000 )_
+b00000000000000000000000000000000 )`
+b00000000000000000000000000000000 )a
+b00000000000000000000000000000000 )b
+b00000000000000000000000000000000 )c
+b00000000000000000000000000000000 )d
+b00000000000000000000000000000000 )e
+b00000000000000000000000000000000 )f
+b00000000000000000000000000000000 )g
+b00000000000000000000000000000000 )h
+b00000000000000000000000000000000 )i
+b00000000000000000000000000000000 )j
+b00000000000000000000000000000000 )k
+b00000000000000000000000000000000 )l
+b00000000000000000000000000000000 )m
+b00000000000000000000000000000000 )n
+b00000000000000000000000000000000 )o
+b00000000000000000000000000000000 )p
+b00000000000000000000000000000000 )q
+b00000000000000000000000000000000 )r
+b00000000000000000000000000000000 )s
+b00000000000000000000000000000000 )t
+b00000000000000000000000000000000 )u
+b00000000000000000000000000000000 )v
+b00000000000000000000000000000000 )w
+b00000000000000000000000000000000 )x
+b00000000000000000000000000000000 )y
+b00000000000000000000000000000000 )z
+b00000000000000000000000000000000 ){
+b00000000000000000000000000000000 )|
+b00000000000000000000000000000000 )}
+b00000000000000000000000000000000 )~
+b00000000000000000000000000000000 *!
+b00000000000000000000000000000000 *"
+b00000000000000000000000000000000 *#
+b00000000000000000000000000000000 *$
+b00000000000000000000000000000000 *%
+b00000000000000000000000000000000 *&
+b00000000000000000000000000000000 *'
+b00000000000000000000000000000000 *(
+b00000000000000000000000000000000 *)
+b00000000000000000000000000000000 **
+b00000000000000000000000000000000 *+
+b00000000000000000000000000000000 *,
+b00000000000000000000000000000000 *-
+b00000000000000000000000000000000 *.
+b00000000000000000000000000000000 */
+b00000000000000000000000000000000 *0
+b00000000000000000000000000000000 *1
+b00000000000000000000000000000000 *2
+b00000000000000000000000000000000 *3
+b00000000000000000000000000000000 *4
+b00000000000000000000000000000000 *5
+b00000000000000000000000000000000 *6
+b00000000000000000000000000000000 *7
+b00000000000000000000000000000000 *8
+b00000000000000000000000000000000 *9
+b00000000000000000000000000000000 *:
+b00000000000000000000000000000000 *;
+b00000000000000000000000000000000 *<
+b00000000000000000000000000000000 *=
+b00000000000000000000000000000000 *>
+b00000000000000000000000000000000 *?
+b00000000000000000000000000000000 *@
+b00000000000000000000000000000000 *A
+b00000000000000000000000000000000 *B
+b00000000000000000000000000000000 *C
+b00000000000000000000000000000000 *D
+b00000000000000000000000000000000 *E
+b00000000000000000000000000000000 *F
+b00000000000000000000000000000000 *G
+b00000000000000000000000000000000 *H
+b00000000000000000000000000000000 *I
+b00000000000000000000000000000000 *J
+b00000000000000000000000000000000 *K
+b00000000000000000000000000000000 *L
+b00000000000000000000000000000000 *M
+b00000000000000000000000000000000 *N
+b00000000000000000000000000000000 *O
+b00000000000000000000000000000000 *P
+b00000000000000000000000000000000 *Q
+b00000000000000000000000000000000 *R
+b00000000000000000000000000000000 *S
+b00000000000000000000000000000000 *T
+b00000000000000000000000000000000 *U
+b00000000000000000000000000000000 *V
+b00000000000000000000000000000000 *W
+b00000000000000000000000000000000 *X
+b00000000000000000000000000000000 *Y
+b00000000000000000000000000000000 *Z
+b00000000000000000000000000000000 *[
+b00000000000000000000000000000000 *\
+b00000000000000000000000000000000 *]
+b00000000000000000000000000000000 *^
+b00000000000000000000000000000000 *_
+b00000000000000000000000000000000 *`
+b00000000000000000000000000000000 *a
+b00000000000000000000000000000000 *b
+b00000000000000000000000000000000 *c
+b00000000000000000000000000000000 *d
+b00000000000000000000000000000000 *e
+b00000000000000000000000000000000 *f
+b00000000000000000000000000000000 *g
+b00000000000000000000000000000000 *h
+b00000000000000000000000000000000 *i
+b00000000000000000000000000000000 *j
+b00000000000000000000000000000000 *k
+b00000000000000000000000000000000 *l
+b00000000000000000000000000000000 *m
+b00000000000000000000000000000000 *n
+b00000000000000000000000000000000 *o
+b00000000000000000000000000000000 *p
+b00000000000000000000000000000000 *q
+b00000000000000000000000000000000 *r
+b00000000000000000000000000000000 *s
+b00000000000000000000000000000000 *t
+b00000000000000000000000000000000 *u
+b00000000000000000000000000000000 *v
+b00000000000000000000000000000000 *w
+b00000000000000000000000000000000 *x
+b00000000000000000000000000000000 *y
+b00000000000000000000000000000000 *z
+b00000000000000000000000000000000 *{
+b00000000000000000000000000000000 *|
+b00000000000000000000000000000000 *}
+b00000000000000000000000000000000 *~
+b00000000000000000000000000000000 +!
+b00000000000000000000000000000000 +"
+b00000000000000000000000000000000 +#
+b00000000000000000000000000000000 +$
+b00000000000000000000000000000000 +%
+b00000000000000000000000000000000 +&
+b00000000000000000000000000000000 +'
+b00000000000000000000000000000000 +(
+b00000000000000000000000000000000 +)
+b00000000000000000000000000000000 +*
+b00000000000000000000000000000000 ++
+b00000000000000000000000000000000 +,
+b00000000000000000000000000000000 +-
+b00000000000000000000000000000000 +.
+b00000000000000000000000000000000 +/
+b00000000000000000000000000000000 +0
+b00000000000000000000000000000000 +1
+b00000000000000000000000000000000 +2
+b00000000000000000000000000000000 +3
+b00000000000000000000000000000000 +4
+b00000000000000000000000000000000 +5
+b00000000000000000000000000000000 +6
+b00000000000000000000000000000000 +7
+b00000000000000000000000000000000 +8
+b00000000000000000000000000000000 +9
+b00000000000000000000000000000000 +:
+b00000000000000000000000000000000 +;
+b00000000000000000000000000000000 +<
+b00000000000000000000000000000000 +=
+b00000000000000000000000000000000 +>
+b00000000000000000000000000000000 +?
+b00000000000000000000000000000000 +@
+b00000000000000000000000000000000 +A
+b00000000000000000000000000000000 +B
+b00000000000000000000000000000000 +C
+b00000000000000000000000000000000 +D
+b00000000000000000000000000000000 +E
+b00000000000000000000000000000000 +F
+b00000000000000000000000000000000 +G
+b00000000000000000000000000000000 +H
+b00000000000000000000000000000000 +I
+b00000000000000000000000000000000 +J
+b00000000000000000000000000000000 +K
+b00000000000000000000000000000000 +L
+b00000000000000000000000000000000 +M
+b00000000000000000000000000000000 +N
+b00000000000000000000000000000000 +O
+b00000000000000000000000000000000 +P
+b00000000000000000000000000000000 +Q
+b00000000000000000000000000000000 +R
+b00000000000000000000000000000000 +S
+b00000000000000000000000000000000 +T
+b00000000000000000000000000000000 +U
+b00000000000000000000000000000000 +V
+b00000000000000000000000000000000 +W
+b00000000000000000000000000000000 +X
+b00000000000000000000000000000000 +Y
+b00000000000000000000000000000000 +Z
+b00000000000000000000000000000000 +[
+b00000000000000000000000000000000 +\
+b00000000000000000000000000000000 +]
+b00000000000000000000000000000000 +^
+b00000000000000000000000000000000 +_
+b00000000000000000000000000000000 +`
+b00000000000000000000000000000000 +a
+b00000000000000000000000000000000 +b
+b00000000000000000000000000000000 +c
+b00000000000000000000000000000000 +d
+b00000000000000000000000000000000 +e
+b00000000000000000000000000000000 +f
+b00000000000000000000000000000000 +g
+b00000000000000000000000000000000 +h
+b00000000000000000000000000000000 +i
+b00000000000000000000000000000000 +j
+b00000000000000000000000000000000 +k
+b00000000000000000000000000000000 +l
+b00000000000000000000000000000000 +m
+b00000000000000000000000000000000 +n
+b00000000000000000000000000000000 +o
+b00000000000000000000000000000000 +p
+b00000000000000000000000000000000 +q
+b00000000000000000000000000000000 +r
+b00000000000000000000000000000000 +s
+b00000000000000000000000000000000 +t
+b00000000000000000000000000000000 +u
+b00000000000000000000000000000000 +v
+b00000000000000000000000000000000 +w
+b00000000000000000000000000000000 +x
+b00000000000000000000000000000000 +y
+b00000000000000000000000000000000 +z
+b00000000000000000000000000000000 +{
+b00000000000000000000000000000000 +|
+b00000000000000000000000000000000 +}
+b00000000000000000000000000000000 +~
+b00000000000000000000000000000000 ,!
+b00000000000000000000000000000000 ,"
+b00000000000000000000000000000000 ,#
+b00000000000000000000000000000000 ,$
+b00000000000000000000000000000000 ,%
+b00000000000000000000000000000000 ,&
+b00000000000000000000000000000000 ,'
+b00000000000000000000000000000000 ,(
+b00000000000000000000000000000000 ,)
+b00000000000000000000000000000000 ,*
+b00000000000000000000000000000000 ,+
+b00000000000000000000000000000000 ,,
+b00000000000000000000000000000000 ,-
+b00000000000000000000000000000000 ,.
+b00000000000000000000000000000000 ,/
+b00000000000000000000000000000000 ,0
+b00000000000000000000000000000000 ,1
+b00000000000000000000000000000000 ,2
+b00000000000000000000000000000000 ,3
+b00000000000000000000000000000000 ,4
+b00000000000000000000000000000000 ,5
+b00000000000000000000000000000000 ,6
+b00000000000000000000000000000000 ,7
+b00000000000000000000000000000000 ,8
+b00000000000000000000000000000000 ,9
+b00000000000000000000000000000000 ,:
+b00000000000000000000000000000000 ,;
+b00000000000000000000000000000000 ,<
+b00000000000000000000000000000000 ,=
+b00000000000000000000000000000000 ,>
+b00000000000000000000000000000000 ,?
+b00000000000000000000000000000000 ,@
+b00000000000000000000000000000000 ,A
+b00000000000000000000000000000000 ,B
+b00000000000000000000000000000000 ,C
+b00000000000000000000000000000000 ,D
+b00000000000000000000000000000000 ,E
+b00000000000000000000000000000000 ,F
+b00000000000000000000000000000000 ,G
+b00000000000000000000000000000000 ,H
+b00000000000000000000000000000000 ,I
+b00000000000000000000000000000000 ,J
+b00000000000000000000000000000000 ,K
+b00000000000000000000000000000000 ,L
+b00000000000000000000000000000000 ,M
+b00000000000000000000000000000000 ,N
+b00000000000000000000000000000000 ,O
+b00000000000000000000000000000000 ,P
+b00000000000000000000000000000000 ,Q
+b00000000000000000000000000000000 ,R
+b00000000000000000000000000000000 ,S
+b00000000000000000000000000000000 ,T
+b00000000000000000000000000000000 ,U
+b00000000000000000000000000000000 ,V
+b00000000000000000000000000000000 ,W
+b00000000000000000000000000000000 ,X
+b00000000000000000000000000000000 ,Y
+b00000000000000000000000000000000 ,Z
+b00000000000000000000000000000000 ,[
+b00000000000000000000000000000000 ,\
+b00000000000000000000000000000000 ,]
+b00000000000000000000000000000000 ,^
+b00000000000000000000000000000000 ,_
+b00000000000000000000000000000000 ,`
+b00000000000000000000000000000000 ,a
+b00000000000000000000000000000000 ,b
+b00000000000000000000000000000000 ,c
+b00000000000000000000000000000000 ,d
+b00000000000000000000000000000000 ,e
+b00000000000000000000000000000000 ,f
+b00000000000000000000000000000000 ,g
+b00000000000000000000000000000000 ,h
+b00000000000000000000000000000000 ,i
+b00000000000000000000000000000000 ,j
+b00000000000000000000000000000000 ,k
+b00000000000000000000000000000000 ,l
+b00000000000000000000000000000000 ,m
+b00000000000000000000000000000000 ,n
+b00000000000000000000000000000000 ,o
+b00000000000000000000000000000000 ,p
+b00000000000000000000000000000000 ,q
+b00000000000000000000000000000000 ,r
+b00000000000000000000000000000000 ,s
+b00000000000000000000000000000000 ,t
+b00000000000000000000000000000000 ,u
+b00000000000000000000000000000000 ,v
+b00000000000000000000000000000000 ,w
+b00000000000000000000000000000000 ,x
+b00000000000000000000000000000000 ,y
+b00000000000000000000000000000000 ,z
+b00000000000000000000000000000000 ,{
+b00000000000000000000000000000000 ,|
+b00000000000000000000000000000000 ,}
+b00000000000000000000000000000000 ,~
+b00000000000000000000000000000000 -!
+b00000000000000000000000000000000 -"
+b00000000000000000000000000000000 -#
+b00000000000000000000000000000000 -$
+b00000000000000000000000000000000 -%
+b00000000000000000000000000000000 -&
+b00000000000000000000000000000000 -'
+b00000000000000000000000000000000 -(
+b00000000000000000000000000000000 -)
+b00000000000000000000000000000000 -*
+b00000000000000000000000000000000 -+
+b00000000000000000000000000000000 -,
+b00000000000000000000000000000000 --
+b00000000000000000000000000000000 -.
+b00000000000000000000000000000000 -/
+b00000000000000000000000000000000 -0
+b00000000000000000000000000000000 -1
+b00000000000000000000000000000000 -2
+b00000000000000000000000000000000 -3
+b00000000000000000000000000000000 -4
+b00000000000000000000000000000000 -5
+b00000000000000000000000000000000 -6
+b00000000000000000000000000000000 -7
+b00000000000000000000000000000000 -8
+b00000000000000000000000000000000 -9
+b00000000000000000000000000000000 -:
+b00000000000000000000000000000000 -;
+b00000000000000000000000000000000 -<
+b00000000000000000000000000000000 -=
+b00000000000000000000000000000000 ->
+b00000000000000000000000000000000 -?
+b00000000000000000000000000000000 -@
+b00000000000000000000000000000000 -A
+b00000000000000000000000000000000 -B
+b00000000000000000000000000000000 -C
+b00000000000000000000000000000000 -D
+b00000000000000000000000000000000 -E
+b00000000000000000000000000000000 -F
+b00000000000000000000000000000000 -G
+b00000000000000000000000000000000 -H
+b00000000000000000000000000000000 -I
+b00000000000000000000000000000000 -J
+b00000000000000000000000000000000 -K
+b00000000000000000000000000000000 -L
+b00000000000000000000000000000000 -M
+b00000000000000000000000000000000 -N
+b00000000000000000000000000000000 -O
+b00000000000000000000000000000000 -P
+b00000000000000000000000000000000 -Q
+b00000000000000000000000000000000 -R
+b00000000000000000000000000000000 -S
+b00000000000000000000000000000000 -T
+b00000000000000000000000000000000 -U
+b00000000000000000000000000000000 -V
+b00000000000000000000000000000000 -W
+b00000000000000000000000000000000 -X
+b00000000000000000000000000000000 -Y
+b00000000000000000000000000000000 -Z
+b00000000000000000000000000000000 -[
+b00000000000000000000000000000000 -\
+b00000000000000000000000000000000 -]
+b00000000000000000000000000000000 -^
+b00000000000000000000000000000000 -_
+b00000000000000000000000000000000 -`
+b00000000000000000000000000000000 -a
+b00000000000000000000000000000000 -b
+b00000000000000000000000000000000 -c
+b00000000000000000000000000000000 -d
+b00000000000000000000000000000000 -e
+b00000000000000000000000000000000 -f
+b00000000000000000000000000000000 -g
+b00000000000000000000000000000000 -h
+b00000000000000000000000000000000 -i
+b00000000000000000000000000000000 -j
+b00000000000000000000000000000000 -k
+b00000000000000000000000000000000 -l
+b00000000000000000000000000000000 -m
+b00000000000000000000000000000000 -n
+b00000000000000000000000000000000 -o
+b00000000000000000000000000000000 -p
+b00000000000000000000000000000000 -q
+b00000000000000000000000000000000 -r
+b00000000000000000000000000000000 -s
+b00000000000000000000000000000000 -t
+b00000000000000000000000000000000 -u
+b00000000000000000000000000000000 -v
+b00000000000000000000000000000000 -w
+b00000000000000000000000000000000 -x
+b00000000000000000000000000000000 -y
+b00000000000000000000000000000000 -z
+b00000000000000000000000000000000 -{
+b00000000000000000000000000000000 -|
+b00000000000000000000000000000000 -}
+b00000000000000000000000000000000 -~
+b00000000000000000000000000000000 .!
+b00000000000000000000000000000000 ."
+b00000000000000000000000000000000 .#
+b00000000000000000000000000000000 .$
+b00000000000000000000000000000000 .%
+b00000000000000000000000000000000 .&
+b00000000000000000000000000000000 .'
+b00000000000000000000000000000000 .(
+b00000000000000000000000000000000 .)
+b00000000000000000000000000000000 .*
+b00000000000000000000000000000000 .+
+b00000000000000000000000000000000 .,
+b00000000000000000000000000000000 .-
+b00000000000000000000000000000000 ..
+b00000000000000000000000000000000 ./
+b00000000000000000000000000000000 .0
+b00000000000000000000000000000000 .1
+b00000000000000000000000000000000 .2
+b00000000000000000000000000000000 .3
+b00000000000000000000000000000000 .4
+b00000000000000000000000000000000 .5
+b00000000000000000000000000000000 .6
+b00000000000000000000000000000000 .7
+b00000000000000000000000000000000 .8
+b00000000000000000000000000000000 .9
+b00000000000000000000000000000000 .:
+b00000000000000000000000000000000 .;
+b00000000000000000000000000000000 .<
+b00000000000000000000000000000000 .=
+b00000000000000000000000000000000 .>
+b00000000000000000000000000000000 .?
+b00000000000000000000000000000000 .@
+b00000000000000000000000000000000 .A
+b00000000000000000000000000000000 .B
+b00000000000000000000000000000000 .C
+b00000000000000000000000000000000 .D
+b00000000000000000000000000000000 .E
+b00000000000000000000000000000000 .F
+b00000000000000000000000000000000 .G
+b00000000000000000000000000000000 .H
+b00000000000000000000000000000000 .I
+b00000000000000000000000000000000 .J
+b00000000000000000000000000000000 .K
+b00000000000000000000000000000000 .L
+b00000000000000000000000000000000 .M
+b00000000000000000000000000000000 .N
+b00000000000000000000000000000000 .O
+b00000000000000000000000000000000 .P
+b00000000000000000000000000000000 .Q
+b00000000000000000000000000000000 .R
+b00000000000000000000000000000000 .S
+b00000000000000000000000000000000 .T
+b00000000000000000000000000000000 .U
+b00000000000000000000000000000000 .V
+b00000000000000000000000000000000 .W
+b00000000000000000000000000000000 .X
+b00000000000000000000000000000000 .Y
+b00000000000000000000000000000000 .Z
+b00000000000000000000000000000000 .[
+b00000000000000000000000000000000 .\
+b00000000000000000000000000000000 .]
+b00000000000000000000000000000000 .^
+b00000000000000000000000000000000 ._
+b00000000000000000000000000000000 .`
+b00000000000000000000000000000000 .a
+b00000000000000000000000000000000 .b
+b00000000000000000000000000000000 .c
+b00000000000000000000000000000000 .d
+b00000000000000000000000000000000 .e
+b00000000000000000000000000000000 .f
+b00000000000000000000000000000000 .g
+b00000000000000000000000000000000 .h
+b00000000000000000000000000000000 .i
+b00000000000000000000000000000000 .j
+b00000000000000000000000000000000 .k
+b00000000000000000000000000000000 .l
+b00000000000000000000000000000000 .m
+b00000000000000000000000000000000 .n
+b00000000000000000000000000000000 .o
+b00000000000000000000000000000000 .p
+b0000000000 .q
+0.r
+b00000000000000000000000000000100 (
+b00000000000000000000000000000100 *
+b00000000000000000000000000000100 .
+b00000000000000000000000000000100 0
+b0010 "x
+b00000000000000000000000000000100 2
+b00000000000000000000000000000100 4
+1"|
+b00000000000000000000000000010011 =
+1J
+b10 K
+b0010 #$
+1N
+b00000000000000000000000000010011 S
+b0010011 T
+b00000000000000000000000000010011 "!
+b0010011 ""
+b0010011 ")
+1"*
+b10 "+
+1".
+b0010011 "4
+1"E
+b10 "F
+1"I
+#5
+b00000000000000000000000000000100 !
+b00000000101000000000000010010011 "
+1"h
+b00000000101000000000000010010011 &
+b00000000000000000000000000000100 '
+1#'
+b00000000000000000000000000001000 (
+b00000000101000000000000010010011 )
+b00000000000000000000000000001000 *
+b0000000 ")
+b00000000000000000000000000000100 ,
+0"*
+b00000000000000000000000000000100 -
+b00000000000000000000000000001000 .
+b00 "+
+1"v
+b00000000000000000000000000001000 0
+b00000000000000000000000000001000 2
+0".
+b00000000000000000000000000000100 3
+b00000000000000000000000000001000 4
+b00000000000000000000000000000100 "=
+b00000000101000000000000010010011 5
+b00000000000000000000000000000100 9
+b00000000000000000000000000000000 :
+0"E
+b00 "F
+b00000000000000000000000000000100 <
+b0000000 ""
+b00000000000000000000000000000000 =
+0"I
+0J
+b00 K
+1#?
+b00000000000000000000000000000000 "!
+1"U
+b10 "V
+1.r
+1"Y
+b10 #"
+0N
+b00000000000000000000000000000000 S
+b0000000 T
+b0000000 "4
+1"d
+b10 "e
+#10
+0.r
+#15
+b00000000000000000000000000001000 !
+b00000001010000000000000100010011 "
+0"h
+b00000000000000000000000000001110 %
+1#Z
+b00000001010000000000000100010011 &
+b00000000000000000000000000001000 '
+1"m
+b00000000000000000000000000001100 (
+b00000001010000000000000100010011 )
+b00000000000000000000000000001100 *
+1#`
+b00000000000000000000000000001000 ,
+b0010011 ")
+1"*
+b00000000000000000000000000001000 -
+b00000000000000000000000000000100 "s
+b00000000000000000000000000001100 .
+b10 "+
+1".
+0"v
+b00000000000000000000000000001100 0
+b00000000000000000000000000001110 1
+b00000000000000000000000000001100 2
+b00000000000000000000000000001000 3
+b00000000000000000000000000001100 4
+b00000001010000000000000100010011 5
+b00000000000000000000000000000100 8
+b00000000000000000000000000001000 9
+b00000000101000000000000010010011 :
+b00000000000000000000000000000100 ;
+b00000000000000000000000000001000 <
+b00000000101000000000000010010011 =
+b00000000000000000000000000001010 E
+b00001 F
+b01010 H
+1J
+b10 K
+b00 #"
+1.r
+1N
+b00000000000000000000000000001110 R
+b00000000101000000000000010010011 S
+b0010011 T
+b01010 V
+b00001 W
+b01010 "3
+b0010011 "4
+b01010 Y
+0#'
+1#/
+b00000000000000000000000000000100 "<
+b00000000000000000000000000001000 "=
+b00000000000000000000000000001010 "@
+b00001 "A
+b01010 "D
+1"E
+b10 "F
+1"I
+b00000000000000000000000000000100 "M
+b00000000000000000000000000000100 #<
+0#?
+b00000000101000000000000010010011 "!
+b0010011 ""
+b00000000000000000000000000001010 "#
+0"U
+b00000000000000000000000000001010 "$
+b00 "V
+b00000000000000000000000000000001 "%
+b00000000000000000000100000000000 "&
+b00000000101000000000000000000000 "'
+0"Y
+1#H
+b00000000000000000000000000001010 "(
+b00000000000000000000000000000100 "\
+1#P
+0"d
+b00 "e
+#20
+0.r
+#25
+b00000000000000000000000000001100 !
+b00000000001000001000000110110011 "
+1"h
+b00000000000000000000000000000100 #Y
+b00000000000000000000000000011100 %
+0#Z
+b00000000001000001000000110110011 &
+b00000000000000000000000000001100 '
+0"m
+b00000000000000000000000000010000 (
+b00000000001000001000000110110011 )
+1"o
+b00000000000000000000000000000100 #_
+b00000000000000000000000000010000 *
+0#`
+b00000000000000000000000000001100 ,
+b00000000000000000000000000001010 "p
+b00001 "r
+b00000000000000000000000000001100 -
+b00000000000000000000000000001000 "s
+b00000000000000000000000000010000 .
+1"v
+1#f
+b00000000000000000000000000010000 0
+b00000000000000000000000000011100 1
+b00000000000000000000000000010000 2
+b00000000000000000000000000001100 3
+b00000000000000000000000000001010 "z
+b00000000000000000000000000010000 4
+b00000000000000000000000000001010 "{
+b00000000001000001000000110110011 5
+1#l
+0"|
+b00000000000000000000000000001010 "~
+b00000000000000000000000000001000 8
+b01010 #!
+b00000000000000000000000000001100 9
+1#p
+b00000001010000000000000100010011 :
+b00000000000000000000000000001000 ;
+b00000000000000000000000000001100 <
+b00000001010000000000000100010011 =
+1>
+b00001 B
+b00000000000000000000000000010100 E
+b00010 F
+b10100 H
+b10 #"
+1.r
+b00000000000000000000000000011100 R
+b00000001010000000000000100010011 S
+b00001 "1
+b10100 V
+b00010 W
+b10100 "3
+b10100 Y
+1Z
+1#'
+b00000000000000000000000000001010 #)
+b00000000000000000000000000001010 #*
+b01010 #,
+0#/
+1#2
+b00000000000000000000000000001000 "<
+b00000000000000000000000000001100 "=
+b00000000000000000000000000010100 "@
+b00010 "A
+b10100 "D
+b00000000000000000000000000001010 #9
+b00000000000000000000000000000100 "L
+b00001 #;
+b00000000000000000000000000001000 "M
+b00000000000000000000000000001000 #<
+b00000000000000000000000000001010 "P
+1#?
+b00001 "Q
+b00000001010000000000000100010011 "!
+b01010 "T
+b00000000000000000000000000010100 "#
+1"U
+b00000000000000000000000000010100 "$
+b00000000000000000000000000000100 #E
+b10 "V
+b00000000000000000000000000000010 "%
+b00000000000000000000000000000010 "&
+b00000001010000000000000000000000 "'
+1"Y
+0#H
+b00000000000000000000000000010100 "(
+b00000000000000000000000000000100 "[
+b00000000000000000000000000001000 "\
+b00000000000000000000000000000100 #M
+b00000000000000000000000000001010 "_
+0#P
+b01010 "a
+b00001 "b
+1"d
+b10 "e
+#30
+0.r
+#35
+b00000000000000000000000000010000 !
+b00000000001100000010001000100011 "
+b00000000000000000000000000001010 #W
+b00001 #X
+b00000000000000000000000000001000 #Y
+b00000000000000000000000000001010 "j
+1#Z
+b00000000001100000010001000100011 &
+b00000000000000000000000000001100 %
+b00001 "l
+b00000000000000000000000000010000 '
+1"m
+b00000000000000000000000000010100 (
+b00000000001100000010001000100011 )
+b00000000000000000000000000001010 #]
+b00001 #^
+0"o
+b00000000000000000000000000001000 #_
+1#`
+b00000000000000000000000000010000 ,
+b0110011 ")
+b00010 "r
+b00000000000000000000000000010000 -
+b00000000000000000000000000001100 "s
+b00000000000000000000000000010100 .
+0"*
+b00000000000000000000000000010100 "p
+b00000000000000000000000000000100 #e
+0#f
+b00000000000000000000000000010100 0
+b00000000000000000000000000001100 1
+b00000000000000000000000000010100 2
+b00000000000000000000000000010000 3
+b00000000000000000000000000000100 #j
+b00000000000000000000000000010100 "z
+b00000000000000000000000000010100 4
+b00000000001100000010001000100011 5
+0#l
+b00000000000000000000000000010100 "{
+b00000000000000000000000000010100 "~
+b00000000000000000000000000001100 8
+b10100 #!
+b00000000000000000000000000010000 9
+0#p
+b00000000001000001000000110110011 :
+b00000000000000000000000000001100 ;
+b00000000000000000000000000001010 #q
+b00000000000000000000000000010000 <
+b00000000001000001000000110110011 =
+0>
+b0000000010 #u
+b00010 B
+b0000000010 #w
+b00000000000000000000000000000000 E
+b00011 F
+b00001 G
+b00010 H
+0J
+b00000000000000000000000000010100 *
+1.r
+b00000000000000000000000000001100 R
+b00000000001000001000000110110011 S
+b0110011 T
+b00001 U
+b00010 "1
+b00010 V
+b00001 "2
+b00011 W
+b00010 "3
+b0110011 "4
+b00001 X
+b00010 Y
+0Z
+b00000000000000000000000000010100 #)
+b00000000000000000000000000010100 #*
+b10100 #,
+1#/
+b00001 #0
+b00000000000000000000000000001010 #1
+0#2
+b00000000000000000000000000001100 "<
+b00000000000000000000000000010000 "=
+b00000000000000000000000000000000 "@
+b00011 "A
+b00001 "C
+b00010 "D
+0"E
+b00000000000000000000000000010100 #9
+b00000000000000000000000000001000 "L
+b00010 #;
+b00000000000000000000000000001100 "M
+b00000000000000000000000000001100 #<
+b00000000000000000000000000010100 "P
+b00010 "Q
+b00000000001000001000000110110011 "!
+b00000000000000000000000000001010 #B
+b0110011 ""
+b10100 "T
+b00000000000000000000000000000000 "#
+b00001 #D
+b00000000000000000000000000000010 "$
+b00000000000000000000000000001000 #E
+b00000000000000000000000000000011 "%
+b00000000000000000000100000000010 "&
+b00000000001000001000000000000000 "'
+1#H
+b00000000000000001000000000000010 "(
+b00000000000000000000000000001010 #J
+b00000000000000000000000000001000 "[
+b00000000000000000000000000001100 "\
+b00001 #L
+b00000000000000000000000000001000 #M
+b00000000000000000000000000010100 "_
+1#P
+b10100 "a
+b00010 "b
+b00000000000000000000000000001010 #R
+#40
+0.r
+#45
+b00000000000000000000000000010100 !
+b00000000010000000010001000000011 "
+b00000000000000000000000000010100 "j
+b00000000000000000000000000010100 %
+b00000000010000000010001000000011 &
+b00000000000000000000000000001010 "k
+b00010 "l
+b00000000000000000000000000010100 '
+b00000000000000000000000000011000 (
+b00000000010000000010001000000011 )
+b00001 "n
+1"o
+b00000000000000000000000000011000 *
+b00000000000000000000000000011110 "p
+b00000000000000000000000000010100 ,
+b00000000000000000000000000010100 "q
+b00011 "r
+b00000000000000000000000000010100 -
+b00000000000000000000000000010000 "s
+b00000000000000000000000000011000 .
+b00000000000000000000000000011000 0
+b00000000000000000000000000010100 1
+b00000000000000000000000000011000 2
+b00000000000000000000000000001010 "y
+b00000000000000000000000000010100 3
+b00000000000000000000000000011000 4
+b00000000000000000000000000011110 "{
+b00000000010000000010001000000011 5
+b00000000000000000000000000001010 "}
+b00000000000000000000000000010000 8
+b00000000000000000000000000010100 9
+b00000000001100000010001000100011 :
+b00000000000000000000000000010000 ;
+b00000000000000000000000000010100 <
+b00000000001100000010001000100011 =
+1>
+b00001 ?
+b00000000000000000000000000001010 @
+b00011 B
+b00000000000000000000000000000100 E
+b00100 F
+b00000 G
+b00011 H
+b0010 I
+1J
+b00 K
+1M
+0N
+b00000000000000000000000000010100 R
+b00000000001100000010001000100011 S
+b0100011 T
+b00000 U
+b00011 V
+b00100 W
+b00000 X
+b00011 Y
+1Z
+b00001 [
+b00000000000000000000000000001010 \
+0#'
+b00000000000000000000000000010100 #(
+b00000000000000000000000000000000 #)
+b00001 #+
+b00010 #,
+b00010 #0
+b00000000000000000000000000010100 #1
+1#2
+b00001 #3
+b00000000000000000000000000001010 #4
+b00000000000000000000000000001010 #5
+b00000000000000000000000000010100 #6
+b00000000000000000000000000001010 #7
+b00000000000000000000000000010100 #8
+b00000000000000000000000000011110 #9
+b00000000000000000000000000010100 #:
+b00011 #;
+b00000000000000000000000000010000 #<
+b00000000001100000010001000100011 "!
+b00000000000000000000000000010100 #B
+b0100011 ""
+b00000000000000000000000000000100 "#
+b00010 #D
+b00000000000000000000000000000011 "$
+b00000000000000000000000000001100 #E
+b00000000000000000000000000000100 "%
+b00000000000000000000000000000100 "&
+b00000000001100000010000000000000 "'
+b00000000000000000010100000000010 "(
+b00000000000000000000000000010100 #J
+b00010 #L
+b00000000000000000000000000001100 #M
+b00000000000000000000000000010100 #R
+b00000000000000000000000000010100 #W
+b00010 #X
+b00000000000000000000000000001100 #Y
+b00000000000000000000000000010100 #]
+b00010 #^
+b00000000000000000000000000001100 #_
+b0100011 ")
+1"*
+b00 "+
+b00000000000000000000000000001010 #c
+b00001 #d
+1"-
+b00000000000000000000000000001000 #e
+0".
+1#f
+b00000000000000000000000000001010 #i
+b00000000000000000000000000001000 #j
+b00001 #k
+1#l
+b00001 #n
+b00000000000000000000000000001010 #o
+1#p
+b00000000000000000000000000010100 #q
+b0000000101 #u
+b0000000101 #w
+b0000000010 .q
+1.r
+b00011 "1
+b00000 "2
+b00011 "3
+b0100011 "4
+b010 "5
+b00000000000000000000000000010000 "<
+b00000000000000000000000000010100 "=
+b00000000000000000000000000000100 "@
+b00100 "A
+b0010 "B
+b00000 "C
+b00011 "D
+1"E
+b00 "F
+1"H
+0"I
+b00000000000000000000000000001100 "L
+b00000000000000000000000000010000 "M
+b00000000000000000000000000000000 "P
+b00011 "Q
+b00001 "S
+b00010 "T
+0"U
+b00000000000000000000000000001100 "[
+b00000000000000000000000000010000 "\
+b00000000000000000000000000000000 "_
+b00001 "`
+b00010 "a
+b00011 "b
+0"d
+#50
+0.r
+#55
+b00000000000000000000000000011000 !
+b00000000000000000000000000010011 "
+1"g
+0"h
+b00000000000000000000000000011110 #W
+b00011 #X
+b00000000000000000000000000010000 #Y
+b00000000000000000000000000011110 "j
+b00000000000000000000000000011000 %
+b00000000000000000000000000010011 &
+b00000000000000000000000000010100 "k
+b00011 "l
+b00000000000000000000000000011000 '
+b00000000000000000000000000011100 (
+b00000000000000000000000000011110 #]
+b00000000000000000000000000010011 )
+b00010 "n
+b00011 #^
+b00000000000000000000000000010000 #_
+b00000000000000000000000000011100 *
+b0000011 ")
+b00000000000000000000000000011000 ,
+b00000000000000000000000000011110 "q
+b00100 "r
+b00000000000000000000000000011000 -
+b00000000000000000000000000010100 "s
+b00000000000000000000000000010100 #c
+b00000000000000000000000000011100 .
+b00010 #d
+1"u
+b00000000000000000000000000001100 #e
+0"v
+b00000000000000000000000000011100 0
+b01 "/
+b00000000000000000000000000011000 1
+1",
+b00000000000000000000000000011100 2
+b00000000000000000000000000000000 "y
+b00000000000000000000000000010100 #i
+b00000000000000000000000000011000 3
+b00000000000000000000000000001100 #j
+b00000000000000000000000000000100 "z
+b00010 #k
+b00000000000000000000000000010011 5
+b00000000000000000000000000011100 4
+b00000000000000000000000000000100 "{
+b00000000000000000000000000000000 "}
+b00000000000000000000000000000100 "~
+b00010 #n
+b00000000000000000000000000010100 8
+b00000000000000000000000000010100 #o
+b00000000000000000000000000011000 9
+b00100 #!
+b00000000010000000010001000000011 :
+b00000000000000000000000000010100 ;
+b00000000000000000000000000011110 #q
+b00000000000000000000000000011000 <
+b00000000000000000000000000010100 #r
+b00000000010000000010001000000011 =
+b00010 ?
+b00000000000000000000000000010100 @
+b0000000111 #u
+b00100 B
+b0000000111 #w
+b00000000000000000000000000010100 #z
+b00100 H
+b0000000101 .q
+b00 #"
+b0010 ##
+1.r
+0M
+1L
+b010 #%
+1N
+b01 O
+b00000000000000000000000000011000 R
+b00000000010000000010001000000011 S
+b0000011 T
+b00100 "1
+b00100 V
+b00100 "3
+b00000000000000000000000000000100 "p
+b0000011 "4
+b00100 Y
+b00010 [
+b00000000000000000000000000010100 \
+b00000000000000000000000000001010 `
+1#'
+b00000000000000000000000000011110 #(
+b00000000000000000000000000000100 #)
+b00000000000000000000000000000100 #*
+b00000 #+
+b00011 #,
+0"-
+b00011 #0
+b00000000000000000000000000011110 #1
+1".
+b00010 #3
+b00000000000000000000000000010100 #4
+b00000000000000000000000000010100 "<
+b00000000000000000000000000000000 #5
+b00000000000000000000000000011000 "=
+b00000000000000000000000000011110 #6
+b00100 "D
+1"G
+b00000000000000000000000000000000 #7
+0"H
+b00000000000000000000000000011110 #8
+1"I
+b00000000000000000000000000000100 #9
+b01 "J
+b00000000000000000000000000011110 #:
+b00000000000000000000000000010000 "L
+b00100 #;
+b00000000000000000000000000010100 "M
+b00000000000000000000000000010100 #<
+1#>
+b00000000000000000000000000000100 "P
+0#?
+b00100 "Q
+b0010 "R
+b00000000010000000010001000000011 "!
+b00000 "S
+b00000000000000000000000000011110 #B
+b00000000000000000000000000010100 #C
+b00011 "T
+1"U
+b00011 #D
+b00 "V
+b00000000000000000000000000010000 #E
+b00000000000000000000000000000100 "$
+b0000011 ""
+1"X
+b00000000010000000010000000000000 "'
+0"Y
+b00000000000000000010000000000100 "(
+b00000000000000000000000000011110 #J
+b00000000000000000000000000010000 "[
+b00000000000000000000000000010100 #K
+b00000000000000000000000000010100 "\
+b00011 #L
+b00000000000000000000000000010000 #M
+b00000000000000000000000000000100 "_
+b00000 "`
+b00011 "a
+b00100 "b
+b00000000000000000000000000011110 #R
+b0010 "c
+b00000000000000000000000000010100 #S
+1"d
+b00 "e
+#60
+0.r
+#65
+1"f
+b00000000000000000000000000011100 !
+0"g
+1"h
+1"i
+b00000000000000000000000000000100 "j
+b00000000000000000000000000011110 "k
+b00100 "l
+b00000000000000000000000000011100 '
+0"m
+b00000000000000000000000000100000 (
+b00011 "n
+b00000000000000000000000000100000 *
+b00000000000000000000000000011100 ,
+b00000000000000000000000000000000 "q
+b00000000000000000000000000011100 -
+b00000000000000000000000000011000 "s
+b00000000000000000000000000100000 .
+1"t
+0"u
+1"v
+b00000000000000000000000000100000 0
+1"w
+b00000000000000000000000000100000 2
+b00000000000000000000000000011100 3
+b00000000000000000000000000100000 4
+b00000000000000000000000000011000 8
+b00000000000000000000000000011100 9
+b00000000000000000000000000010011 :
+b00000000000000000000000000011000 ;
+b00000000000000000000000000011100 <
+b00000000000000000000000000010011 =
+b00011 ?
+b00000000000000000000000000011110 @
+1A
+b00000000000000000000000000000000 E
+b00000 F
+b00000 H
+b0000 I
+b10 K
+0L
+b00 O
+b00000000000000000000000000010011 S
+b0010011 T
+b00000 V
+b00000 W
+b00000 Y
+b00011 [
+b00000000000000000000000000011110 \
+b00000000000000000000000000010100 a
+b00000000000000000000000000000000 #(
+b00100 #,
+0#/
+b00100 #0
+b00000000000000000000000000000100 #1
+b00011 #3
+b00000000000000000000000000011110 #4
+b00000000000000000000000000000000 #6
+b00000000000000000000000000000000 #8
+b00000000000000000000000000000000 #:
+b00000000000000000000000000011000 #<
+1#=
+0#>
+1#?
+b01 #@
+b00000000000000000000000000010011 "!
+b00000000000000000000000000000100 #B
+b0010011 ""
+b00000000000000000000000000011110 #C
+b00000000000000000000000000000000 "#
+b00100 #D
+b00000000000000000000000000000000 "$
+b00000000000000000000000000010100 #E
+b00000000000000000000000000000000 "%
+b00000000000000000000000000000000 "&
+1#G
+b00000000000000000000000000000000 "'
+0#H
+b00000000000000000000000000000000 "(
+b00000000000000000000000000000100 #J
+b00000000000000000000000000011110 #K
+b00100 #L
+b00000000000000000000000000010100 #M
+1#O
+0#P
+b00000000000000000000000000000100 #R
+b00000000000000000000000000011110 #S
+1#T
+b00000000000000000000000000000100 #W
+b00100 #X
+b00000000000000000000000000010100 #Y
+0#Z
+b00000000000000000000000000000100 #]
+b00100 #^
+b00000000000000000000000000010100 #_
+0#`
+b0010011 ")
+b10 "+
+b00000000000000000000000000011110 #c
+0",
+b00011 #d
+b00000000000000000000000000010000 #e
+b00 "/
+b00000000000000000000000000011110 #i
+b00000000000000000000000000010000 #j
+b00011 #k
+b00011 #n
+b00000000000000000000000000011110 #o
+b00000000000000000000000000000100 #q
+b00000000000000000000000000011110 #r
+1#s
+b0000000001 #u
+b0000000001 #w
+1#y
+b00000000000000000000000000011110 #z
+b0000000111 .q
+1.r
+1"0
+b00000 "3
+b0010011 "4
+b000 "5
+b00000000000000000000000000011000 "<
+b00000000000000000000000000011100 "=
+b00000000000000000000000000000000 "@
+b00000 "A
+b0000 "B
+b00000 "D
+b10 "F
+0"G
+b00 "J
+b00000000000000000000000000010100 "L
+b00000000000000000000000000011000 "M
+b00100 "T
+1"W
+0"X
+1"Y
+b01 "Z
+b00000000000000000000000000010100 "[
+b00000000000000000000000000011000 "\
+b00100 "a
+#70
+0.r
+#75
+0"f
+b00000000000000000000000000100000 !
+b00000000000000000000000000011110 #V
+0"i
+b00000000000000000000000000011000 #Y
+b00000000000000000000000000011100 %
+1#Z
+b00000000000000000000000000000100 "k
+b01 #[
+b00000000000000000000000000100000 '
+b00000000000000000000000000011110 #\
+1"m
+b00000000000000000000000000100100 (
+b00100 "n
+0"o
+b00000000000000000000000000011000 #_
+b00000000000000000000000000100100 *
+1#`
+b00000000000000000000000000100000 ,
+1#a
+b00000 "r
+b00000000000000000000000000100000 -
+b00000000000000000000000000011100 "s
+b00000000000000000000000000000100 #c
+b00000000000000000000000000100100 .
+b00100 #d
+0"t
+b00000000000000000000000000010100 #e
+0#f
+0"w
+b00000000000000000000000000100100 0
+b00000000000000000000000000011100 1
+b00000000000000000000000000100100 2
+b00000000000000000000000000000100 #i
+b00000000000000000000000000100000 3
+b00000000000000000000000000010100 #j
+b00000000000000000000000000000000 "z
+b00100 #k
+b00000000000000000000000000100100 4
+0#l
+b00000000000000000000000000000000 "{
+1"|
+b00000000000000000000000000000000 "~
+b00100 #n
+b00000000000000000000000000011100 8
+b00000000000000000000000000000100 #o
+b00000000000000000000000000100000 9
+0#p
+b00000 #!
+b00000000000000000000000000011100 ;
+b00000000000000000000000000100000 <
+b00000000000000000000000000000000 #r
+0#s
+0>
+b00000000000000000000000000011110 #t
+b00100 ?
+b00000000000000000000000000000100 @
+0A
+b00000000000000000000000000011110 #v
+b00000 B
+b00000000000000000000000000011110 #x
+0#y
+b00000000000000000000000000000000 #z
+b0000000001 .q
+b00000000000000000000000000011110 #|
+b10 #"
+b0000 ##
+1.r
+b000 #%
+b00000000000000000000000000011100 R
+0"0
+b00000 "1
+b00000000000000000000000000000000 "p
+0Z
+b00100 [
+b00000000000000000000000000000100 \
+b00000000000000000000000000011110 b
+b00000000000000000000000000000000 #)
+b00000000000000000000000000000000 #*
+b00000 #,
+1#/
+0#2
+b00100 #3
+b00000000000000000000000000000100 #4
+b00000000000000000000000000011100 "<
+b00000000000000000000000000100000 "=
+b00000000000000000000000000000000 #9
+b00000000000000000000000000011000 "L
+b00000 #;
+b00000000000000000000000000011100 "M
+b00000000000000000000000000011100 #<
+0#=
+b00000000000000000000000000000000 "P
+b00000 "Q
+b00 #@
+b0000 "R
+b00000000000000000000000000000000 #C
+b00000 "T
+b00000000000000000000000000011000 #E
+b10 "V
+0"W
+1#F
+0#G
+1#H
+b00 "Z
+b01 #I
+b00000000000000000000000000011000 "[
+b00000000000000000000000000000000 #K
+b00000000000000000000000000011100 "\
+b00000000000000000000000000011000 #M
+1#N
+b00000000000000000000000000000000 "_
+0#O
+1#P
+b00000 "a
+b01 #Q
+b00000 "b
+b0000 "c
+b00000000000000000000000000000000 #S
+0#T
+b10 "e
+b00000000000000000000000000011110 #U
+#80
+0.r
+#85
+b00000000000000000000000000100100 !
+b00000000000000000000000000000000 #V
+b00000000010000011000010001100011 "
+b00000000000000000000000000000000 #W
+b00000 #X
+b00000000000000000000000000011100 #Y
+b00000000000000000000000000000000 "j
+b00000000000000000000000000100000 %
+b00000000010000011000010001100011 &
+b00 #[
+b00000 "l
+b00000000000000000000000000100100 '
+b00000000000000000000000000011110 "k
+b00000000000000000000000000101000 (
+b00000000010000011000010001100011 )
+b00000000000000000000000000000000 #]
+b00000 #^
+1"o
+b00000000000000000000000000011100 #_
+b00000000000000000000000000101000 *
+b00000000000000000000000000100100 ,
+0#a
+b00000000000000000000000000011110 #b
+b00000000000000000000000000100100 -
+b00000000000000000000000000100000 "s
+b00000000000000000000000000101000 .
+b00000000000000000000000000011000 #e
+1#f
+b00000000000000000000000000101000 0
+1#g
+b00000000000000000000000000100000 1
+b00000000000000000000000000011110 #h
+b00000000000000000000000000101000 2
+b00000000000000000000000000100100 3
+b00000000000000000000000000011000 #j
+b00000000000000000000000000101000 4
+b00000000010000011000010001100011 5
+1#l
+b01 #m
+b00000000000000000000000000100000 8
+b00000000000000000000000000011110 #o
+b00000000000000000000000000100100 9
+1#p
+b00000000000000000000000000100000 ;
+b00000000000000000000000000000000 #q
+b00000000000000000000000000100100 <
+1>
+b00000000000000000000000000000000 #t
+b00000000000000000000000000011110 @
+b0000000000 #u
+b00000000000000000000000000000000 #v
+b0000000000 #w
+b00000000000000000000000000000000 #\
+1.r
+b00000000000000000000000000100000 R
+1Z
+b00000000000000000000000000011110 \
+b00000 #0
+b00000000000000000000000000000000 #1
+1#2
+b00000000000000000000000000011110 #4
+b00000000000000000000000000100000 "<
+b00000000000000000000000000100100 "=
+b00000000000000000000000000011100 "L
+b00000000000000000000000000100000 "M
+b00000000000000000000000000100000 #<
+b00000000000000000000000000000000 #B
+b00000 #D
+b00000000000000000000000000011100 #E
+0#F
+b00 #I
+b00000000000000000000000000000000 #J
+b00000000000000000000000000011100 "[
+b00000000000000000000000000100000 "\
+b00000 #L
+b00000000000000000000000000011100 #M
+0#N
+b00 #Q
+b00000000000000000000000000000000 #R
+b00000000000000000000000000000000 #U
+#90
+0.r
+#95
+b00000000000000000000000000101000 !
+b00000000000000000000000000010011 "
+1$
+b00000000000000000000000000100000 #Y
+b00000000000000000000000000101100 %
+b00000000000000000000000000010011 &
+b00000000000000000000000000000000 "k
+b00000000000000000000000000101000 '
+b00000000000000000000000000101100 (
+b00000000000000000000000000010011 )
+b00000 "n
+b00000000000000000000000000101100 *
+b00000000000000000000000000100000 #_
+b1100011 ")
+b00000000000000000000000000101000 ,
+0"*
+b00000000000000000000000000000000 #b
+b00000000000000000000000000101000 -
+b00000000000000000000000000000000 #c
+b00000000000000000000000000100100 "s
+b00000 #d
+b00000000000000000000000000101100 .
+b00000000000000000000000000011100 #e
+b01 "+
+b00000000000000000000000000101100 0
+0".
+0#g
+b00000000000000000000000000101100 1
+b00000000000000000000000000000000 #h
+b00000000000000000000000000101100 2
+b00000000000000000000000000000000 #i
+b00000000000000000000000000101000 3
+b00000000000000000000000000011100 #j
+b00000000000000000000000000101100 4
+b00000 #k
+b00000000000000000000000000010011 5
+b00 #m
+17
+b00000 #n
+b00000000000000000000000000100100 8
+b00000000000000000000000000000000 #o
+b00000000000000000000000000101000 9
+b00000000010000011000010001100011 :
+b00000000000000000000000000100100 ;
+b00000000000000000000000000101000 <
+b00000000010000011000010001100011 =
+b00000 ?
+b00000000000000000000000000000000 @
+b00000000000000000000000000011110 C
+b00000000000000000000000000000000 #x
+b00000000000000000000000000011110 D
+b00000000000000000000000000001000 E
+b01000 F
+b00011 G
+b00100 H
+0J
+b0000000000 .q
+b01 K
+1.r
+0N
+1Q
+b00000000000000000000000000101100 R
+b00000000010000011000010001100011 S
+b1100011 T
+b00011 U
+b00100 V
+b00011 "2
+b01000 W
+b00100 "3
+b1100011 "4
+b00011 X
+b00000000000000000000000000011110 "6
+b00100 Y
+b00000000000000000000000000011110 "7
+b00000 [
+1"9
+b00000000000000000000000000000000 \
+b00000000000000000000000000011110 ":
+b00000000000000000000000000011110 ]
+b00000000000000000000000000011110 ";
+b00000000000000000000000000011110 ^
+b00000000000000000000000000011110 c
+1/
+b00000 #3
+b00000000000000000000000000000000 #4
+b00000000000000000000000000100100 "<
+b00000000000000000000000000101000 "=
+b00000000000000000000000000011110 ">
+b00000000000000000000000000011110 "?
+b00000000000000000000000000001000 "@
+b01000 "A
+b00011 "C
+b00100 "D
+0"E
+b01 "F
+0"I
+1"K
+b00000000000000000000000000100000 "L
+b00000000000000000000000000100100 "M
+b00000000000000000000000000100100 #<
+b00000000010000011000010001100011 "!
+b1100011 ""
+b00000000000000000000000000001000 "#
+b00000000000000000000000000000100 "$
+b00000000000000000000000000100000 #E
+b00000000000000000000000000001000 "%
+b00000000000000000000000000001000 "&
+b00000000010000011000000000000000 "'
+b00000000000000011000000000000100 "(
+b00000000000000000000000000100000 "[
+b00000000000000000000000000100100 "\
+b00000000000000000000000000100000 #M
+#100
+0.r
+#105
+b00000000000000000000000000101100 !
+b00000011001000000000001010010011 "
+0"h
+0$
+b00000000000000000000000000100100 #Y
+b00000000000000000000000000000000 %
+b00000011001000000000001010010011 &
+b00000000000000000000000000101100 '
+b00000000000000000000000000110000 (
+b00000011001000000000001010010011 )
+b00000000000000000000000000110000 *
+b00000000000000000000000000100100 #_
+b0010011 ")
+b00000000000000000000000000101100 ,
+1"*
+b00000000000000000000000000101100 -
+b10 "+
+b00000000000000000000000000110000 .
+b00000000000000000000000000100000 #e
+0"v
+b00000000000000000000000000110000 0
+1".
+b00000000000000000000000000000000 1
+0/
+b00000000000000000000000000110000 2
+b00000000000000000000000000101100 3
+b00000000000000000000000000100000 #j
+b00000000000000000000000000110000 4
+b00000011001000000000001010010011 5
+07
+b00000000000000000000000000000000 8
+b00000000000000000000000000000000 9
+b00000000000000000000000000010011 :
+b00000000000000000000000000000000 ;
+b00000000000000000000000000000000 <
+b00000000000000000000000000010011 =
+b00000000000000000000000000000000 C
+b00000000000000000000000000000000 D
+b00000000000000000000000000000000 E
+b00000 F
+b00000 G
+b00000 H
+1J
+b10 K
+1.r
+1N
+0Q
+b00000000000000000000000000000000 R
+b00000000000000000000000000010011 S
+b0010011 T
+b00000 U
+b00000 V
+b00000 "2
+b00000 W
+b00000 "3
+b0010011 "4
+b00000 X
+b00000000000000000000000000000000 "6
+b00000 Y
+b00000000000000000000000000000000 "7
+0"9
+b00000000000000000000000000000000 ":
+b00000000000000000000000000000000 ]
+b00000000000000000000000000000000 ";
+b00000000000000000000000000000000 ^
+b00000000000000000000000000000000 "<
+b00000000000000000000000000000000 "=
+b00000000000000000000000000000000 ">
+b00000000000000000000000000000000 "?
+b00000000000000000000000000000000 "@
+b00000 "A
+b00000 "C
+b00000 "D
+1"E
+b10 "F
+1"I
+0"K
+0#?
+b00000000000000000000000000010011 "!
+b0010011 ""
+b00000000000000000000000000000000 "#
+b00000000000000000000000000000000 "$
+b00000000000000000000000000100100 #E
+b00000000000000000000000000000000 "%
+b00000000000000000000000000000000 "&
+b00000000000000000000000000000000 "'
+0"Y
+b00000000000000000000000000000000 "(
+b00000000000000000000000000100100 #M
+#110
+0.r
+#115
+b00000000000000000000000000110000 !
+b00000000000000000000000000010011 "
+1"h
+b00000000000000000000000001011110 %
+0#Z
+b00000000000000000000000000010011 &
+b00000000000000000000000000110000 '
+0"m
+b00000000000000000000000000110100 (
+b00000000000000000000000000010011 )
+b00000000000000000000000000110100 *
+0#`
+b00000000000000000000000000110000 ,
+b00000000000000000000000000110000 -
+b00000000000000000000000000000000 "s
+b00000000000000000000000000110100 .
+0#/
+b00000000000000000000000000100100 #e
+1"v
+b00000000000000000000000000110100 0
+b00000000000000000000000001011110 1
+b00000000000000000000000000110100 2
+b00000000000000000000000000110000 3
+b00000000000000000000000000100100 #j
+b00000000000000000000000000101100 "<
+b00000000000000000000000000110000 "=
+b00000000000000000000000000010011 5
+b00000000000000000000000000110100 4
+b00000000000000000000000000110010 "@
+b00000000000000000000000000101100 8
+b00101 "A
+b00000000000000000000000000110000 9
+b00000011001000000000001010010011 :
+b10010 "D
+b00000000000000000000000000101100 ;
+b00000000000000000000000000110000 <
+b00000011001000000000001010010011 =
+b00000000000000000000000000000000 "L
+b00000000000000000000000000000000 "M
+b00000000000000000000000000000000 #<
+b00000000000000000000000000110010 E
+1#?
+b00101 F
+b00000011001000000000001010010011 "!
+b10010 H
+b00000000000000000000000000110010 "#
+b00000000000000000000000000110010 "$
+b00000000000000000000000000100101 "%
+1.r
+b00000000000000000000100000100100 "&
+b00000011001000000000000000000000 "'
+1"Y
+0#H
+b00000000000000000000000000110010 "(
+b00000000000000000000000000000000 "[
+b00000000000000000000000001011110 R
+b00000000000000000000000000000000 "\
+b00000011001000000000001010010011 S
+b10010 V
+b00101 W
+0#P
+b10010 "3
+b10010 Y
+#120
+0.r
+#125
+b00000000000000000000000000110100 !
+b00000000000000000000000000000000 #Y
+b00000000000000000000000000110000 %
+1#Z
+b00000000000000000000000000110100 '
+1"m
+b00000000000000000000000000111000 (
+0"o
+b00000000000000000000000000000000 #_
+b00000000000000000000000000111000 *
+1#`
+b00000000000000000000000000110100 ,
+b00000000000000000000000000110010 "p
+b00101 "r
+b00000000000000000000000000110100 -
+b00000000000000000000000000110000 "s
+b00000000000000000000000000111000 .
+0#f
+b00000000000000000000000000111000 0
+b00000000000000000000000000110000 1
+b00000000000000000000000000111000 2
+b00000000000000000000000000110100 3
+b00000000000000000000000000110010 "z
+b00000000000000000000000000111000 4
+b00000000000000000000000000110010 "{
+0"|
+0#l
+b00000000000000000000000000110010 "~
+b00000000000000000000000000110000 8
+b10010 #!
+b00000000000000000000000000110100 9
+0#p
+b00000000000000000000000000010011 :
+b00000000000000000000000000110000 ;
+b00000000000000000000000000110100 <
+b00000000000000000000000000010011 =
+0>
+b00101 B
+b00000000000000000000000000000000 E
+b00000 F
+b00000 H
+1.r
+b00000000000000000000000000110000 R
+b00000000000000000000000000010011 S
+b00101 "1
+b00000 V
+b00000 W
+b00000 "3
+b00000 Y
+0Z
+b00000000000000000000000000110010 #)
+b00000000000000000000000000110010 #*
+b10010 #,
+1#/
+0#2
+b00000000000000000000000000110000 "<
+b00000000000000000000000000110100 "=
+b00000000000000000000000000000000 "@
+b00000 "A
+b00000 "D
+b00000000000000000000000000110010 #9
+b00000000000000000000000000101100 "L
+b00101 #;
+b00000000000000000000000000110000 "M
+b00000000000000000000000000110000 #<
+b00000000000000000000000000110010 "P
+b00101 "Q
+b00000000000000000000000000010011 "!
+b10010 "T
+b00000000000000000000000000000000 "#
+b00000000000000000000000000000000 "$
+b00000000000000000000000000000000 #E
+b00000000000000000000000000000000 "%
+b00000000000000000000000000000000 "&
+b00000000000000000000000000000000 "'
+1#H
+b00000000000000000000000000000000 "(
+b00000000000000000000000000101100 "[
+b00000000000000000000000000110000 "\
+b00000000000000000000000000000000 #M
+b00000000000000000000000000110010 "_
+1#P
+b10010 "a
+b00101 "b
+#130
+0.r
+#135
+b00000000000000000000000000111000 !
+b00000000000000000000000000110010 #W
+b00101 #X
+b00000000000000000000000000110000 #Y
+b00000000000000000000000000110010 "j
+b00000000000000000000000000110100 %
+b00101 "l
+b00000000000000000000000000111000 '
+b00000000000000000000000000111100 (
+b00000000000000000000000000110010 #]
+b00000000000000000000000000000000 #)
+b00101 #^
+1"o
+b00000000000000000000000000000000 #*
+b00000000000000000000000000110000 #_
+b00000000000000000000000000111100 *
+b00000000000000000000000000111000 ,
+b00000 #,
+b00000 "r
+b00000000000000000000000000111000 -
+b00000000000000000000000000110100 "s
+b00000000000000000000000000111100 .
+b00000000000000000000000000000000 "p
+b00000000000000000000000000000000 #e
+b00101 #0
+1#f
+b00000000000000000000000000110010 #1
+b00000000000000000000000000111100 0
+b00000000000000000000000000110100 1
+1#2
+b00000000000000000000000000111100 2
+b00000000000000000000000000111000 3
+b00000000000000000000000000000000 #j
+b00000000000000000000000000110100 "<
+b00000000000000000000000000111000 "=
+b00000000000000000000000000000000 "z
+1#l
+b00000000000000000000000000111100 4
+b00000000000000000000000000000000 "{
+b00000000000000000000000000000000 "~
+1"|
+b00000000000000000000000000110100 8
+b00000 #!
+b00000000000000000000000000111000 9
+1#p
+b00000000000000000000000000110100 ;
+b00000000000000000000000000110010 #q
+b00000000000000000000000000111000 <
+1>
+b00000000000000000000000000000000 #9
+b0000001100 #u
+b00000000000000000000000000110000 "L
+b00000 B
+b00000000000000000000000000110100 "M
+b00000 #;
+b00000000000000000000000000110100 #<
+b0000001100 #w
+b00000000000000000000000000000000 "P
+b00000 "Q
+b00000000000000000000000000110010 #B
+b00000 "T
+b00101 #D
+b00000000000000000000000000110000 #E
+1.r
+b00000000000000000000000000110010 #J
+b00000000000000000000000000110000 "[
+b00000000000000000000000000110100 R
+b00000000000000000000000000110100 "\
+b00101 #L
+b00000000000000000000000000110000 #M
+b00000 "1
+b00000000000000000000000000000000 "_
+b00000 "a
+b00000 "b
+b00000000000000000000000000110010 #R
+1Z
+#140
+0.r
+#145
+b00000000000000000000000000111100 !
+b00101 [
+b00000000000000000000000000110010 \
+b00000000000000000000000000000000 #W
+b00000 #X
+b00000000000000000000000000110100 #Y
+b00000000000000000000000000000000 "j
+b00000000000000000000000000111000 %
+b00000000000000000000000000110010 "k
+b00000 "l
+b00000000000000000000000000111100 '
+b00000000000000000000000001000000 (
+b00000000000000000000000000000000 #]
+b00101 "n
+b00000 #^
+b00000000000000000000000001000000 *
+b00000000000000000000000000110100 #_
+b00000000000000000000000000111100 ,
+b00000000000000000000000000111100 -
+b00000000000000000000000000111000 "s
+b00000000000000000000000000110010 #c
+b00000000000000000000000001000000 .
+b00101 #d
+b00000000000000000000000000110000 #e
+b00000 #0
+b00000000000000000000000000000000 #1
+b00000000000000000000000001000000 0
+b00000000000000000000000000111000 1
+b00000000000000000000000001000000 2
+b00101 #3
+b00000000000000000000000000110010 #i
+b00000000000000000000000000111100 3
+b00000000000000000000000000110000 #j
+b00000000000000000000000000111000 "<
+b00101 #k
+b00000000000000000000000000111100 "=
+b00000000000000000000000000110010 #4
+b00000000000000000000000001000000 4
+b00101 #n
+b00000000000000000000000000111000 8
+b00000000000000000000000000110010 #o
+b00000000000000000000000000111100 9
+b00000000000000000000000000111000 ;
+b00000000000000000000000000000000 #q
+b00000000000000000000000000111100 <
+b00101 ?
+b00000000000000000000000000110010 @
+b0000000000 #u
+b00000000000000000000000000110100 "L
+b00000000000000000000000000111000 "M
+b00000000000000000000000000111000 #<
+b0000000000 #w
+b00000000000000000000000000000000 #B
+b0000001100 .q
+b00000 #D
+b00000000000000000000000000110100 #E
+1.r
+b00000000000000000000000000000000 #J
+b00000000000000000000000000110100 "[
+b00000000000000000000000000111000 R
+b00000000000000000000000000111000 "\
+b00000 #L
+b00000000000000000000000000110100 #M
+b00000000000000000000000000000000 #R
+#150
+0.r
+#155
+b00000000000000000000000001000000 !
+b00000 [
+b00000000000000000000000000000000 \
+b00000000000000000000000000111000 #Y
+b00000000000000000000000000111100 %
+b00000000000000000000000000000000 "k
+b00000000000000000000000001000000 '
+b00000000000000000000000001000100 (
+b00000 "n
+b00000000000000000000000000110010 d
+b00000000000000000000000000111000 #_
+b00000000000000000000000001000100 *
+b00000000000000000000000001000000 ,
+b00000000000000000000000001000000 -
+b00000000000000000000000000111100 "s
+b00000000000000000000000000000000 #c
+b00000000000000000000000001000100 .
+b00000 #d
+b00000000000000000000000000110100 #e
+b00000000000000000000000001000100 0
+b00000000000000000000000000111100 1
+b00000000000000000000000001000100 2
+b00000 #3
+b00000000000000000000000000000000 #i
+b00000000000000000000000001000000 3
+b00000000000000000000000000110100 #j
+b00000000000000000000000000111100 "<
+b00000 #k
+b00000000000000000000000001000000 "=
+b00000000000000000000000000000000 #4
+b00000000000000000000000001000100 4
+b00000 #n
+b00000000000000000000000000111100 8
+b00000000000000000000000000000000 #o
+b00000000000000000000000001000000 9
+b00000000000000000000000000111100 ;
+b00000000000000000000000001000000 <
+b00000 ?
+b00000000000000000000000000000000 @
+b00000000000000000000000000111000 "L
+b00000000000000000000000000111100 "M
+b00000000000000000000000000111100 #<
+b0000000000 .q
+b00000000000000000000000000111000 #E
+1.r
+b00000000000000000000000000111000 "[
+b00000000000000000000000000111100 R
+b00000000000000000000000000111100 "\
+b00000000000000000000000000111000 #M
+#160
+0.r
+#165
+b00000000000000000000000001000100 !
+b00000000000000000000000000111100 #Y
+b00000000000000000000000001000000 %
+b00000000000000000000000000111100 "L
+b00000000000000000000000001000000 "M
+b00000000000000000000000001000100 '
+b00000000000000000000000001000000 #<
+b00000000000000000000000001001000 (
+b00000000000000000000000001001000 *
+b00000000000000000000000000111100 #_
+b00000000000000000000000001000100 ,
+b00000000000000000000000001000100 -
+b00000000000000000000000001000000 "s
+b00000000000000000000000001001000 .
+b00000000000000000000000000111100 #E
+b00000000000000000000000000111000 #e
+1.r
+b00000000000000000000000001001000 0
+b00000000000000000000000001000000 1
+b00000000000000000000000001001000 2
+b00000000000000000000000001000100 3
+b00000000000000000000000000111000 #j
+b00000000000000000000000000111100 "[
+b00000000000000000000000001000000 "<
+b00000000000000000000000001000000 "\
+b00000000000000000000000001000000 R
+b00000000000000000000000001000100 "=
+b00000000000000000000000000111100 #M
+b00000000000000000000000001001000 4
+b00000000000000000000000001000000 8
+b00000000000000000000000001000100 9
+b00000000000000000000000001000000 ;
+b00000000000000000000000001000100 <
+b00000000000000000000000000000000 !
+b00000000000000000000000000000000 "
+0#
+0$
+b00000000000000000000000000000000 %
+b00000000000000000000000000000000 &
+b00000000000000000000000000000000 '
+b00000000000000000000000000000000 (
+b00000000000000000000000000000000 )
+b00000000000000000000000000000000 *
+0+
+b00000000000000000000000000000000 ,
+b00000000000000000000000000000000 -
+b00000000000000000000000000000000 .
+0/
+b00000000000000000000000000000000 0
+b00000000000000000000000000000000 1
+b00000000000000000000000000000000 2
+b00000000000000000000000000000000 3
+b00000000000000000000000000000000 4
+b00000000000000000000000000000000 5
+06
+07
+b00000000000000000000000000000000 8
+b00000000000000000000000000000000 9
+b00000000000000000000000000010011 :
+b00000000000000000000000000000000 ;
+b00000000000000000000000000000000 <
+b00000000000000000000000000000000 =
+0>
+b00000 ?
+b00000000000000000000000000000000 @
+0A
+b00000 B
+b00000000000000000000000000000000 C
+b00000000000000000000000000000000 D
+b00000000000000000000000000000000 E
+b00000 F
+b00000 G
+b00000 H
+b0000 I
+0J
+b00 K
+0L
+0M
+0N
+b00 O
+0P
+0Q
+b00000000000000000000000000000000 R
+b00000000000000000000000000000000 S
+b0000000 T
+b00000 U
+b00000 V
+b00000 W
+b00000 X
+b00000 Y
+0Z
+b00000 [
+b00000000000000000000000000000000 \
+b00000000000000000000000000000000 ]
+b00000000000000000000000000000000 ^
+b00000000000000000000000000000000 _
+b00000000000000000000000000000000 `
+b00000000000000000000000000000000 a
+b00000000000000000000000000000000 b
+b00000000000000000000000000000000 c
+b00000000000000000000000000000000 d
+b00000000000000000000000000000000 e
+b00000000000000000000000000000000 f
+b00000000000000000000000000000000 g
+b00000000000000000000000000000000 h
+b00000000000000000000000000000000 i
+b00000000000000000000000000000000 j
+b00000000000000000000000000000000 k
+b00000000000000000000000000000000 l
+b00000000000000000000000000000000 m
+b00000000000000000000000000000000 n
+b00000000000000000000000000000000 o
+b00000000000000000000000000000000 p
+b00000000000000000000000000000000 q
+b00000000000000000000000000000000 r
+b00000000000000000000000000000000 s
+b00000000000000000000000000000000 t
+b00000000000000000000000000000000 u
+b00000000000000000000000000000000 v
+b00000000000000000000000000000000 w
+b00000000000000000000000000000000 x
+b00000000000000000000000000000000 y
+b00000000000000000000000000000000 z
+b00000000000000000000000000000000 {
+b00000000000000000000000000000000 |
+b00000000000000000000000000000000 }
+b00000000000000000000000000000000 ~
+b00000000000000000000000000000000 "!
+b0000000 ""
+b00000000000000000000000000000000 "#
+b00000000000000000000000000000000 "$
+b00000000000000000000000000000000 "%
+b00000000000000000000000000000000 "&
+b00000000000000000000000000000000 "'
+b00000000000000000000000000000000 "(
+b0000000 ")
+0"*
+b00 "+
+0",
+0"-
+0".
+b00 "/
+0"0
+b00000 "1
+b00000 "2
+b00000 "3
+b0000000 "4
+b000 "5
+b00000000000000000000000000000000 "6
+b00000000000000000000000000000000 "7
+0"8
+0"9
+b00000000000000000000000000000000 ":
+b00000000000000000000000000000000 ";
+b00000000000000000000000000000000 "<
+b00000000000000000000000000000000 "=
+b00000000000000000000000000000000 ">
+b00000000000000000000000000000000 "?
+b00000000000000000000000000000000 "@
+b00000 "A
+b0000 "B
+b00000 "C
+b00000 "D
+0"E
+b00 "F
+0"G
+0"H
+0"I
+b00 "J
+0"K
+b00000000000000000000000000000000 "L
+b00000000000000000000000000000000 "M
+b00000000000000000000000000000000 "N
+b00000000000000000000000000000000 "O
+b00000000000000000000000000000000 "P
+b00000 "Q
+b0000 "R
+b00000 "S
+b00000 "T
+0"U
+b00 "V
+0"W
+0"X
+0"Y
+b00 "Z
+b00000000000000000000000000000000 "[
+b00000000000000000000000000000000 "\
+b00000000000000000000000000000000 "]
+b00000000000000000000000000000000 "^
+b00000000000000000000000000000000 "_
+b00000 "`
+b00000 "a
+b00000 "b
+b0000 "c
+0"d
+b00 "e
+0"f
+0"g
+0"h
+0"i
+b00000000000000000000000000000000 "j
+b00000000000000000000000000000000 "k
+b00000 "l
+0"m
+b00000 "n
+0"o
+b00000000000000000000000000000000 "p
+b00000000000000000000000000000000 "q
+b00000 "r
+b00000000000000000000000000000000 "s
+0"t
+0"u
+0"v
+0"w
+b0000 "x
+b00000000000000000000000000000000 "y
+b00000000000000000000000000000000 "z
+b00000000000000000000000000000000 "{
+0"|
+b00000000000000000000000000000000 "}
+b00000000000000000000000000000000 "~
+b00000 #!
+b00 #"
+b0000 ##
+b0000 #$
+b000 #%
+0#&
+0#'
+b00000000000000000000000000000000 #(
+b00000000000000000000000000000000 #)
+b00000000000000000000000000000000 #*
+b00000 #+
+b00000 #,
+b00000000000000000000000000000000 #-
+b00000000000000000000000000000000 #.
+0#/
+b00000 #0
+b00000000000000000000000000000000 #1
+0#2
+b00000 #3
+b00000000000000000000000000000000 #4
+b00000000000000000000000000000000 #5
+b00000000000000000000000000000000 #6
+b00000000000000000000000000000000 #7
+b00000000000000000000000000000000 #8
+b00000000000000000000000000000000 #9
+b00000000000000000000000000000000 #:
+b00000 #;
+b00000000000000000000000000000000 #<
+0#=
+0#>
+0#?
+b00 #@
+0#A
+b00000000000000000000000000000000 #B
+b00000000000000000000000000000000 #C
+b00000 #D
+b00000000000000000000000000000000 #E
+0#F
+0#G
+0#H
+b00 #I
+b00000000000000000000000000000000 #J
+b00000000000000000000000000000000 #K
+b00000 #L
+b00000000000000000000000000000000 #M
+0#N
+0#O
+0#P
+b00 #Q
+b00000000000000000000000000000000 #R
+b00000000000000000000000000000000 #S
+0#T
+b00000000000000000000000000000000 #U
+b00000000000000000000000000000000 #V
+b00000000000000000000000000000000 #W
+b00000 #X
+b00000000000000000000000000000000 #Y
+0#Z
+b00 #[
+b00000000000000000000000000000000 #\
+b00000000000000000000000000000000 #]
+b00000 #^
+b00000000000000000000000000000000 #_
+0#`
+0#a
+b00000000000000000000000000000000 #b
+b00000000000000000000000000000000 #c
+b00000 #d
+b00000000000000000000000000000000 #e
+0#f
+0#g
+b00000000000000000000000000000000 #h
+b00000000000000000000000000000000 #i
+b00000000000000000000000000000000 #j
+b00000 #k
+0#l
+b00 #m
+b00000 #n
+b00000000000000000000000000000000 #o
+0#p
+b00000000000000000000000000000000 #q
+b00000000000000000000000000000000 #r
+0#s
+b00000000000000000000000000000000 #t
+b0000000000 #u
+b00000000000000000000000000000000 #v
+b0000000000 #w
+b00000000000000000000000000000000 #x
+0#y
+b00000000000000000000000000000000 #z
+b00000000000000000000000000000000 #{
+b00000000000000000000000000000000 #|
+b00000000000000000000000000000000 #}
+b00000000000000000000000000000000 #~
+b00000000000000000000000000000000 $!
+b00000000000000000000000000000000 $"
+b00000000000000000000000000000000 $#
+b00000000000000000000000000000000 $$
+b00000000000000000000000000000000 $%
+b00000000000000000000000000000000 $&
+b00000000000000000000000000000000 $'
+b00000000000000000000000000000000 $(
+b00000000000000000000000000000000 $)
+b00000000000000000000000000000000 $*
+b00000000000000000000000000000000 $+
+b00000000000000000000000000000000 $,
+b00000000000000000000000000000000 $-
+b00000000000000000000000000000000 $.
+b00000000000000000000000000000000 $/
+b00000000000000000000000000000000 $0
+b00000000000000000000000000000000 $1
+b00000000000000000000000000000000 $2
+b00000000000000000000000000000000 $3
+b00000000000000000000000000000000 $4
+b00000000000000000000000000000000 $5
+b00000000000000000000000000000000 $6
+b00000000000000000000000000000000 $7
+b00000000000000000000000000000000 $8
+b00000000000000000000000000000000 $9
+b00000000000000000000000000000000 $:
+b00000000000000000000000000000000 $;
+b00000000000000000000000000000000 $<
+b00000000000000000000000000000000 $=
+b00000000000000000000000000000000 $>
+b00000000000000000000000000000000 $?
+b00000000000000000000000000000000 $@
+b00000000000000000000000000000000 $A
+b00000000000000000000000000000000 $B
+b00000000000000000000000000000000 $C
+b00000000000000000000000000000000 $D
+b00000000000000000000000000000000 $E
+b00000000000000000000000000000000 $F
+b00000000000000000000000000000000 $G
+b00000000000000000000000000000000 $H
+b00000000000000000000000000000000 $I
+b00000000000000000000000000000000 $J
+b00000000000000000000000000000000 $K
+b00000000000000000000000000000000 $L
+b00000000000000000000000000000000 $M
+b00000000000000000000000000000000 $N
+b00000000000000000000000000000000 $O
+b00000000000000000000000000000000 $P
+b00000000000000000000000000000000 $Q
+b00000000000000000000000000000000 $R
+b00000000000000000000000000000000 $S
+b00000000000000000000000000000000 $T
+b00000000000000000000000000000000 $U
+b00000000000000000000000000000000 $V
+b00000000000000000000000000000000 $W
+b00000000000000000000000000000000 $X
+b00000000000000000000000000000000 $Y
+b00000000000000000000000000000000 $Z
+b00000000000000000000000000000000 $[
+b00000000000000000000000000000000 $\
+b00000000000000000000000000000000 $]
+b00000000000000000000000000000000 $^
+b00000000000000000000000000000000 $_
+b00000000000000000000000000000000 $`
+b00000000000000000000000000000000 $a
+b00000000000000000000000000000000 $b
+b00000000000000000000000000000000 $c
+b00000000000000000000000000000000 $d
+b00000000000000000000000000000000 $e
+b00000000000000000000000000000000 $f
+b00000000000000000000000000000000 $g
+b00000000000000000000000000000000 $h
+b00000000000000000000000000000000 $i
+b00000000000000000000000000000000 $j
+b00000000000000000000000000000000 $k
+b00000000000000000000000000000000 $l
+b00000000000000000000000000000000 $m
+b00000000000000000000000000000000 $n
+b00000000000000000000000000000000 $o
+b00000000000000000000000000000000 $p
+b00000000000000000000000000000000 $q
+b00000000000000000000000000000000 $r
+b00000000000000000000000000000000 $s
+b00000000000000000000000000000000 $t
+b00000000000000000000000000000000 $u
+b00000000000000000000000000000000 $v
+b00000000000000000000000000000000 $w
+b00000000000000000000000000000000 $x
+b00000000000000000000000000000000 $y
+b00000000000000000000000000000000 $z
+b00000000000000000000000000000000 ${
+b00000000000000000000000000000000 $|
+b00000000000000000000000000000000 $}
+b00000000000000000000000000000000 $~
+b00000000000000000000000000000000 %!
+b00000000000000000000000000000000 %"
+b00000000000000000000000000000000 %#
+b00000000000000000000000000000000 %$
+b00000000000000000000000000000000 %%
+b00000000000000000000000000000000 %&
+b00000000000000000000000000000000 %'
+b00000000000000000000000000000000 %(
+b00000000000000000000000000000000 %)
+b00000000000000000000000000000000 %*
+b00000000000000000000000000000000 %+
+b00000000000000000000000000000000 %,
+b00000000000000000000000000000000 %-
+b00000000000000000000000000000000 %.
+b00000000000000000000000000000000 %/
+b00000000000000000000000000000000 %0
+b00000000000000000000000000000000 %1
+b00000000000000000000000000000000 %2
+b00000000000000000000000000000000 %3
+b00000000000000000000000000000000 %4
+b00000000000000000000000000000000 %5
+b00000000000000000000000000000000 %6
+b00000000000000000000000000000000 %7
+b00000000000000000000000000000000 %8
+b00000000000000000000000000000000 %9
+b00000000000000000000000000000000 %:
+b00000000000000000000000000000000 %;
+b00000000000000000000000000000000 %<
+b00000000000000000000000000000000 %=
+b00000000000000000000000000000000 %>
+b00000000000000000000000000000000 %?
+b00000000000000000000000000000000 %@
+b00000000000000000000000000000000 %A
+b00000000000000000000000000000000 %B
+b00000000000000000000000000000000 %C
+b00000000000000000000000000000000 %D
+b00000000000000000000000000000000 %E
+b00000000000000000000000000000000 %F
+b00000000000000000000000000000000 %G
+b00000000000000000000000000000000 %H
+b00000000000000000000000000000000 %I
+b00000000000000000000000000000000 %J
+b00000000000000000000000000000000 %K
+b00000000000000000000000000000000 %L
+b00000000000000000000000000000000 %M
+b00000000000000000000000000000000 %N
+b00000000000000000000000000000000 %O
+b00000000000000000000000000000000 %P
+b00000000000000000000000000000000 %Q
+b00000000000000000000000000000000 %R
+b00000000000000000000000000000000 %S
+b00000000000000000000000000000000 %T
+b00000000000000000000000000000000 %U
+b00000000000000000000000000000000 %V
+b00000000000000000000000000000000 %W
+b00000000000000000000000000000000 %X
+b00000000000000000000000000000000 %Y
+b00000000000000000000000000000000 %Z
+b00000000000000000000000000000000 %[
+b00000000000000000000000000000000 %\
+b00000000000000000000000000000000 %]
+b00000000000000000000000000000000 %^
+b00000000000000000000000000000000 %_
+b00000000000000000000000000000000 %`
+b00000000000000000000000000000000 %a
+b00000000000000000000000000000000 %b
+b00000000000000000000000000000000 %c
+b00000000000000000000000000000000 %d
+b00000000000000000000000000000000 %e
+b00000000000000000000000000000000 %f
+b00000000000000000000000000000000 %g
+b00000000000000000000000000000000 %h
+b00000000000000000000000000000000 %i
+b00000000000000000000000000000000 %j
+b00000000000000000000000000000000 %k
+b00000000000000000000000000000000 %l
+b00000000000000000000000000000000 %m
+b00000000000000000000000000000000 %n
+b00000000000000000000000000000000 %o
+b00000000000000000000000000000000 %p
+b00000000000000000000000000000000 %q
+b00000000000000000000000000000000 %r
+b00000000000000000000000000000000 %s
+b00000000000000000000000000000000 %t
+b00000000000000000000000000000000 %u
+b00000000000000000000000000000000 %v
+b00000000000000000000000000000000 %w
+b00000000000000000000000000000000 %x
+b00000000000000000000000000000000 %y
+b00000000000000000000000000000000 %z
+b00000000000000000000000000000000 %{
+b00000000000000000000000000000000 %|
+b00000000000000000000000000000000 %}
+b00000000000000000000000000000000 %~
+b00000000000000000000000000000000 &!
+b00000000000000000000000000000000 &"
+b00000000000000000000000000000000 &#
+b00000000000000000000000000000000 &$
+b00000000000000000000000000000000 &%
+b00000000000000000000000000000000 &&
+b00000000000000000000000000000000 &'
+b00000000000000000000000000000000 &(
+b00000000000000000000000000000000 &)
+b00000000000000000000000000000000 &*
+b00000000000000000000000000000000 &+
+b00000000000000000000000000000000 &,
+b00000000000000000000000000000000 &-
+b00000000000000000000000000000000 &.
+b00000000000000000000000000000000 &/
+b00000000000000000000000000000000 &0
+b00000000000000000000000000000000 &1
+b00000000000000000000000000000000 &2
+b00000000000000000000000000000000 &3
+b00000000000000000000000000000000 &4
+b00000000000000000000000000000000 &5
+b00000000000000000000000000000000 &6
+b00000000000000000000000000000000 &7
+b00000000000000000000000000000000 &8
+b00000000000000000000000000000000 &9
+b00000000000000000000000000000000 &:
+b00000000000000000000000000000000 &;
+b00000000000000000000000000000000 &<
+b00000000000000000000000000000000 &=
+b00000000000000000000000000000000 &>
+b00000000000000000000000000000000 &?
+b00000000000000000000000000000000 &@
+b00000000000000000000000000000000 &A
+b00000000000000000000000000000000 &B
+b00000000000000000000000000000000 &C
+b00000000000000000000000000000000 &D
+b00000000000000000000000000000000 &E
+b00000000000000000000000000000000 &F
+b00000000000000000000000000000000 &G
+b00000000000000000000000000000000 &H
+b00000000000000000000000000000000 &I
+b00000000000000000000000000000000 &J
+b00000000000000000000000000000000 &K
+b00000000000000000000000000000000 &L
+b00000000000000000000000000000000 &M
+b00000000000000000000000000000000 &N
+b00000000000000000000000000000000 &O
+b00000000000000000000000000000000 &P
+b00000000000000000000000000000000 &Q
+b00000000000000000000000000000000 &R
+b00000000000000000000000000000000 &S
+b00000000000000000000000000000000 &T
+b00000000000000000000000000000000 &U
+b00000000000000000000000000000000 &V
+b00000000000000000000000000000000 &W
+b00000000000000000000000000000000 &X
+b00000000000000000000000000000000 &Y
+b00000000000000000000000000000000 &Z
+b00000000000000000000000000000000 &[
+b00000000000000000000000000000000 &\
+b00000000000000000000000000000000 &]
+b00000000000000000000000000000000 &^
+b00000000000000000000000000000000 &_
+b00000000000000000000000000000000 &`
+b00000000000000000000000000000000 &a
+b00000000000000000000000000000000 &b
+b00000000000000000000000000000000 &c
+b00000000000000000000000000000000 &d
+b00000000000000000000000000000000 &e
+b00000000000000000000000000000000 &f
+b00000000000000000000000000000000 &g
+b00000000000000000000000000000000 &h
+b00000000000000000000000000000000 &i
+b00000000000000000000000000000000 &j
+b00000000000000000000000000000000 &k
+b00000000000000000000000000000000 &l
+b00000000000000000000000000000000 &m
+b00000000000000000000000000000000 &n
+b00000000000000000000000000000000 &o
+b00000000000000000000000000000000 &p
+b00000000000000000000000000000000 &q
+b00000000000000000000000000000000 &r
+b00000000000000000000000000000000 &s
+b00000000000000000000000000000000 &t
+b00000000000000000000000000000000 &u
+b00000000000000000000000000000000 &v
+b00000000000000000000000000000000 &w
+b00000000000000000000000000000000 &x
+b00000000000000000000000000000000 &y
+b00000000000000000000000000000000 &z
+b00000000000000000000000000000000 &{
+b00000000000000000000000000000000 &|
+b00000000000000000000000000000000 &}
+b00000000000000000000000000000000 &~
+b00000000000000000000000000000000 '!
+b00000000000000000000000000000000 '"
+b00000000000000000000000000000000 '#
+b00000000000000000000000000000000 '$
+b00000000000000000000000000000000 '%
+b00000000000000000000000000000000 '&
+b00000000000000000000000000000000 ''
+b00000000000000000000000000000000 '(
+b00000000000000000000000000000000 ')
+b00000000000000000000000000000000 '*
+b00000000000000000000000000000000 '+
+b00000000000000000000000000000000 ',
+b00000000000000000000000000000000 '-
+b00000000000000000000000000000000 '.
+b00000000000000000000000000000000 '/
+b00000000000000000000000000000000 '0
+b00000000000000000000000000000000 '1
+b00000000000000000000000000000000 '2
+b00000000000000000000000000000000 '3
+b00000000000000000000000000000000 '4
+b00000000000000000000000000000000 '5
+b00000000000000000000000000000000 '6
+b00000000000000000000000000000000 '7
+b00000000000000000000000000000000 '8
+b00000000000000000000000000000000 '9
+b00000000000000000000000000000000 ':
+b00000000000000000000000000000000 ';
+b00000000000000000000000000000000 '<
+b00000000000000000000000000000000 '=
+b00000000000000000000000000000000 '>
+b00000000000000000000000000000000 '?
+b00000000000000000000000000000000 '@
+b00000000000000000000000000000000 'A
+b00000000000000000000000000000000 'B
+b00000000000000000000000000000000 'C
+b00000000000000000000000000000000 'D
+b00000000000000000000000000000000 'E
+b00000000000000000000000000000000 'F
+b00000000000000000000000000000000 'G
+b00000000000000000000000000000000 'H
+b00000000000000000000000000000000 'I
+b00000000000000000000000000000000 'J
+b00000000000000000000000000000000 'K
+b00000000000000000000000000000000 'L
+b00000000000000000000000000000000 'M
+b00000000000000000000000000000000 'N
+b00000000000000000000000000000000 'O
+b00000000000000000000000000000000 'P
+b00000000000000000000000000000000 'Q
+b00000000000000000000000000000000 'R
+b00000000000000000000000000000000 'S
+b00000000000000000000000000000000 'T
+b00000000000000000000000000000000 'U
+b00000000000000000000000000000000 'V
+b00000000000000000000000000000000 'W
+b00000000000000000000000000000000 'X
+b00000000000000000000000000000000 'Y
+b00000000000000000000000000000000 'Z
+b00000000000000000000000000000000 '[
+b00000000000000000000000000000000 '\
+b00000000000000000000000000000000 ']
+b00000000000000000000000000000000 '^
+b00000000000000000000000000000000 '_
+b00000000000000000000000000000000 '`
+b00000000000000000000000000000000 'a
+b00000000000000000000000000000000 'b
+b00000000000000000000000000000000 'c
+b00000000000000000000000000000000 'd
+b00000000000000000000000000000000 'e
+b00000000000000000000000000000000 'f
+b00000000000000000000000000000000 'g
+b00000000000000000000000000000000 'h
+b00000000000000000000000000000000 'i
+b00000000000000000000000000000000 'j
+b00000000000000000000000000000000 'k
+b00000000000000000000000000000000 'l
+b00000000000000000000000000000000 'm
+b00000000000000000000000000000000 'n
+b00000000000000000000000000000000 'o
+b00000000000000000000000000000000 'p
+b00000000000000000000000000000000 'q
+b00000000000000000000000000000000 'r
+b00000000000000000000000000000000 's
+b00000000000000000000000000000000 't
+b00000000000000000000000000000000 'u
+b00000000000000000000000000000000 'v
+b00000000000000000000000000000000 'w
+b00000000000000000000000000000000 'x
+b00000000000000000000000000000000 'y
+b00000000000000000000000000000000 'z
+b00000000000000000000000000000000 '{
+b00000000000000000000000000000000 '|
+b00000000000000000000000000000000 '}
+b00000000000000000000000000000000 '~
+b00000000000000000000000000000000 (!
+b00000000000000000000000000000000 ("
+b00000000000000000000000000000000 (#
+b00000000000000000000000000000000 ($
+b00000000000000000000000000000000 (%
+b00000000000000000000000000000000 (&
+b00000000000000000000000000000000 ('
+b00000000000000000000000000000000 ((
+b00000000000000000000000000000000 ()
+b00000000000000000000000000000000 (*
+b00000000000000000000000000000000 (+
+b00000000000000000000000000000000 (,
+b00000000000000000000000000000000 (-
+b00000000000000000000000000000000 (.
+b00000000000000000000000000000000 (/
+b00000000000000000000000000000000 (0
+b00000000000000000000000000000000 (1
+b00000000000000000000000000000000 (2
+b00000000000000000000000000000000 (3
+b00000000000000000000000000000000 (4
+b00000000000000000000000000000000 (5
+b00000000000000000000000000000000 (6
+b00000000000000000000000000000000 (7
+b00000000000000000000000000000000 (8
+b00000000000000000000000000000000 (9
+b00000000000000000000000000000000 (:
+b00000000000000000000000000000000 (;
+b00000000000000000000000000000000 (<
+b00000000000000000000000000000000 (=
+b00000000000000000000000000000000 (>
+b00000000000000000000000000000000 (?
+b00000000000000000000000000000000 (@
+b00000000000000000000000000000000 (A
+b00000000000000000000000000000000 (B
+b00000000000000000000000000000000 (C
+b00000000000000000000000000000000 (D
+b00000000000000000000000000000000 (E
+b00000000000000000000000000000000 (F
+b00000000000000000000000000000000 (G
+b00000000000000000000000000000000 (H
+b00000000000000000000000000000000 (I
+b00000000000000000000000000000000 (J
+b00000000000000000000000000000000 (K
+b00000000000000000000000000000000 (L
+b00000000000000000000000000000000 (M
+b00000000000000000000000000000000 (N
+b00000000000000000000000000000000 (O
+b00000000000000000000000000000000 (P
+b00000000000000000000000000000000 (Q
+b00000000000000000000000000000000 (R
+b00000000000000000000000000000000 (S
+b00000000000000000000000000000000 (T
+b00000000000000000000000000000000 (U
+b00000000000000000000000000000000 (V
+b00000000000000000000000000000000 (W
+b00000000000000000000000000000000 (X
+b00000000000000000000000000000000 (Y
+b00000000000000000000000000000000 (Z
+b00000000000000000000000000000000 ([
+b00000000000000000000000000000000 (\
+b00000000000000000000000000000000 (]
+b00000000000000000000000000000000 (^
+b00000000000000000000000000000000 (_
+b00000000000000000000000000000000 (`
+b00000000000000000000000000000000 (a
+b00000000000000000000000000000000 (b
+b00000000000000000000000000000000 (c
+b00000000000000000000000000000000 (d
+b00000000000000000000000000000000 (e
+b00000000000000000000000000000000 (f
+b00000000000000000000000000000000 (g
+b00000000000000000000000000000000 (h
+b00000000000000000000000000000000 (i
+b00000000000000000000000000000000 (j
+b00000000000000000000000000000000 (k
+b00000000000000000000000000000000 (l
+b00000000000000000000000000000000 (m
+b00000000000000000000000000000000 (n
+b00000000000000000000000000000000 (o
+b00000000000000000000000000000000 (p
+b00000000000000000000000000000000 (q
+b00000000000000000000000000000000 (r
+b00000000000000000000000000000000 (s
+b00000000000000000000000000000000 (t
+b00000000000000000000000000000000 (u
+b00000000000000000000000000000000 (v
+b00000000000000000000000000000000 (w
+b00000000000000000000000000000000 (x
+b00000000000000000000000000000000 (y
+b00000000000000000000000000000000 (z
+b00000000000000000000000000000000 ({
+b00000000000000000000000000000000 (|
+b00000000000000000000000000000000 (}
+b00000000000000000000000000000000 (~
+b00000000000000000000000000000000 )!
+b00000000000000000000000000000000 )"
+b00000000000000000000000000000000 )#
+b00000000000000000000000000000000 )$
+b00000000000000000000000000000000 )%
+b00000000000000000000000000000000 )&
+b00000000000000000000000000000000 )'
+b00000000000000000000000000000000 )(
+b00000000000000000000000000000000 ))
+b00000000000000000000000000000000 )*
+b00000000000000000000000000000000 )+
+b00000000000000000000000000000000 ),
+b00000000000000000000000000000000 )-
+b00000000000000000000000000000000 ).
+b00000000000000000000000000000000 )/
+b00000000000000000000000000000000 )0
+b00000000000000000000000000000000 )1
+b00000000000000000000000000000000 )2
+b00000000000000000000000000000000 )3
+b00000000000000000000000000000000 )4
+b00000000000000000000000000000000 )5
+b00000000000000000000000000000000 )6
+b00000000000000000000000000000000 )7
+b00000000000000000000000000000000 )8
+b00000000000000000000000000000000 )9
+b00000000000000000000000000000000 ):
+b00000000000000000000000000000000 );
+b00000000000000000000000000000000 )<
+b00000000000000000000000000000000 )=
+b00000000000000000000000000000000 )>
+b00000000000000000000000000000000 )?
+b00000000000000000000000000000000 )@
+b00000000000000000000000000000000 )A
+b00000000000000000000000000000000 )B
+b00000000000000000000000000000000 )C
+b00000000000000000000000000000000 )D
+b00000000000000000000000000000000 )E
+b00000000000000000000000000000000 )F
+b00000000000000000000000000000000 )G
+b00000000000000000000000000000000 )H
+b00000000000000000000000000000000 )I
+b00000000000000000000000000000000 )J
+b00000000000000000000000000000000 )K
+b00000000000000000000000000000000 )L
+b00000000000000000000000000000000 )M
+b00000000000000000000000000000000 )N
+b00000000000000000000000000000000 )O
+b00000000000000000000000000000000 )P
+b00000000000000000000000000000000 )Q
+b00000000000000000000000000000000 )R
+b00000000000000000000000000000000 )S
+b00000000000000000000000000000000 )T
+b00000000000000000000000000000000 )U
+b00000000000000000000000000000000 )V
+b00000000000000000000000000000000 )W
+b00000000000000000000000000000000 )X
+b00000000000000000000000000000000 )Y
+b00000000000000000000000000000000 )Z
+b00000000000000000000000000000000 )[
+b00000000000000000000000000000000 )\
+b00000000000000000000000000000000 )]
+b00000000000000000000000000000000 )^
+b00000000000000000000000000000000 )_
+b00000000000000000000000000000000 )`
+b00000000000000000000000000000000 )a
+b00000000000000000000000000000000 )b
+b00000000000000000000000000000000 )c
+b00000000000000000000000000000000 )d
+b00000000000000000000000000000000 )e
+b00000000000000000000000000000000 )f
+b00000000000000000000000000000000 )g
+b00000000000000000000000000000000 )h
+b00000000000000000000000000000000 )i
+b00000000000000000000000000000000 )j
+b00000000000000000000000000000000 )k
+b00000000000000000000000000000000 )l
+b00000000000000000000000000000000 )m
+b00000000000000000000000000000000 )n
+b00000000000000000000000000000000 )o
+b00000000000000000000000000000000 )p
+b00000000000000000000000000000000 )q
+b00000000000000000000000000000000 )r
+b00000000000000000000000000000000 )s
+b00000000000000000000000000000000 )t
+b00000000000000000000000000000000 )u
+b00000000000000000000000000000000 )v
+b00000000000000000000000000000000 )w
+b00000000000000000000000000000000 )x
+b00000000000000000000000000000000 )y
+b00000000000000000000000000000000 )z
+b00000000000000000000000000000000 ){
+b00000000000000000000000000000000 )|
+b00000000000000000000000000000000 )}
+b00000000000000000000000000000000 )~
+b00000000000000000000000000000000 *!
+b00000000000000000000000000000000 *"
+b00000000000000000000000000000000 *#
+b00000000000000000000000000000000 *$
+b00000000000000000000000000000000 *%
+b00000000000000000000000000000000 *&
+b00000000000000000000000000000000 *'
+b00000000000000000000000000000000 *(
+b00000000000000000000000000000000 *)
+b00000000000000000000000000000000 **
+b00000000000000000000000000000000 *+
+b00000000000000000000000000000000 *,
+b00000000000000000000000000000000 *-
+b00000000000000000000000000000000 *.
+b00000000000000000000000000000000 */
+b00000000000000000000000000000000 *0
+b00000000000000000000000000000000 *1
+b00000000000000000000000000000000 *2
+b00000000000000000000000000000000 *3
+b00000000000000000000000000000000 *4
+b00000000000000000000000000000000 *5
+b00000000000000000000000000000000 *6
+b00000000000000000000000000000000 *7
+b00000000000000000000000000000000 *8
+b00000000000000000000000000000000 *9
+b00000000000000000000000000000000 *:
+b00000000000000000000000000000000 *;
+b00000000000000000000000000000000 *<
+b00000000000000000000000000000000 *=
+b00000000000000000000000000000000 *>
+b00000000000000000000000000000000 *?
+b00000000000000000000000000000000 *@
+b00000000000000000000000000000000 *A
+b00000000000000000000000000000000 *B
+b00000000000000000000000000000000 *C
+b00000000000000000000000000000000 *D
+b00000000000000000000000000000000 *E
+b00000000000000000000000000000000 *F
+b00000000000000000000000000000000 *G
+b00000000000000000000000000000000 *H
+b00000000000000000000000000000000 *I
+b00000000000000000000000000000000 *J
+b00000000000000000000000000000000 *K
+b00000000000000000000000000000000 *L
+b00000000000000000000000000000000 *M
+b00000000000000000000000000000000 *N
+b00000000000000000000000000000000 *O
+b00000000000000000000000000000000 *P
+b00000000000000000000000000000000 *Q
+b00000000000000000000000000000000 *R
+b00000000000000000000000000000000 *S
+b00000000000000000000000000000000 *T
+b00000000000000000000000000000000 *U
+b00000000000000000000000000000000 *V
+b00000000000000000000000000000000 *W
+b00000000000000000000000000000000 *X
+b00000000000000000000000000000000 *Y
+b00000000000000000000000000000000 *Z
+b00000000000000000000000000000000 *[
+b00000000000000000000000000000000 *\
+b00000000000000000000000000000000 *]
+b00000000000000000000000000000000 *^
+b00000000000000000000000000000000 *_
+b00000000000000000000000000000000 *`
+b00000000000000000000000000000000 *a
+b00000000000000000000000000000000 *b
+b00000000000000000000000000000000 *c
+b00000000000000000000000000000000 *d
+b00000000000000000000000000000000 *e
+b00000000000000000000000000000000 *f
+b00000000000000000000000000000000 *g
+b00000000000000000000000000000000 *h
+b00000000000000000000000000000000 *i
+b00000000000000000000000000000000 *j
+b00000000000000000000000000000000 *k
+b00000000000000000000000000000000 *l
+b00000000000000000000000000000000 *m
+b00000000000000000000000000000000 *n
+b00000000000000000000000000000000 *o
+b00000000000000000000000000000000 *p
+b00000000000000000000000000000000 *q
+b00000000000000000000000000000000 *r
+b00000000000000000000000000000000 *s
+b00000000000000000000000000000000 *t
+b00000000000000000000000000000000 *u
+b00000000000000000000000000000000 *v
+b00000000000000000000000000000000 *w
+b00000000000000000000000000000000 *x
+b00000000000000000000000000000000 *y
+b00000000000000000000000000000000 *z
+b00000000000000000000000000000000 *{
+b00000000000000000000000000000000 *|
+b00000000000000000000000000000000 *}
+b00000000000000000000000000000000 *~
+b00000000000000000000000000000000 +!
+b00000000000000000000000000000000 +"
+b00000000000000000000000000000000 +#
+b00000000000000000000000000000000 +$
+b00000000000000000000000000000000 +%
+b00000000000000000000000000000000 +&
+b00000000000000000000000000000000 +'
+b00000000000000000000000000000000 +(
+b00000000000000000000000000000000 +)
+b00000000000000000000000000000000 +*
+b00000000000000000000000000000000 ++
+b00000000000000000000000000000000 +,
+b00000000000000000000000000000000 +-
+b00000000000000000000000000000000 +.
+b00000000000000000000000000000000 +/
+b00000000000000000000000000000000 +0
+b00000000000000000000000000000000 +1
+b00000000000000000000000000000000 +2
+b00000000000000000000000000000000 +3
+b00000000000000000000000000000000 +4
+b00000000000000000000000000000000 +5
+b00000000000000000000000000000000 +6
+b00000000000000000000000000000000 +7
+b00000000000000000000000000000000 +8
+b00000000000000000000000000000000 +9
+b00000000000000000000000000000000 +:
+b00000000000000000000000000000000 +;
+b00000000000000000000000000000000 +<
+b00000000000000000000000000000000 +=
+b00000000000000000000000000000000 +>
+b00000000000000000000000000000000 +?
+b00000000000000000000000000000000 +@
+b00000000000000000000000000000000 +A
+b00000000000000000000000000000000 +B
+b00000000000000000000000000000000 +C
+b00000000000000000000000000000000 +D
+b00000000000000000000000000000000 +E
+b00000000000000000000000000000000 +F
+b00000000000000000000000000000000 +G
+b00000000000000000000000000000000 +H
+b00000000000000000000000000000000 +I
+b00000000000000000000000000000000 +J
+b00000000000000000000000000000000 +K
+b00000000000000000000000000000000 +L
+b00000000000000000000000000000000 +M
+b00000000000000000000000000000000 +N
+b00000000000000000000000000000000 +O
+b00000000000000000000000000000000 +P
+b00000000000000000000000000000000 +Q
+b00000000000000000000000000000000 +R
+b00000000000000000000000000000000 +S
+b00000000000000000000000000000000 +T
+b00000000000000000000000000000000 +U
+b00000000000000000000000000000000 +V
+b00000000000000000000000000000000 +W
+b00000000000000000000000000000000 +X
+b00000000000000000000000000000000 +Y
+b00000000000000000000000000000000 +Z
+b00000000000000000000000000000000 +[
+b00000000000000000000000000000000 +\
+b00000000000000000000000000000000 +]
+b00000000000000000000000000000000 +^
+b00000000000000000000000000000000 +_
+b00000000000000000000000000000000 +`
+b00000000000000000000000000000000 +a
+b00000000000000000000000000000000 +b
+b00000000000000000000000000000000 +c
+b00000000000000000000000000000000 +d
+b00000000000000000000000000000000 +e
+b00000000000000000000000000000000 +f
+b00000000000000000000000000000000 +g
+b00000000000000000000000000000000 +h
+b00000000000000000000000000000000 +i
+b00000000000000000000000000000000 +j
+b00000000000000000000000000000000 +k
+b00000000000000000000000000000000 +l
+b00000000000000000000000000000000 +m
+b00000000000000000000000000000000 +n
+b00000000000000000000000000000000 +o
+b00000000000000000000000000000000 +p
+b00000000000000000000000000000000 +q
+b00000000000000000000000000000000 +r
+b00000000000000000000000000000000 +s
+b00000000000000000000000000000000 +t
+b00000000000000000000000000000000 +u
+b00000000000000000000000000000000 +v
+b00000000000000000000000000000000 +w
+b00000000000000000000000000000000 +x
+b00000000000000000000000000000000 +y
+b00000000000000000000000000000000 +z
+b00000000000000000000000000000000 +{
+b00000000000000000000000000000000 +|
+b00000000000000000000000000000000 +}
+b00000000000000000000000000000000 +~
+b00000000000000000000000000000000 ,!
+b00000000000000000000000000000000 ,"
+b00000000000000000000000000000000 ,#
+b00000000000000000000000000000000 ,$
+b00000000000000000000000000000000 ,%
+b00000000000000000000000000000000 ,&
+b00000000000000000000000000000000 ,'
+b00000000000000000000000000000000 ,(
+b00000000000000000000000000000000 ,)
+b00000000000000000000000000000000 ,*
+b00000000000000000000000000000000 ,+
+b00000000000000000000000000000000 ,,
+b00000000000000000000000000000000 ,-
+b00000000000000000000000000000000 ,.
+b00000000000000000000000000000000 ,/
+b00000000000000000000000000000000 ,0
+b00000000000000000000000000000000 ,1
+b00000000000000000000000000000000 ,2
+b00000000000000000000000000000000 ,3
+b00000000000000000000000000000000 ,4
+b00000000000000000000000000000000 ,5
+b00000000000000000000000000000000 ,6
+b00000000000000000000000000000000 ,7
+b00000000000000000000000000000000 ,8
+b00000000000000000000000000000000 ,9
+b00000000000000000000000000000000 ,:
+b00000000000000000000000000000000 ,;
+b00000000000000000000000000000000 ,<
+b00000000000000000000000000000000 ,=
+b00000000000000000000000000000000 ,>
+b00000000000000000000000000000000 ,?
+b00000000000000000000000000000000 ,@
+b00000000000000000000000000000000 ,A
+b00000000000000000000000000000000 ,B
+b00000000000000000000000000000000 ,C
+b00000000000000000000000000000000 ,D
+b00000000000000000000000000000000 ,E
+b00000000000000000000000000000000 ,F
+b00000000000000000000000000000000 ,G
+b00000000000000000000000000000000 ,H
+b00000000000000000000000000000000 ,I
+b00000000000000000000000000000000 ,J
+b00000000000000000000000000000000 ,K
+b00000000000000000000000000000000 ,L
+b00000000000000000000000000000000 ,M
+b00000000000000000000000000000000 ,N
+b00000000000000000000000000000000 ,O
+b00000000000000000000000000000000 ,P
+b00000000000000000000000000000000 ,Q
+b00000000000000000000000000000000 ,R
+b00000000000000000000000000000000 ,S
+b00000000000000000000000000000000 ,T
+b00000000000000000000000000000000 ,U
+b00000000000000000000000000000000 ,V
+b00000000000000000000000000000000 ,W
+b00000000000000000000000000000000 ,X
+b00000000000000000000000000000000 ,Y
+b00000000000000000000000000000000 ,Z
+b00000000000000000000000000000000 ,[
+b00000000000000000000000000000000 ,\
+b00000000000000000000000000000000 ,]
+b00000000000000000000000000000000 ,^
+b00000000000000000000000000000000 ,_
+b00000000000000000000000000000000 ,`
+b00000000000000000000000000000000 ,a
+b00000000000000000000000000000000 ,b
+b00000000000000000000000000000000 ,c
+b00000000000000000000000000000000 ,d
+b00000000000000000000000000000000 ,e
+b00000000000000000000000000000000 ,f
+b00000000000000000000000000000000 ,g
+b00000000000000000000000000000000 ,h
+b00000000000000000000000000000000 ,i
+b00000000000000000000000000000000 ,j
+b00000000000000000000000000000000 ,k
+b00000000000000000000000000000000 ,l
+b00000000000000000000000000000000 ,m
+b00000000000000000000000000000000 ,n
+b00000000000000000000000000000000 ,o
+b00000000000000000000000000000000 ,p
+b00000000000000000000000000000000 ,q
+b00000000000000000000000000000000 ,r
+b00000000000000000000000000000000 ,s
+b00000000000000000000000000000000 ,t
+b00000000000000000000000000000000 ,u
+b00000000000000000000000000000000 ,v
+b00000000000000000000000000000000 ,w
+b00000000000000000000000000000000 ,x
+b00000000000000000000000000000000 ,y
+b00000000000000000000000000000000 ,z
+b00000000000000000000000000000000 ,{
+b00000000000000000000000000000000 ,|
+b00000000000000000000000000000000 ,}
+b00000000000000000000000000000000 ,~
+b00000000000000000000000000000000 -!
+b00000000000000000000000000000000 -"
+b00000000000000000000000000000000 -#
+b00000000000000000000000000000000 -$
+b00000000000000000000000000000000 -%
+b00000000000000000000000000000000 -&
+b00000000000000000000000000000000 -'
+b00000000000000000000000000000000 -(
+b00000000000000000000000000000000 -)
+b00000000000000000000000000000000 -*
+b00000000000000000000000000000000 -+
+b00000000000000000000000000000000 -,
+b00000000000000000000000000000000 --
+b00000000000000000000000000000000 -.
+b00000000000000000000000000000000 -/
+b00000000000000000000000000000000 -0
+b00000000000000000000000000000000 -1
+b00000000000000000000000000000000 -2
+b00000000000000000000000000000000 -3
+b00000000000000000000000000000000 -4
+b00000000000000000000000000000000 -5
+b00000000000000000000000000000000 -6
+b00000000000000000000000000000000 -7
+b00000000000000000000000000000000 -8
+b00000000000000000000000000000000 -9
+b00000000000000000000000000000000 -:
+b00000000000000000000000000000000 -;
+b00000000000000000000000000000000 -<
+b00000000000000000000000000000000 -=
+b00000000000000000000000000000000 ->
+b00000000000000000000000000000000 -?
+b00000000000000000000000000000000 -@
+b00000000000000000000000000000000 -A
+b00000000000000000000000000000000 -B
+b00000000000000000000000000000000 -C
+b00000000000000000000000000000000 -D
+b00000000000000000000000000000000 -E
+b00000000000000000000000000000000 -F
+b00000000000000000000000000000000 -G
+b00000000000000000000000000000000 -H
+b00000000000000000000000000000000 -I
+b00000000000000000000000000000000 -J
+b00000000000000000000000000000000 -K
+b00000000000000000000000000000000 -L
+b00000000000000000000000000000000 -M
+b00000000000000000000000000000000 -N
+b00000000000000000000000000000000 -O
+b00000000000000000000000000000000 -P
+b00000000000000000000000000000000 -Q
+b00000000000000000000000000000000 -R
+b00000000000000000000000000000000 -S
+b00000000000000000000000000000000 -T
+b00000000000000000000000000000000 -U
+b00000000000000000000000000000000 -V
+b00000000000000000000000000000000 -W
+b00000000000000000000000000000000 -X
+b00000000000000000000000000000000 -Y
+b00000000000000000000000000000000 -Z
+b00000000000000000000000000000000 -[
+b00000000000000000000000000000000 -\
+b00000000000000000000000000000000 -]
+b00000000000000000000000000000000 -^
+b00000000000000000000000000000000 -_
+b00000000000000000000000000000000 -`
+b00000000000000000000000000000000 -a
+b00000000000000000000000000000000 -b
+b00000000000000000000000000000000 -c
+b00000000000000000000000000000000 -d
+b00000000000000000000000000000000 -e
+b00000000000000000000000000000000 -f
+b00000000000000000000000000000000 -g
+b00000000000000000000000000000000 -h
+b00000000000000000000000000000000 -i
+b00000000000000000000000000000000 -j
+b00000000000000000000000000000000 -k
+b00000000000000000000000000000000 -l
+b00000000000000000000000000000000 -m
+b00000000000000000000000000000000 -n
+b00000000000000000000000000000000 -o
+b00000000000000000000000000000000 -p
+b00000000000000000000000000000000 -q
+b00000000000000000000000000000000 -r
+b00000000000000000000000000000000 -s
+b00000000000000000000000000000000 -t
+b00000000000000000000000000000000 -u
+b00000000000000000000000000000000 -v
+b00000000000000000000000000000000 -w
+b00000000000000000000000000000000 -x
+b00000000000000000000000000000000 -y
+b00000000000000000000000000000000 -z
+b00000000000000000000000000000000 -{
+b00000000000000000000000000000000 -|
+b00000000000000000000000000000000 -}
+b00000000000000000000000000000000 -~
+b00000000000000000000000000000000 .!
+b00000000000000000000000000000000 ."
+b00000000000000000000000000000000 .#
+b00000000000000000000000000000000 .$
+b00000000000000000000000000000000 .%
+b00000000000000000000000000000000 .&
+b00000000000000000000000000000000 .'
+b00000000000000000000000000000000 .(
+b00000000000000000000000000000000 .)
+b00000000000000000000000000000000 .*
+b00000000000000000000000000000000 .+
+b00000000000000000000000000000000 .,
+b00000000000000000000000000000000 .-
+b00000000000000000000000000000000 ..
+b00000000000000000000000000000000 ./
+b00000000000000000000000000000000 .0
+b00000000000000000000000000000000 .1
+b00000000000000000000000000000000 .2
+b00000000000000000000000000000000 .3
+b00000000000000000000000000000000 .4
+b00000000000000000000000000000000 .5
+b00000000000000000000000000000000 .6
+b00000000000000000000000000000000 .7
+b00000000000000000000000000000000 .8
+b00000000000000000000000000000000 .9
+b00000000000000000000000000000000 .:
+b00000000000000000000000000000000 .;
+b00000000000000000000000000000000 .<
+b00000000000000000000000000000000 .=
+b00000000000000000000000000000000 .>
+b00000000000000000000000000000000 .?
+b00000000000000000000000000000000 .@
+b00000000000000000000000000000000 .A
+b00000000000000000000000000000000 .B
+b00000000000000000000000000000000 .C
+b00000000000000000000000000000000 .D
+b00000000000000000000000000000000 .E
+b00000000000000000000000000000000 .F
+b00000000000000000000000000000000 .G
+b00000000000000000000000000000000 .H
+b00000000000000000000000000000000 .I
+b00000000000000000000000000000000 .J
+b00000000000000000000000000000000 .K
+b00000000000000000000000000000000 .L
+b00000000000000000000000000000000 .M
+b00000000000000000000000000000000 .N
+b00000000000000000000000000000000 .O
+b00000000000000000000000000000000 .P
+b00000000000000000000000000000000 .Q
+b00000000000000000000000000000000 .R
+b00000000000000000000000000000000 .S
+b00000000000000000000000000000000 .T
+b00000000000000000000000000000000 .U
+b00000000000000000000000000000000 .V
+b00000000000000000000000000000000 .W
+b00000000000000000000000000000000 .X
+b00000000000000000000000000000000 .Y
+b00000000000000000000000000000000 .Z
+b00000000000000000000000000000000 .[
+b00000000000000000000000000000000 .\
+b00000000000000000000000000000000 .]
+b00000000000000000000000000000000 .^
+b00000000000000000000000000000000 ._
+b00000000000000000000000000000000 .`
+b00000000000000000000000000000000 .a
+b00000000000000000000000000000000 .b
+b00000000000000000000000000000000 .c
+b00000000000000000000000000000000 .d
+b00000000000000000000000000000000 .e
+b00000000000000000000000000000000 .f
+b00000000000000000000000000000000 .g
+b00000000000000000000000000000000 .h
+b00000000000000000000000000000000 .i
+b00000000000000000000000000000000 .j
+b00000000000000000000000000000000 .k
+b00000000000000000000000000000000 .l
+b00000000000000000000000000000000 .m
+b00000000000000000000000000000000 .n
+b00000000000000000000000000000000 .o
+b00000000000000000000000000000000 .p
+b0000000000 .q
+0.r

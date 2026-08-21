@@ -10,12 +10,12 @@ class RegExMem(Module):
         self.exe_rs2_data      = Signal(XLEN)
         self.exe_rd            = Signal(5)
         self.exe_pc4           = Signal(XLEN) # O JAL precisa do PC+4
-        
+
         self.exe_mem_read      = Signal()
         self.exe_mem_write     = Signal()
         self.exe_reg_write     = Signal()
-        self.exe_mem_to_reg    = Signal()
-        
+        self.exe_mem_to_reg    = Signal(2)
+
         self.flush             = Signal()
 
         # SAÍDAS
@@ -23,11 +23,11 @@ class RegExMem(Module):
         self.mem_rs2_data      = Signal(XLEN)
         self.mem_rd            = Signal(5)
         self.mem_pc4           = Signal(XLEN)
-        
+
         self.mem_mem_read      = Signal()
         self.mem_mem_write     = Signal()
         self.mem_reg_write     = Signal()
-        self.mem_mem_to_reg    = Signal()
+        self.mem_mem_to_reg    = Signal(2)
 
         self.sync += [
             If(self.flush,
@@ -38,7 +38,7 @@ class RegExMem(Module):
                 self.mem_rs2_data.eq(self.exe_rs2_data),
                 self.mem_rd.eq(self.exe_rd),
                 self.mem_pc4.eq(self.exe_pc4),
-                
+
                 self.mem_mem_read.eq(self.exe_mem_read),
                 self.mem_mem_write.eq(self.exe_mem_write),
                 self.mem_reg_write.eq(self.exe_reg_write),
